@@ -1,0 +1,13 @@
+{
+  "Search and quick actions, inline or as a Ctrl+K dialog.": "ค้นหาและสั่งงานได้เร็ว ๆ จะวางไว้ในหน้า หรือกด Ctrl+K เปิดเป็น dialog ก็ได้",
+  "Inline": "วางในหน้า",
+  "Dialog": "Dialog",
+  "Loading and no results": "กำลังโหลด และหาไม่เจอ",
+  "What the list shows while it waits, and when nothing fits.": "ระหว่างรอและตอนหาไม่เจอ ในรายการจะเห็นอะไร",
+  "One thing leads to another": "เลือกแล้วมีให้เลือกต่อ",
+  "Pick “Assign to” and the list turns into people. Backspace goes back.": "เลือก “Assign to” แล้วรายการจะเปลี่ยนเป็นรายชื่อคน กด Backspace เพื่อย้อนกลับ",
+  "Nothing matches? Make it": "หาไม่เจอก็สร้างใหม่",
+  "What was typed becomes the name of the new one.": "คำที่พิมพ์ไว้จะเป็นชื่อของรายการใหม่",
+  "In a popover": "ใน popover",
+  "A long list to choose one from, behind a button.": "กดปุ่มแล้วมีรายการยาว ๆ ให้เลือก 1 อย่าง"
+}

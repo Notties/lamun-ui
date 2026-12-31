@@ -1,0 +1,16 @@
+{
+  "An 18px box that fills with the accent color when checked.": "ช่องติ๊กขนาด 18px ติ๊กแล้วจะเต็มด้วยสีหลัก",
+  "Checkbox": "Checkbox",
+  "Select all": "เลือกทั้งหมด",
+  "The parent shows a dash while only some are checked.": "ถ้าติ๊กไว้แค่บางข้อ ช่องหลักจะขึ้นเป็นขีด",
+  "States": "สถานะ",
+  "Off, on, mixed, invalid and disabled.": "ยังไม่ติ๊ก ติ๊กแล้ว ติ๊กบางข้อ ผิดเงื่อนไข และปิดใช้งาน",
+  "Agree to continue": "ยอมรับก่อนไปต่อ",
+  "The button waits for the tick.": "ต้องติ๊กก่อน ปุ่มถึงจะกดได้",
+  "Up to three": "เลือกได้ไม่เกิน 3 ข้อ",
+  "The rest turn off once three are picked, and the count says why.": "เลือกครบ 3 ข้อแล้ว ข้อที่เหลือจะกดไม่ได้ และมีตัวเลขบอกว่าครบแล้ว",
+  "A list to tick off": "เช็กลิสต์",
+  "Done ones stay, so a wrong tick is easy to take back.": "ข้อที่ทำแล้วยังอยู่ในรายการ ถ้าติ๊กผิดก็แก้ได้ง่าย",
+  "Not ticked yet": "ยังไม่ได้ติ๊ก",
+  "The error sits by the box, not at the top of the page.": "ข้อความเตือนอยู่ข้างช่องติ๊ก ไม่ได้ไปโผล่บนสุดของหน้า"
+}

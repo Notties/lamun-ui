@@ -1,0 +1,16 @@
+{
+  "A paper plane takes off as the message goes, then it says Sent.": "เครื่องบินกระดาษบินออกไปตอนส่ง แล้วขึ้นว่า Sent",
+  "Example": "ตัวอย่าง",
+  "When it doesn't go": "ถ้าส่งไม่ไป",
+  "If `onSend` throws, the button is ready again. A toast says what happened.": "ถ้า `onSend` ล้มเหลว ปุ่มจะกลับมากดได้อีก และมี toast บอกว่าเกิดอะไรขึ้น",
+  "A chat, comment or contact form sends a message.": "ส่งข้อความในแชต คอมเมนต์ หรือฟอร์มติดต่อ",
+  "An invite, feedback or support request goes out.": "ส่งคำเชิญ ความเห็น หรือเรื่องขอความช่วยเหลือ",
+  "An email or newsletter is sent from a dashboard.": "ส่งอีเมลหรือจดหมายข่าวจาก dashboard",
+  "For sending a form that can come back with errors, use a Button and show them at the fields. This one only goes back to Send when it fails, so tell people why in a toast.": "ถ้าเป็นฟอร์มที่อาจมีช่องกรอกผิด ใช้ Button แล้วบอกตรงช่องแทน ปุ่มนี้แค่กลับไปเป็น Send เมื่อส่งไม่ไป ต้องบอกเหตุผลใน toast เอง",
+  "It renders a real button whose name follows its label and reports aria-busy while sending.": "เป็นปุ่มจริงที่ชื่อเปลี่ยนตามข้อความ และบอก aria-busy ระหว่างส่ง",
+  "With reduced motion the plane does not fly, there is no contrail, the dots hold still and the steps crossfade.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน เครื่องบินไม่บิน ไม่มีรอยทาง จุดอยู่นิ่ง และแต่ละขั้นจางสลับกัน",
+  "Runs the send. Return a promise to keep Sending up until it settles.": "สั่งส่ง คืน promise มาเพื่อให้ขึ้น Sending จนเสร็จ",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a swish as the plane leaves and a success chime once sent. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงฟิ้วตอนเครื่องบินออกไป และเสียงสำเร็จเมื่อส่งแล้ว ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

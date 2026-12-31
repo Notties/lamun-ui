@@ -1,0 +1,17 @@
+{
+  "A bell that swings when something new comes in, with the unread count on it.": "กระดิ่งที่แกว่งเมื่อมีเรื่องใหม่ พร้อมจำนวนที่ยังไม่อ่าน",
+  "Example": "ตัวอย่าง",
+  "An app header shows unread notifications.": "แถบบนของแอป ที่บอกว่ามีแจ้งเตือนยังไม่อ่าน",
+  "An inbox or activity feed signals new items.": "กล่องข้อความหรือฟีด ที่บอกว่ามีเรื่องใหม่",
+  "A support or chat widget shows waiting messages.": "แชตหรือฝ่ายช่วยเหลือ ที่บอกว่ามีข้อความรออยู่",
+  "For the list that opens from it, use Notification Center.": "ถ้าต้องการรายการที่เปิดขึ้นมาด้วย ใช้ Notification Center แทน",
+  "It renders a real button named Notifications, or Notifications, 3 unread when there are some, so the count is read out.": "เป็นปุ่มจริงชื่อ Notifications ถ้ามีที่ยังไม่อ่านจะเป็น Notifications, 3 unread screen reader จึงอ่านจำนวนให้ฟัง",
+  "With reduced motion the bell does not swing or nod, there are no ring waves, and the badge fades in and out without scaling.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน กระดิ่งไม่แกว่ง ไม่มีคลื่น และ badge จางเข้าออกโดยไม่ขยาย",
+  "Unread count.": "จำนวนที่ยังไม่อ่าน",
+  "The initial unread count when uncontrolled.": "จำนวนที่ยังไม่อ่านตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with 0 when the bell is pressed, and with any count you set.": "ทำงานเมื่อกดกระดิ่ง โดยส่ง 0 มาให้ และเมื่อจำนวนเปลี่ยนเป็นค่าที่ตั้งไว้",
+  "Counts above this show as \"9+\".": "ถ้าเกินจำนวนนี้ จะแสดงเป็น \"9+\"",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a small bell when the count goes up and a tap when it is cleared. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงกระดิ่งเบา ๆ เมื่อจำนวนเพิ่ม และเสียงแตะเมื่อล้างแล้ว ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

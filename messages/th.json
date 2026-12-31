@@ -1,0 +1,618 @@
+{
+  "metadata": {
+    "description": "Lamun UI คือ design system หน้าตาละมุน ใช้ได้ทั้งไทยและอังกฤษ มุมมน สีเทาสบายตา แอนิเมชันนุ่ม ๆ สร้างจาก shadcn/ui, UIArc และ Tailwind CSS"
+  },
+  "language": {
+    "label": "ภาษา"
+  },
+  "pages": {
+    "/": {
+      "title": "ภาพรวม",
+      "description": "ละมุนตามชื่อ ปุ่มและการ์ดมุมมน สีเทาสบายตา แอนิเมชันนุ่ม ๆ ในสไตล์ UIArc ใช้ทำหน้าจอได้ทั้งไทยและอังกฤษ"
+    },
+    "/components": {
+      "title": "Component ทั้งหมด",
+      "description": "ดูทุก component ได้ในหน้าเดียว แสดงด้วยธีมที่คุณเลือกไว้"
+    },
+    "/theme": {
+      "title": "ธีม",
+      "description": "เลือกเทมเพลตที่ชอบ หรือปรับเองทีละอย่าง เห็นผลทั้งเว็บทันที และเบราว์เซอร์นี้จะจำไว้ให้"
+    },
+    "/changelog": {
+      "title": "ประวัติเวอร์ชัน",
+      "description": "แต่ละเวอร์ชันเพิ่ม เปลี่ยน แก้ หรือเอาอะไรออก ตั้งแต่เวอร์ชันแรก"
+    },
+    "/foundations/colors": {
+      "title": "สี",
+      "description": "สีเทาแต่ละระดับ สีหลัก 1 สี และสีของ tag ทั้งหมดเป็น CSS variable"
+    },
+    "/foundations/typography": {
+      "title": "ตัวอักษร",
+      "description": "ใช้ Google Sans ทั้งภาษาไทยและอังกฤษ พร้อมขนาดตัวอักษรทั้งหมดที่ใช้"
+    },
+    "/foundations/icons": {
+      "title": "ไอคอน",
+      "description": "ไอคอนแบบเส้นของ Solar เส้นหนา 1.75 ใช้ขนาด 16px ในปุ่มและช่องกรอก และ 18px ในเมนู"
+    },
+    "/foundations/radius-and-shadows": {
+      "title": "ความมนและเงา",
+      "description": "มุมควรมนแค่ไหน ใช้เงาเมื่อไหร่ และปุ่มกับช่องกรอกสูงเท่าไหร่"
+    },
+    "/foundations/motion": {
+      "title": "แอนิเมชัน",
+      "description": "แอนิเมชันควรเร็วแค่ไหน ขยับยังไง และแต่ละ component ใช้แบบไหน"
+    },
+    "/foundations/sound": {
+      "title": "เสียง",
+      "description": "เสียงเล็ก ๆ ตอบกลับสิ่งที่ผู้ใช้ทำ เปิดไว้ให้ และกดปิดได้ในครั้งเดียว"
+    }
+  },
+  "nav": {
+    "main": "เมนูหลัก",
+    "docs": "เอกสาร",
+    "components": "Component",
+    "theme": "ธีม",
+    "sound": "เสียง",
+    "toggleSidebar": "เปิดหรือปิดแถบข้าง",
+    "mute": "ปิดเสียงของหน้าเว็บ",
+    "toasts": {
+      "label": "ข้อความแจ้ง",
+      "close": "ปิด",
+      "undoWithin": "เลิกทำได้ภายใน {seconds} วินาที",
+      "success": "สำเร็จ",
+      "info": "แจ้งให้รู้",
+      "warning": "ระวัง",
+      "error": "ไม่สำเร็จ",
+      "loading": "กำลังทำ"
+    },
+    "version": "เวอร์ชัน {version}",
+    "status": {
+      "new": "ใหม่",
+      "updated": "อัปเดต"
+    },
+    "groups": {
+      "getting-started": "เริ่มต้น",
+      "foundations": "พื้นฐาน",
+      "components": "Component",
+      "blocks": "Block",
+      "actions": "ปุ่มและคำสั่ง",
+      "micro-interactions": "Micro interaction",
+      "inputs": "ฟอร์มและช่องกรอก",
+      "display": "แสดงข้อมูล",
+      "charts": "กราฟ",
+      "navigation": "เมนูนำทาง",
+      "overlays": "ป๊อปอัปและ dialog",
+      "feedback": "แจ้งเตือนและสถานะ",
+      "text-effects": "เอฟเฟกต์ตัวอักษร",
+      "utility": "ตัวช่วยอื่น ๆ",
+      "app": "แอป",
+      "marketing": "การตลาด"
+    }
+  },
+  "search": {
+    "button": "ค้นหา",
+    "title": "ค้นหาในเอกสาร",
+    "description": "ค้นหาได้ทุกหน้าในเว็บนี้",
+    "placeholder": "พิมพ์ชื่อหน้า ไทยหรืออังกฤษก็ได้…",
+    "empty": "ไม่เจอหน้าที่ค้นหา"
+  },
+  "shortcuts": {
+    "title": "คีย์ลัด",
+    "description": "ปุ่มลัดบนคีย์บอร์ดที่ใช้ได้ในเว็บนี้",
+    "search": "ค้นหาหน้า",
+    "sidebar": "เปิดหรือปิดแถบข้าง"
+  },
+  "toc": {
+    "title": "ในหน้านี้",
+    "description": "หัวข้อทั้งหมดในหน้านี้"
+  },
+  "code": {
+    "show": "โค้ด",
+    "copy": "คัดลอกโค้ด",
+    "copied": "คัดลอกแล้ว",
+    "copiedImport": "คัดลอก import ของ {name} แล้ว",
+    "failed": "คัดลอกไม่สำเร็จ"
+  },
+  "themes": {
+    "label": "ธีม",
+    "custom": "ปรับเอง",
+    "customize": "ปรับแต่งธีม…",
+    "templates": {
+      "default": "ค่าเริ่มต้น",
+      "notion": "Notion",
+      "orange": "Orange",
+      "graphite": "Graphite",
+      "ocean": "Ocean",
+      "forest": "Forest",
+      "berry": "Berry",
+      "lavender": "Lavender",
+      "clay": "Clay"
+    }
+  },
+  "notFound": {
+    "title": "ไม่เจอหน้านี้",
+    "description": "หน้านี้อาจย้ายไปแล้ว หรือพิมพ์ลิงก์ผิด",
+    "back": "กลับไปหน้าเอกสาร"
+  },
+  "component": {
+    "source": "ไฟล์ <code>{path}</code>",
+    "sourceArc": "ไฟล์ <code>{path}</code> · มาจาก <link>UIArc</link> (สัญญาอนุญาต MIT)",
+    "sourceBeui": "ไฟล์ <code>{path}</code> · มาจาก <link>beUI</link> (สัญญาอนุญาต MIT)",
+    "sounds": {
+      "title": "เสียง",
+      "description": "ได้ยินเองตอนเปิด<link>เสียง</link>ไว้ กดที่แถวเพื่อฟังได้",
+      "press": "ปกติเงียบ เพราะกดเฉย ๆ ยังไม่มีอะไรเปลี่ยน ปุ่มที่สำคัญค่อยใส่<link>เสียง</link>ให้"
+    },
+    "anatomy": {
+      "title": "โครงสร้าง",
+      "description": "แต่ละส่วนวางซ้อนกันตามนี้"
+    },
+    "api": {
+      "title": "Props ที่ตั้งค่าได้",
+      "description": "ตารางนี้มีเฉพาะ props ที่เพิ่มเข้ามา ส่วน props ปกติของ HTML เช่น className ใช้ได้เหมือนเดิม",
+      "name": "ชื่อ",
+      "required": "ต้องใส่",
+      "type": "ชนิดข้อมูล",
+      "default": "ค่าเริ่มต้น",
+      "meaning": "คำอธิบาย"
+    },
+    "notes": "ข้อควรรู้",
+    "use": "ควรใช้เมื่อไหร่",
+    "avoid": "ไม่ควรใช้เมื่อไหร่",
+    "accessibility": "Accessibility",
+    "builtFrom": "ทำจาก component เหล่านี้"
+  },
+  "catalog": {
+    "show": "แสดง",
+    "all": "ทั้งหมด",
+    "search": "ค้นหาชื่อ",
+    "clear": "ล้างคำค้น",
+    "count": "{count} รายการ",
+    "empty": "ไม่เจอ “{query}”",
+    "shorter": "ลองพิมพ์ให้สั้นลง",
+    "notInGroup": "ในหมวด “{group}” ไม่มี ลองหาจากทั้งหมด",
+    "showAll": "ดู {group} ทั้งหมด"
+  },
+  "overview": {
+    "principles": {
+      "title": "หลักการออกแบบ",
+      "quiet": {
+        "title": "ให้เนื้อหาเด่นกว่า UI",
+        "description": "ใช้สีเทากับเส้นขอบบาง ๆ คนจะได้เห็นเนื้อหาก่อน ไม่ใช่กรอบหรือปุ่ม"
+      },
+      "accent": {
+        "title": "สีเด่นมีสีเดียว",
+        "description": "สีน้ำเงินใช้กับปุ่มหลัก ลิงก์ และจุดที่โฟกัสอยู่ นอกนั้นเป็นสีเทาทั้งหมด"
+      },
+      "soft": {
+        "title": "มุมมน แอนิเมชันนุ่ม",
+        "description": "กล่องที่ซ้อนกันมีมุมโค้งรับกันพอดี ทุกอย่างขยับนุ่ม ๆ แล้วหยุดโดยไม่เด้ง"
+      },
+      "languages": {
+        "title": "ไทยและอังกฤษ",
+        "description": "ใช้ Google Sans ทั้งสองภาษา อยู่บรรทัดเดียวกันก็ดูเข้ากัน และเว้นบรรทัดพอให้สระกับวรรณยุกต์ไม่ชนกัน"
+      }
+    },
+    "stack": {
+      "title": "เครื่องมือที่ใช้",
+      "shadcn": "ใช้ shadcn/ui ที่ทำจาก Radix แล้วปรับหน้าตาใหม่ บวกอีก 7 ตัวที่ทำขึ้นเอง ไฟล์อยู่ใน <code>components/ui</code>",
+      "arc": "component ฟรีจาก <link>UIArc</link> (สัญญาอนุญาต MIT) อยู่ใน <code>components/arc</code> สีและขนาดเปลี่ยนตามธีมนี้",
+      "icons": "ไอคอน <link>Solar</link> ของ 480 Design (CC BY 4.0) จาก <code>@solar-icons/react</code> ถ้าเผลอใช้ <code>lucide-react</code> ESLint จะเตือน",
+      "tailwind": "Tailwind CSS v4 เก็บสีและขนาดเป็น CSS variable แก้สีหลัก โทนเทา ความมน และฟอนต์ได้ที่ <code>lib/themes.ts</code> หรือลองปรับดูก่อนในหน้า<link>ธีม</link>",
+      "next": "Next.js 16 เปิดใช้ Cache Components และโหลดฟอนต์ด้วย <code>next/font</code>",
+      "languages": "มีภาษาไทยและอังกฤษ ทำด้วย <link>next-intl</link> ข้อความทั้งหมดอยู่ใน <code>messages</code>"
+    },
+    "usage": {
+      "title": "วิธีใช้",
+      "description": "import component จาก components/ui หรือ components/arc ส่วนไอคอน import จาก @solar-icons/react/linear"
+    },
+    "adding": {
+      "title": "เพิ่ม component ใหม่",
+      "add": "เพิ่มด้วย shadcn CLI เช่น <code>bunx --bun shadcn@latest add menubar</code>",
+      "lint": "รัน <code>bun run lint</code> จะเห็นว่าตรงไหนยังใช้ไอคอนของ <code>lucide-react</code> ให้เปลี่ยนเป็นของ Solar เช่น <code>AltArrowDownIcon</code> <code>CheckIcon</code> <code>CloseIcon</code> และ <code>MenuDotsIcon</code>",
+      "metrics": "ปรับขนาดให้เท่ากับตัวอื่น ปุ่มกับช่องกรอกใช้ <code>h-9.5</code> และ <code>rounded-md</code> เมนูกับป๊อปอัปใช้ <code>rounded-xl shadow-popover</code> ไอคอนใช้ <code>text-icon</code> และตอนปิดใช้งานใช้ <code>opacity-50</code>",
+      "document": "ใส่ข้อมูลของ component ใน <code>lib/docs/registry.ts</code> และใส่ตัวอย่างใน <code>components/demos</code>",
+      "translate": "เขียนข้อความไทยใน <code>messages/docs/th</code> ถ้ายังไม่ครบ <code>bun test</code> จะบอกว่าขาดตรงไหน"
+    },
+    "foundations": "พื้นฐาน",
+    "core": {
+      "title": "Component หลัก",
+      "description": "มี {count} ตัวใน components/ui ส่วนใหญ่ปรับมาจาก shadcn/ui บางตัวทำขึ้นเองที่นี่ เช่น Data Table กับ Date Picker ทุกตัวมีตัวอย่างให้ลองกดและโค้ดให้คัดลอก ดูพร้อมกันทั้งหมดได้ที่ <link>Component ทั้งหมด</link>"
+    },
+    "arc": {
+      "title": "จาก UIArc",
+      "description": "อีก {count} ตัวใน components/arc เผื่อสิ่งที่ชุดหลักไม่มี"
+    },
+    "beui": {
+      "title": "จาก beUI",
+      "description": "interaction เล็ก ๆ {count} ตัวใน components/beui พร้อม<link>เสียง</link>ที่ใครอยากเงียบก็ปิดได้"
+    },
+    "blocks": {
+      "title": "Block",
+      "description": "ชิ้นส่วนสำเร็จรูปจาก UIArc {count} ชิ้น หยิบไปวางในหน้าได้เลย"
+    }
+  },
+  "changelog": {
+    "lead": "ตอนนี้อยู่ที่เวอร์ชัน {version} ตั้งแต่ {date} ข้างล่างคือสิ่งที่มาในแต่ละเวอร์ชัน",
+    "current": "ใช้อยู่ตอนนี้",
+    "seeIt": "ดูได้ที่",
+    "kinds": {
+      "new": "เพิ่มใหม่",
+      "changed": "เปลี่ยน",
+      "fixed": "แก้ไข",
+      "removed": "เอาออก"
+    },
+    "numbers": {
+      "title": "เลขเวอร์ชันนับยังไง",
+      "minor": "ถ้าเพิ่มของใหม่หรือเปลี่ยนหน้าตา เลขกลางขึ้น เช่น 0.10.0 เป็น 0.11.0",
+      "patch": "ถ้าแก้ของเดิมอย่างเดียว เลขท้ายขึ้น เช่น 0.11.0 เป็น 0.11.1",
+      "major": "เลขหน้าเป็น 0 ไปก่อน จนกว่าระบบจะนิ่งพอให้โปรเจกต์อื่นเอาไปใช้ ถึงตอนนั้นจะเป็น 1.0.0"
+    }
+  },
+  "colors": {
+    "lead": "สีเทาสะอาดตา สีหลักสีน้ำเงินสีเดียว และสีของ tag อีก 9 สี ในสไตล์ UIArc สีพื้น สีตัวอักษร และสีหลักเปลี่ยนตามธีม (lib/themes.ts) ส่วนสีบอกสถานะและสีของ tag อยู่ใน app/globals.css",
+    "using": {
+      "title": "วิธีใช้ token",
+      "body": "แต่ละสีมีชื่อเรียก (token) ที่ใช้ใน Tailwind ได้เลย เช่น <code>bg-primary</code> <code>text-muted-foreground</code> <code>border-input</code> และ <code>bg-tag-green text-tag-green-foreground</code> สีด้านล่างเป็นค่าที่ใช้อยู่จริงตอนนี้ ถ้าเปลี่ยนธีมในหน้า<link>ธีม</link> สีตรงนี้ก็เปลี่ยนตาม"
+    },
+    "surfaces": {
+      "title": "สีพื้น",
+      "description": "การ์ดและช่องกรอกเป็นสีขาว พื้นหน้าเว็บเข้มกว่านิดเดียว สีตอนชี้เมาส์เป็นสีโปร่งแสง เลยใช้ได้บนทั้งสองพื้น"
+    },
+    "text": {
+      "title": "สีตัวอักษรและไอคอน",
+      "description": "สีเทามีหลายระดับ ข้อความที่ต้องอ่านมีคอนทราสต์กับพื้นอย่างน้อย 4.5:1 (WCAG AA) ส่วนเทาอ่อนสุดกับไอคอนมี 3:1 ใช้กับสัญลักษณ์และของตกแต่งเท่านั้น"
+    },
+    "lines": {
+      "title": "สีเส้น",
+      "description": "เส้นแบ่งจางจนแทบมองไม่เห็น ส่วนขอบปุ่มและช่องกรอกเข้มขึ้นอีกหนึ่งระดับ"
+    },
+    "status": {
+      "title": "สีเด่นและสีบอกสถานะ",
+      "description": "สีเด่นมีแค่สีหลักของธีม ส่วนสีบอกสถานะใช้กับป้ายพื้นจาง ๆ เท่านั้น อย่าใช้ระบายพื้นที่ใหญ่"
+    },
+    "tokens": {
+      "background": "พื้นหน้าเว็บ",
+      "card": "การ์ด ช่องกรอก และแท็บที่เลือกอยู่",
+      "muted": "กล่องโค้ดและท้ายตาราง",
+      "sidebar": "แถบข้าง",
+      "secondary": "ปุ่มพื้นเทา",
+      "accent": "แถวที่ชี้เมาส์หรือเลือกอยู่",
+      "input-background": "พื้นของช่องกรอกและ select",
+      "overlay": "ฉากมืดหลัง dialog และ sheet",
+      "foreground": "ข้อความหลัก",
+      "muted-foreground": "คำอธิบาย label placeholder และข้อมูลเสริม",
+      "faint-foreground": "จุดหน้ารายการและเส้นคั่น อย่าใช้กับข้อความที่ต้องอ่าน",
+      "sidebar-foreground": "ข้อความในแถบข้าง",
+      "icon": "ไอคอน",
+      "border": "เส้นแบ่ง การ์ด ตาราง",
+      "input": "ขอบปุ่มและช่องกรอก",
+      "switch-background": "พื้นของ switch ตอนปิด",
+      "scrollbar": "แถบเลื่อน",
+      "primary": "ปุ่มหลัก switch และเส้นโฟกัส",
+      "primary-hover": "ปุ่มหลักตอนชี้เมาส์",
+      "link": "ลิงก์และข้อความสีหลักอื่น ๆ",
+      "destructive": "ปุ่มลบและคำสั่งที่ย้อนกลับไม่ได้",
+      "info": "ป้าย “New”",
+      "success": "ป้าย “Live”",
+      "warning": "ป้ายเตือน",
+      "subtle": "ป้ายสีเทาและปุ่มคีย์บอร์ด"
+    },
+    "tags": {
+      "title": "สีของ tag",
+      "description": "มี 9 คู่สี (สีพื้นกับสีตัวอักษร) ใช้กับ tag กล่องข้อความ และไฮไลต์ เลือกได้จาก variant ของ Badge และ Alert",
+      "pair": "ตัวอักษร: {token}",
+      "names": {
+        "gray": "เทา",
+        "brown": "น้ำตาล",
+        "orange": "ส้ม",
+        "yellow": "เหลือง",
+        "green": "เขียว",
+        "blue": "น้ำเงิน",
+        "purple": "ม่วง",
+        "pink": "ชมพู",
+        "red": "แดง"
+      }
+    }
+  },
+  "typography": {
+    "lead": "ใช้ Google Sans ทั้งภาษาไทยและอังกฤษ สองภาษาอยู่บรรทัดเดียวกันก็ดูเป็นฟอนต์เดียว อยากเปลี่ยนแค่ไทยหรือแค่อังกฤษ ตั้งแยกกันได้ในหน้าธีม",
+    "families": {
+      "title": "ฟอนต์",
+      "sans": "<code>font-sans</code> · เริ่มจากฟอนต์อังกฤษของธีม แล้วเป็นฟอนต์ไทย (ปกติเป็น Google Sans ทั้งคู่) และฟอนต์ของเครื่อง",
+      "mono": "<code>font-mono</code> · SF Mono, Menlo, Consolas"
+    },
+    "scale": {
+      "title": "ขนาดตัวอักษร",
+      "description": "ข้อความในปุ่มและเมนูขนาด 13px เนื้อหาขนาด 16px ความหนามีแค่ 2 แบบ คือ regular กับ medium"
+    },
+    "thai": {
+      "title": "ภาษาไทย",
+      "description": "เว้นบรรทัดอย่างน้อย 1.5 เท่า สระกับวรรณยุกต์จะได้ไม่ชนกันหรือโดนตัด"
+    },
+    "weights": "ความหนาตัวอักษร"
+  },
+  "icons": {
+    "lead": "ไอคอนมาจาก <link>Solar</link> ของ 480 Design มี 1,692 ตัว สีของไอคอนจะเหมือนสีตัวอักษรรอบ ๆ และเป็น SVG",
+    "usage": {
+      "title": "วิธีใช้",
+      "description": "กำหนดขนาดด้วย class ของ Tailwind อย่าใช้ prop size เพราะจะแก้ขนาดด้วย class ทีหลังไม่ได้ ส่วนไอคอนที่ใส่ใน component ไม่ต้องกำหนดขนาด component จัดให้แล้ว"
+    },
+    "sizes": {
+      "title": "ขนาด",
+      "16": "ปุ่ม ช่องกรอก เมนู",
+      "18": "แถบข้างและเมนู",
+      "24": "หน้าที่ยังไม่มีข้อมูล และปุ่มใหญ่"
+    },
+    "styles": {
+      "title": "สไตล์",
+      "description": "ปกติใช้แบบเส้น (linear) ส่วนแบบทึบ (bold) ใช้เท่าที่จำเป็น เช่น ตอนเลือกอยู่ ไอคอนบอกสถานะ และจุดสามจุดของเมนูเพิ่มเติม เส้นหนา 1.75 (ต้นฉบับของ Solar หนา 1.5) แก้ทั้งเว็บได้ที่ <code>--solar-stroke-width</code> ใน <code>app/globals.css</code> หรือส่ง <code>strokeWidth</code> ถ้าอยากเปลี่ยนแค่ตัวเดียว"
+    },
+    "common": {
+      "title": "ไอคอนที่ใช้บ่อย",
+      "description": "ไอคอนที่ component และเว็บนี้ใช้อยู่ คลิกเพื่อคัดลอกบรรทัด import"
+    },
+    "license": {
+      "title": "สัญญาอนุญาต",
+      "description": "Solar ใช้ฟรี ใช้ในงานที่ขายก็ได้ แต่สัญญาอนุญาต <link>CC BY 4.0</link> ขอให้ใส่เครดิตในที่ที่คนมองเห็น เช่น เขียนว่า “Icons: Solar by 480 Design, CC BY 4.0” ในหน้า “เกี่ยวกับ” ของแอป"
+    }
+  },
+  "radius": {
+    "lead": "มุมโค้งกว้างกับเงานุ่ม ๆ กล่องส่วนใหญ่ไม่มีเงา มีแค่เส้นขอบบาง ๆ เงาใช้กับสิ่งที่ลอยอยู่เหนือหน้า เช่น เมนูและป๊อปอัป",
+    "radius": {
+      "title": "ความมนของมุม",
+      "description": "เลือกได้ในหน้า<link>ธีม</link>ว่าจะให้มนแบบ Arc ไม่มน น้อย กลาง หรือมาก ตัวเลข px ด้านล่างเป็นของ Arc ซึ่งเป็นค่าเริ่มต้น ถ้ากล่องซ้อนกัน ให้เอาความมนของกล่องนอกลบระยะห่างระหว่างสองกล่อง จะได้ความมนของกล่องใน",
+      "round": "กลมเสมอ",
+      "uses": {
+        "rounded-sm": "ปุ่มขนาดเล็กสุด",
+        "rounded-md": "ปุ่ม ช่องกรอก แท็บ และ alert",
+        "rounded-lg": "การ์ดและกรอบตัวอย่าง",
+        "rounded-xl": "เมนู popover และ toast",
+        "rounded-2xl": "dialog และ sheet",
+        "rounded-full": "badge, switch และ avatar"
+      }
+    },
+    "shadows": {
+      "title": "เงา",
+      "description": "เงาทั้งสองแบบมีเส้นขอบ 1px ในตัว ไม่ต้องใส่ border เพิ่ม"
+    },
+    "overlay": {
+      "title": "ฉากมืดด้านหลัง",
+      "description": "ตอนเปิด dialog หรือ sheet หน้าด้านหลังจะมืดลงด้วย <code>bg-overlay</code> (สีเกือบดำ ทึบ 22%) และไม่เบลอ"
+    },
+    "sizing": {
+      "title": "ขนาด",
+      "description": "ความสูงที่ทุก component ใช้ นับเป็นหน่วย spacing ของ Tailwind ตัวเลขด้านล่างคิดจากหน่วยละ 4px ถ้าเพิ่มระยะห่างในธีม ความสูง padding และ gap จะใหญ่ขึ้นตาม มากสุดหน่วยละ 5px (โปร่ง)",
+      "touch": "{size} บนจอสัมผัส"
+    }
+  },
+  "motion": {
+    "lead": "แอนิเมชันเร็ว นุ่ม และไม่เด้ง ในสไตล์ UIArc ความเร็วและรูปแบบมาจาก <link>transitions.dev</link> ตอนเปิดใช้เวลานานพอให้เห็นว่าอะไรโผล่มา ตอนปิดหายไปเร็ว ๆ ถ้าผู้ใช้เปิด “ลดการเคลื่อนไหว” ในเครื่อง แอนิเมชันทั้งหมดจะหยุด",
+    "play": "เล่น",
+    "durations": "เลือกเวลาจากสิ่งที่กำลังขยับ อย่าเลือกแค่เพราะตัวเลขใกล้เคียง กดเล่นเพื่อดูว่าแต่ละค่าเร็วแค่ไหน (จุดวิ่งด้วย smooth ease-out)",
+    "easings": "สิ่งที่เปิด ปิด เลื่อน หรือเปลี่ยนขนาด ปกติใช้ smooth ease-out กดเล่นเพื่อเทียบแต่ละแบบ ใช้เวลาแบบละ 1 วินาที",
+    "transitions": {
+      "title": "แอนิเมชันของ component",
+      "description": "แต่ละ component ใช้แบบไหน และปรับค่าอะไรได้บ้าง ค่าทั้งหมดอยู่ใน app/globals.css"
+    },
+    "rules": "กติกา"
+  },
+  "sound": {
+    "lead": "เสียงสั้น ๆ ตอบกลับสิ่งที่ผู้ใช้ทำ มาจาก <link>beUI</link> เบราว์เซอร์สร้างเสียงเองตอนเล่น เลยไม่มีไฟล์เสียงให้โหลด",
+    "play": "เล่นเสียง {name}",
+    "copy": "คัดลอก {code}",
+    "ms": "{ms} ms",
+    "setting": {
+      "title": "เสียงของหน้าเว็บ",
+      "description": "ได้ยินเสียงสวิตช์ แท็บ และเมนูในทุกหน้า เบราว์เซอร์จำไว้ให้"
+    },
+    "match": {
+      "title": "Component ไหนใช้เสียงอะไร",
+      "description": "เปิดเสียงแล้วได้ยินเอง ไม่ต้องใส่อะไรเพิ่ม กดที่แถวเพื่อฟังได้เลย",
+      "search": "ค้นหา component หรือเสียง",
+      "clear": "ล้างคำค้น",
+      "count": "{count} component",
+      "empty": "ไม่เจอ “{query}”"
+    },
+    "quiet": {
+      "title": "ตัวที่ตั้งใจให้เงียบ",
+      "description": "ถ้าทุกอย่างมีเสียง จะแยกไม่ออกว่าเสียงไหนสำคัญ",
+      "reasons": {
+        "press": "กดเฉย ๆ ยังไม่มีอะไรเปลี่ยน ปุ่มไหนสำคัญค่อยใส่ <code>data-sound</code>",
+        "typing": "ไว้พิมพ์ ถ้าดังทุกตัวอักษรจะรบกวน",
+        "shows": "ไว้ดูหรือพาไปที่อื่น ไม่ได้เปลี่ยนค่าอะไร",
+        "itself": "ขยับเอง โดยไม่มีใครกด",
+        "charts": "แค่ชี้ผ่านก็เปลี่ยนแล้ว",
+        "parts": "ใช้เสียงของ component ที่อยู่ข้างใน"
+      }
+    },
+    "moments": {
+      "picked": "เลือก",
+      "opened": "เปิดขึ้นมา",
+      "closed": "ปิดไป",
+      "unfolded": "กางออก",
+      "folded": "หุบกลับ",
+      "on": "เปิด",
+      "off": "ปิด",
+      "ticked": "ติ๊ก",
+      "unticked": "เอาติ๊กออก",
+      "step": "ขยับทีละขั้น",
+      "shown": "แสดงรหัส",
+      "hidden": "ซ่อนรหัส",
+      "month": "เปลี่ยนเดือน",
+      "sorted": "เรียงใหม่",
+      "pressed": "กด",
+      "asked": "ถามยืนยัน",
+      "cancelled": "ยกเลิก",
+      "done": "สำเร็จ",
+      "failed": "ไม่สำเร็จ",
+      "warned": "คำเตือน",
+      "informed": "มีเรื่องแจ้ง",
+      "other": "เรื่องอื่น ๆ",
+      "saved": "บันทึกแล้ว",
+      "refused": "รหัสไม่ผ่าน",
+      "copied": "คัดลอก",
+      "added": "เพิ่ม",
+      "removed": "ลบออก",
+      "filed": "วางไฟล์",
+      "lifted": "หยิบขึ้น",
+      "placed": "วางลง",
+      "swiped": "ปัด",
+      "page": "ไปหน้าอื่น",
+      "stage": "ไปขั้นอื่น",
+      "dismissed": "ปิดทิ้ง",
+      "finished": "ครบทุกข้อ",
+      "sent": "ส่งแล้ว",
+      "ready": "ส่งใหม่ได้แล้ว",
+      "rated": "ให้คะแนน",
+      "reacted": "กดอีโมจิ",
+      "liked": "กดถูกใจ",
+      "undone": "เอาออก",
+      "locked": "ล็อก",
+      "unlocked": "ปลดล็อก",
+      "pinned": "ปักหมุด",
+      "cleared": "อ่านแล้ว"
+    },
+    "usage": {
+      "title": "ใช้ในโค้ด",
+      "description": "เอาชื่อเสียงไปใส่ใน <code>data-sound</code>"
+    },
+    "rules": "กติกา"
+  },
+  "theme": {
+    "templates": {
+      "title": "เทมเพลต",
+      "description": "แต่ละเทมเพลตตั้งค่าด้านล่างให้ครบทุกอย่าง เลือกอันที่ชอบแล้วค่อยปรับต่อ",
+      "about": {
+        "default": "สีน้ำเงิน Arc กับสีเทาสะอาดตา",
+        "notion": "สีน้ำเงินอ่อนบนสีเทาโทนอุ่น",
+        "orange": "สีส้มโทนอุ่น",
+        "graphite": "ขาวดำ มุมมนน้อย",
+        "ocean": "สีน้ำเงินกับสีเทาโทนเย็น",
+        "forest": "สีเขียว ฟอนต์ IBM Plex Sans",
+        "berry": "สีชมพูกับสีเทาล้วน",
+        "lavender": "สีม่วงกับสีเทาโทนเย็น",
+        "clay": "สีน้ำตาลดิน มุมมนน้อย"
+      }
+    },
+    "customize": {
+      "title": "ปรับแต่ง",
+      "description": "ตอนนี้ใช้ธีม {name} เบราว์เซอร์นี้จะจำไว้ให้",
+      "reset": "กลับเป็นค่าเริ่มต้น"
+    },
+    "accent": {
+      "title": "สีหลัก",
+      "description": "ใช้กับปุ่ม ลิงก์ switch checkbox และเส้นโฟกัส",
+      "names": {
+        "arc": "น้ำเงิน Arc",
+        "blue": "น้ำเงิน",
+        "orange": "ส้ม",
+        "green": "เขียว",
+        "purple": "ม่วง",
+        "pink": "ชมพู",
+        "red": "แดง",
+        "brown": "น้ำตาล",
+        "yellow": "เหลือง",
+        "graphite": "เทาดำ"
+      },
+      "custom": "เลือกสีเอง",
+      "customTitle": "สีหลักของคุณเอง",
+      "customDescription": "เลือกสีไหนก็ได้ ระบบคิดสีตัวอักษรและสีตอนชี้เมาส์ให้เอง",
+      "pick": "เลือกสี",
+      "hex": "รหัสสี hex",
+      "contrast": "คอนทราสต์กับตัวอักษร {ratio}:1",
+      "passes": "ผ่าน AA",
+      "largeOnly": "ผ่าน AA เฉพาะตัวอักษรใหญ่",
+      "tooLow": "ต่ำเกินไป อ่านยาก"
+    },
+    "neutral": {
+      "title": "โทนสีเทา",
+      "short": "เทา",
+      "description": "ใช้กับสีพื้น ตัวอักษร เส้นขอบ และแถบข้าง",
+      "names": {
+        "arc": "Arc",
+        "warm": "โทนอุ่น",
+        "sand": "สีทราย",
+        "rose": "อมชมพู",
+        "neutral": "ไม่อมสี",
+        "cool": "โทนเย็น",
+        "sage": "อมเขียว",
+        "iris": "อมม่วง"
+      }
+    },
+    "radius": {
+      "title": "ความมนของมุม",
+      "short": "ความมน",
+      "description": "ใช้กับปุ่ม ช่องกรอก การ์ด เมนู และ dialog",
+      "names": {
+        "arc": "Arc",
+        "none": "ไม่มน",
+        "sharp": "น้อย",
+        "default": "กลาง",
+        "round": "มาก"
+      }
+    },
+    "spacing": {
+      "title": "ระยะห่าง",
+      "description": "ช่องว่างและความสูงของปุ่ม ช่องกรอก และแถว",
+      "names": {
+        "compact": "กระชับ",
+        "default": "ปกติ",
+        "spacious": "โปร่ง"
+      }
+    },
+    "font": {
+      "title": "ฟอนต์อังกฤษ",
+      "description": "ใช้กับตัวอังกฤษและตัวเลข",
+      "names": {
+        "google": "Google Sans",
+        "inter": "Inter",
+        "plex": "IBM Plex Sans",
+        "system": "ฟอนต์ของเครื่อง"
+      }
+    },
+    "thai": {
+      "title": "ฟอนต์ไทย",
+      "description": "ใช้กับตัวไทยทุกที่ Google Sans มีหัวเล็ก ๆ ตัวอื่นไม่มีหัว"
+    },
+    "preview": {
+      "title": "ตัวอย่าง",
+      "description": "component ทั้งหมดในธีมที่ใช้อยู่ ลองเปลี่ยนค่าบนแถบแล้วดูทุกตัวเปลี่ยนตาม"
+    },
+    "export": {
+      "title": "เอาธีมนี้ไปใช้",
+      "description": "ตั้งเป็นธีมเริ่มต้นของโปรเจกต์นี้ หรือเอาไปใช้ในโปรเจกต์อื่น",
+      "config": "Config",
+      "configHint": "เอาโค้ดนี้ไปแทน <code>defaultTheme</code> ใน <code>lib/themes.ts</code> แล้วทุกคนจะเห็นธีมนี้เป็นค่าเริ่มต้น",
+      "cssHint": "ค่าสีและขนาดทั้งหมด สำหรับโปรเจกต์อื่นที่ใช้ shadcn/ui กับ Tailwind CSS"
+    },
+    "doc": {
+      "description": "สรุปธีมนี้กับ design system ทั้งหมดเป็นไฟล์เดียว (ภาษาอังกฤษ) ใช้เป็น DESIGN.md ของโปรเจกต์หรือส่งให้ AI อ่านก็ได้ เลือกส่วนที่ต้องการ แล้วคัดลอกหรือดาวน์โหลด",
+      "include": "เลือกส่วนที่จะใส่",
+      "tokens": "สีและขนาดของธีม",
+      "parts": {
+        "foundations": "พื้นฐาน",
+        "layout": "การจัดหน้า",
+        "components": "Component",
+        "accessibility": "Accessibility",
+        "rules": "กติกา"
+      },
+      "preview": "ตัวอย่าง",
+      "copy": "คัดลอก",
+      "download": "ดาวน์โหลด",
+      "copied": "คัดลอก DESIGN.md แล้ว",
+      "failed": "คัดลอกไม่สำเร็จ ลองคัดลอกจากแท็บ Markdown แทน"
+    },
+    "overview": {
+      "category": "หมวด",
+      "all": "ทั้งหมด",
+      "find": "ค้นหา component",
+      "clear": "ล้างคำค้น",
+      "empty": "ไม่เจอ component ชื่อ “{query}”",
+      "shorter": "ลองพิมพ์ให้สั้นลง",
+      "notInGroup": "ในหมวด “{group}” ไม่มี ลองหาจากทุกหมวด",
+      "docs": "เอกสาร",
+      "docsOf": "เอกสารของ {name}"
+    }
+  }
+}

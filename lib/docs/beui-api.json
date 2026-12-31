@@ -1,0 +1,1376 @@
+{
+ "add-to-cart": {
+  "title": "Add to Cart",
+  "description": "An add to cart button that morphs into a quantity stepper: the pill resizes, minus and plus open out from the centre, and the count rolls.",
+  "use": [
+   "A product card or page adds items to a cart.",
+   "A food ordering menu lets people pick quantities inline.",
+   "A ticket or seat picker sets how many to buy."
+  ],
+  "accessibility": [
+   "Every control is a real button with a clear name: Add to cart, Add one, Remove one and Remove from cart.",
+   "The quantity is announced in a polite live region, and focus moves to the new face when a press swaps it, so keyboard users never lose their place.",
+   "With reduced motion the faces crossfade without movement."
+  ],
+  "api": [
+   {
+    "name": "AddToCart",
+    "props": [
+     [
+      "quantity",
+      "number",
+      "",
+      "Items in the cart, for controlled use. 0 shows the add button."
+     ],
+     [
+      "defaultQuantity",
+      "number",
+      "0",
+      "The initial quantity when uncontrolled."
+     ],
+     [
+      "onQuantityChange",
+      "((quantity: number) => void)",
+      "",
+      "Called with the new quantity when an item is added or removed."
+     ],
+     [
+      "max",
+      "number",
+      "99",
+      "Most items one cart line can hold."
+     ],
+     [
+      "disabled",
+      "boolean",
+      "false",
+      "Blocks adding and stepping, and dims the button."
+     ],
+     [
+      "labels",
+      "Partial<{ add: string; increase: string; decrease: string; remove: string; quantity: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a drop on add, a tick per step and a crumple on remove. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "morphWidth",
+      "boolean",
+      "true",
+      "Resize the pill to fit each face (default). Turn it off and give it a\nwidth, for example `w-full`, to keep one size in both states."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "back-to-top": {
+  "title": "Back To Top",
+  "description": "A round back to top button whose ring fills as you scroll; it springs in past a threshold, its arrow turns primary at the end, and on press the arrow launches up and out as the page scrolls smoothly to the top.",
+  "use": [
+   "Long pages like docs, blogs or changelogs where readers need a quick way back up.",
+   "Scrollable panels, feeds or chat logs that should show how far down the reader is.",
+   "Any place that wants a compact scroll progress cue without a full width bar."
+  ],
+  "accessibility": [
+   "It is a real button with an accessible name, Back to top, that you can translate through labels, plus a tooltip with the same text.",
+   "It has a visible focus ring.",
+   "The ring and icon are hidden from screen readers.",
+   "While the button leaves, it is made inert so it cannot be clicked or focused mid exit.",
+   "With reduced motion the button fades in and out without rising, the arrow does not hop or launch (it still turns primary), there is no press scale, and the jump to the top is instant instead of smooth; the ring still tracks scroll position."
+  ],
+  "api": [
+   {
+    "name": "BackToTop",
+    "props": [
+     [
+      "target",
+      "RefObject<HTMLElement | null>",
+      "",
+      "The scroll container to watch and scroll."
+     ],
+     [
+      "threshold",
+      "number",
+      "300",
+      "How far the content must scroll before the button shows, in px."
+     ],
+     [
+      "labels",
+      "Partial<{ backToTop: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a rising lift when pressed. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "bookmark-button": {
+  "title": "Bookmark Button",
+  "description": "A save toggle that drops a filled ribbon into the bookmark from above, cuts a check into it and morphs the label to Saved.",
+  "use": [
+   "An article list or reader needs save for later.",
+   "A listings or job board lets people shortlist items.",
+   "A docs site lets readers pin pages."
+  ],
+  "accessibility": [
+   "It renders a button with aria-pressed and a steady accessible name, Save or Save {name}, so screen readers announce the state rather than a changing label.",
+   "With reduced motion the ribbon fades in and out instead of dropping."
+  ],
+  "api": [
+   {
+    "name": "BookmarkButton",
+    "props": [
+     [
+      "saved",
+      "boolean",
+      "",
+      "Whether the item is saved, for controlled use."
+     ],
+     [
+      "defaultSaved",
+      "boolean",
+      "false",
+      "The initial saved state when uncontrolled."
+     ],
+     [
+      "onSavedChange",
+      "((saved: boolean) => void)",
+      "",
+      "Called with the new state when the button is pressed."
+     ],
+     [
+      "showLabel",
+      "boolean",
+      "true",
+      "Show \"Save\" / \"Saved\" next to the icon. Icon only when false."
+     ],
+     [
+      "name",
+      "string",
+      "",
+      "What is being saved, for the accessible name (\"Save {name}\")."
+     ],
+     [
+      "labels",
+      "Partial<{ save: string; saved: string; saveName: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a soft drop on save and a tap on unsave. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "clap-button": {
+  "title": "Clap Button",
+  "description": "A clap button with a count: each tap smacks the hands together, fans out a small burst of lines and kicks a springy +N streak bubble while the total rolls up; holding claps at a steady rate, and at the cap the hands shake instead.",
+  "use": [
+   "Readers can show how much they liked a post, not just that they liked it.",
+   "You want a counter that rewards rapid taps with visible feedback.",
+   "You need a per-user limit on repeated reactions."
+  ],
+  "accessibility": [
+   "It is a real button.",
+   "Its accessible name carries the current total, like Clap, 128 claps, and adds limit reached at the cap, so the name stays current without announcing every tap.",
+   "The streak bubble, the burst and the visible digits are hidden from assistive tech.",
+   "Enter and Space clap, and holding Enter repeats.",
+   "Focus shows a visible ring.",
+   "With reduced motion the press scale, hand swing and pop, shake, line burst and bubble rise and kick are dropped; the bubble and count still change with opacity only."
+  ],
+  "api": [
+   {
+    "name": "ClapButton",
+    "props": [
+     [
+      "count",
+      "number",
+      "",
+      "Total claps from everyone, including the viewer's, for controlled use."
+     ],
+     [
+      "defaultCount",
+      "number",
+      "0",
+      "Total claps it starts with when uncontrolled."
+     ],
+     [
+      "onCountChange",
+      "((count: number) => void)",
+      "",
+      "Called with the new total after each clap."
+     ],
+     [
+      "claps",
+      "number",
+      "",
+      "Claps from this viewer, for controlled use."
+     ],
+     [
+      "defaultClaps",
+      "number",
+      "0",
+      "Claps from this viewer it starts with when uncontrolled."
+     ],
+     [
+      "onClapsChange",
+      "((claps: number) => void)",
+      "",
+      "Called with the viewer's new clap count after each clap."
+     ],
+     [
+      "maxClaps",
+      "number",
+      "50",
+      "Most claps one viewer can give. At the cap a press shakes the hands instead."
+     ],
+     [
+      "labels",
+      "Partial<{ label: string; labelMax: string; streak: string; max: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a pop per clap, rising with the streak, and a low tap at the cap. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "click-burst": {
+  "title": "Click Burst",
+  "description": "Wrap any clickable element and each click throws a small burst of stars and dots from the point you click: a moment of delight on a check, a like or a save.",
+  "use": [
+   "Ticking a task, finishing a step or completing a habit should feel rewarding.",
+   "A like, star or save button wants a small moment of delight.",
+   "A game, quiz or streak marks a correct answer."
+  ],
+  "accessibility": [
+   "The burst is drawn on a layer that is hidden from assistive technology and never takes pointer events, so the wrapped control works and is announced exactly as before.",
+   "A click from the keyboard bursts from the element's centre.",
+   "With reduced motion nothing is drawn."
+  ],
+  "api": [
+   {
+    "name": "ClickBurst",
+    "props": [
+     [
+      "children (required)",
+      "ReactNode",
+      "",
+      "The element to burst from: a checkbox, a button, a card. Its own clicks still work."
+     ],
+     [
+      "enabled",
+      "boolean",
+      "true",
+      "Whether a click bursts right now, e.g. only when a task is being checked, not unchecked."
+     ],
+     [
+      "origin",
+      "\"center\" | \"pointer\"",
+      "pointer",
+      "Where the burst starts: the click point, or the wrapper's centre. Keyboard clicks always use the centre."
+     ],
+     [
+      "count",
+      "number",
+      "12",
+      "How many pieces fly out."
+     ],
+     [
+      "spread",
+      "number",
+      "34",
+      "How far the pieces fly, in px."
+     ],
+     [
+      "colors",
+      "string[]",
+      "[\"#10b981\", \"#f59e0b\", \"#38bdf8\", \"var(--primary)\"]",
+      "Piece colours, any CSS colour."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "confetti": {
+  "title": "Confetti",
+  "description": "Confetti for success moments, called like a toast: confetti() from any handler throws a burst from a button or a point, on one canvas that exists only while pieces fall.",
+  "use": [
+   "A checkout, signup or upgrade just succeeded.",
+   "A user finishes onboarding, a streak or a big task.",
+   "A launch or announcement page wants a moment of delight on a button."
+  ],
+  "accessibility": [
+   "The canvas is hidden from assistive technology and never takes pointer events, so nothing under it is blocked.",
+   "Announce the success itself in text or a toast; confetti is decoration.",
+   "With reduced motion confetti() draws nothing and resolves at once."
+  ],
+  "api": [
+   {
+    "name": "confetti()",
+    "props": [
+     [
+      "origin",
+      "Element | { x: number; y: number }",
+      "",
+      "Where it starts: the middle of an element, or a point in the window. Without it, the middle of the window."
+     ],
+     [
+      "count",
+      "number",
+      "80",
+      "How many pieces."
+     ],
+     [
+      "colors",
+      "string[]",
+      "",
+      "What the pieces are made of. The accent and five others unless you say."
+     ],
+     [
+      "angle",
+      "number",
+      "90",
+      "Which way it goes, in degrees. 90 is straight up, 0 to the right."
+     ],
+     [
+      "spread",
+      "number",
+      "70",
+      "How wide it fans out, in degrees."
+     ],
+     [
+      "power",
+      "number",
+      "1",
+      "How hard it's thrown: 0.5 is a small pop."
+     ]
+    ]
+   }
+  ]
+ },
+ "delete-button": {
+  "title": "Delete Button",
+  "description": "A bin button that opens into a cross and a tick to confirm, then a spinner while it deletes, then a drawn check with Deleted.",
+  "use": [
+   "A list row, file or comment needs a delete that a stray click cannot trigger.",
+   "A settings page removes an API key, a member or a saved card.",
+   "A table action deletes in place without opening a dialog."
+  ],
+  "accessibility": [
+   "Every step is a real button with its own name: Delete, then Cancel and Confirm delete.",
+   "Opening the pair moves focus to Cancel, the safe choice, so Enter never deletes by accident.",
+   "Escape or moving focus away cancels.",
+   "The spinner is a status named Deleting and the result a status reading Deleted.",
+   "With reduced motion the steps crossfade without scaling or sliding."
+  ],
+  "api": [
+   {
+    "name": "DeleteButton",
+    "props": [
+     [
+      "onDelete",
+      "(() => unknown)",
+      "",
+      "Runs when the delete is confirmed. Return a promise to keep the spinner\nup until it settles; if it rejects, the button goes back to the bin."
+     ],
+     [
+      "disabled",
+      "boolean",
+      "false",
+      "Disable the bin button and dim the control."
+     ],
+     [
+      "labels",
+      "Partial<{ delete: string; confirm: string; cancel: string; deleting: string; deleted: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a tap to arm, a close on cancel and a crumple once deleted. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "download-button": {
+  "title": "Download Button",
+  "description": "A download where the whole button is the progress bar: colour sweeps across with drifting stripes, the label turns white as the fill passes, then it folds into a round check badge.",
+  "use": [
+   "A file, export or invoice downloads and the wait should be visible.",
+   "An app installs a model, plugin or offline pack in the background.",
+   "A report is generated before it can be saved."
+  ],
+  "accessibility": [
+   "It renders a real button that reports aria-busy while downloading, with a progressbar named Download progress carrying the current value so screen readers can follow it.",
+   "The white copy of the label is hidden from assistive technology.",
+   "When it finishes, the button is named Downloaded and a polite live region announces it.",
+   "With reduced motion the arrow and stripes stay still, the fill tracks progress without easing, and the fold happens without a spring."
+  ],
+  "api": [
+   {
+    "name": "DownloadButton",
+    "props": [
+     [
+      "onDownload",
+      "((report: (progress: number) => void) => unknown)",
+      "",
+      "Runs the download. Call `report` with progress from 0 to 1 to move the\nfill; return a promise to finish when it settles. Without it the fill\nruns on its own, as a demo."
+     ],
+     [
+      "labels",
+      "Partial<{ download: string; downloading: string; downloaded: string; progress: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a tap on start and a success chime when done. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "follow-button": {
+  "title": "Follow Button",
+  "description": "Follow in three beats: the pill closes into a circle with a spinner, a check draws itself in, then it opens into Following.",
+  "use": [
+   "A profile, creator page or people list needs follow and unfollow.",
+   "A newsletter or channel offers subscribe.",
+   "A team directory lets people watch a teammate's updates."
+  ],
+  "accessibility": [
+   "It renders a button with aria-pressed and a steady name, Follow or Follow {name}, so screen readers announce the state rather than a changing label.",
+   "With reduced motion labels and icons crossfade without rolling or blur."
+  ],
+  "api": [
+   {
+    "name": "FollowButton",
+    "props": [
+     [
+      "following",
+      "boolean",
+      "",
+      "Whether the user is following, for controlled use."
+     ],
+     [
+      "defaultFollowing",
+      "boolean",
+      "false",
+      "Whether it starts in the following state when uncontrolled."
+     ],
+     [
+      "onFollowingChange",
+      "((following: boolean) => void)",
+      "",
+      "Called with the new state when the button is clicked."
+     ],
+     [
+      "name",
+      "string",
+      "",
+      "Who is being followed, for the accessible name (\"Follow {name}\")."
+     ],
+     [
+      "labels",
+      "Partial<{ follow: string; following: string; unfollow: string; followName: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a crisp select on follow, lower on unfollow. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "like-button": {
+  "title": "Like Button",
+  "description": "A heart toggle that pops, throws a ring of sparks and rolls its count up when liked, and drains back quietly when unliked.",
+  "use": [
+   "A social feed, comment thread or gallery needs a like or favorite action.",
+   "A product card wants a wishlist heart with a little delight.",
+   "A changelog or blog wants readers to react to a post."
+  ],
+  "accessibility": [
+   "It renders a real button with aria-pressed, so screen readers announce it as a toggle named Like.",
+   "The count has screen reader text.",
+   "With reduced motion the burst and pop are skipped and only the colour and fill change."
+  ],
+  "api": [
+   {
+    "name": "LikeButton",
+    "props": [
+     [
+      "liked",
+      "boolean",
+      "",
+      "Whether the viewer has liked it, for controlled use."
+     ],
+     [
+      "defaultLiked",
+      "boolean",
+      "false",
+      "Whether it starts liked when uncontrolled."
+     ],
+     [
+      "onLikedChange",
+      "((liked: boolean) => void)",
+      "",
+      "Called with the new state when the button is pressed."
+     ],
+     [
+      "count",
+      "number",
+      "",
+      "Likes from everyone else. The viewer's own like is added on top."
+     ],
+     [
+      "labels",
+      "Partial<{ like: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a soft tap on like and unlike. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "lock-toggle": {
+  "title": "Lock Toggle",
+  "description": "A padlock whose shackle drops home with a knock as the body fills solid and the key turns, then pops up and swings open on unlock.",
+  "use": [
+   "A document, field or layer can be locked against edits.",
+   "A privacy setting makes something public or private.",
+   "A canvas or design tool locks an object in place."
+  ],
+  "accessibility": [
+   "It renders a real button named Lock with aria-pressed showing the state, while the visible word changes.",
+   "With reduced motion the shackle changes position without moving, the key does not turn, and only the fill fades."
+  ],
+  "api": [
+   {
+    "name": "LockToggle",
+    "props": [
+     [
+      "locked",
+      "boolean",
+      "",
+      "Whether the padlock is locked, for controlled use."
+     ],
+     [
+      "defaultLocked",
+      "boolean",
+      "true",
+      "Whether it starts locked when uncontrolled."
+     ],
+     [
+      "onLockedChange",
+      "((locked: boolean) => void)",
+      "",
+      "Called with the next state when the padlock is toggled."
+     ],
+     [
+      "showLabel",
+      "boolean",
+      "true",
+      "Show Locked / Unlocked next to the padlock."
+     ],
+     [
+      "labels",
+      "Partial<{ lock: string; locked: string; unlocked: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a low press on lock and a light tap on unlock. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "message-status": {
+  "title": "Message Status",
+  "description": "Delivery badges for chat: a progress ring closes into a check badge, a second badge slides out from behind it, and both fill blue when read.",
+  "use": [
+   "A chat or support inbox shows whether a message arrived and was read.",
+   "An AI chat shows a message moving from sending to sent.",
+   "A notification or email log shows delivery state per row."
+  ],
+  "accessibility": [
+   "Without a label it is an image named after its state, such as Delivered.",
+   "With showLabel the visible word names it.",
+   "With reduced motion the ring and badges appear without filling, sliding or popping, and the colour simply changes."
+  ],
+  "api": [
+   {
+    "name": "MessageStatus",
+    "props": [
+     [
+      "status (required)",
+      "\"sending\" | \"sent\" | \"delivered\" | \"read\"",
+      "",
+      "Delivery stage. Moving forward animates the badges to the next state."
+     ],
+     [
+      "showLabel",
+      "boolean",
+      "false",
+      "Show the status as a word next to the badges."
+     ],
+     [
+      "labels",
+      "Partial<{ sending: string; sent: string; delivered: string; read: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "mute-toggle": {
+  "title": "Mute Toggle",
+  "description": "A speaker that recoils as its waves fold back in and a slash cuts through it, then pumps the waves back out with a ripple on unmute.",
+  "use": [
+   "A video, call or audio player needs a mute control.",
+   "A game or app toggles sound effects.",
+   "A notification setting silences alerts."
+  ],
+  "accessibility": [
+   "It renders a real button named Mute with aria-pressed showing the state.",
+   "With reduced motion the waves fade instead of folding, the slash appears at once, and the speaker and ripple stay still."
+  ],
+  "api": [
+   {
+    "name": "MuteToggle",
+    "props": [
+     [
+      "muted",
+      "boolean",
+      "",
+      "Whether sound is muted, for controlled use."
+     ],
+     [
+      "defaultMuted",
+      "boolean",
+      "false",
+      "Whether it starts muted when uncontrolled."
+     ],
+     [
+      "onMutedChange",
+      "((muted: boolean) => void)",
+      "",
+      "Called with the new muted state when the button is pressed."
+     ],
+     [
+      "labels",
+      "Partial<{ mute: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a falling snap on mute and a rising one on unmute. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "notification-bell": {
+  "title": "Notification Bell",
+  "description": "A bell that swings from its top with ring waves and a lagging clapper; the badge pops from its shoulder, bumps on each new count, and tucks back in when read.",
+  "use": [
+   "An app header shows unread notifications.",
+   "An inbox or activity feed signals new items.",
+   "A support or chat widget shows waiting messages."
+  ],
+  "accessibility": [
+   "It renders a real button named Notifications, or Notifications, 3 unread when there are some, so the count is read out.",
+   "With reduced motion the bell does not swing or nod, there are no ring waves, and the badge fades in and out without scaling."
+  ],
+  "api": [
+   {
+    "name": "NotificationBell",
+    "props": [
+     [
+      "count",
+      "number",
+      "",
+      "Unread count."
+     ],
+     [
+      "defaultCount",
+      "number",
+      "0",
+      "The initial unread count when uncontrolled."
+     ],
+     [
+      "onCountChange",
+      "((count: number) => void)",
+      "",
+      "Called with 0 when the bell is pressed, and with any count you set."
+     ],
+     [
+      "max",
+      "number",
+      "9",
+      "Counts above this show as \"9+\"."
+     ],
+     [
+      "labels",
+      "Partial<{ notifications: string; unread: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a small bell when the count goes up and a tap when it is cleared. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "pin-button": {
+  "title": "Pin Button",
+  "description": "A pin toggle: pinning lifts and leans the pin, then drops it into place with a bounce while a shadow grows under the tip, a ring pulses where it lands and the head fills; unpinning pops it up and back to the outline, faster.",
+  "use": [
+   "Pinning notes, chats or files to the top of a list.",
+   "Keeping a key item in view in a feed or sidebar.",
+   "An icon-only pin action on list rows."
+  ],
+  "accessibility": [
+   "It is a real button with aria-pressed, and its name stays Pin (or Pin {name} when you pass name), so screen readers announce the state change instead of a new label.",
+   "The icon and the morphing label are hidden from assistive tech.",
+   "Icon-only mode adds a tooltip with the same name.",
+   "Focus shows a visible ring.",
+   "With reduced motion the pin does not lift, lean, bounce or pulse, and the press does not scale; the fill and color still change."
+  ],
+  "api": [
+   {
+    "name": "PinButton",
+    "props": [
+     [
+      "pinned",
+      "boolean",
+      "",
+      "Whether the item is pinned, for controlled use."
+     ],
+     [
+      "defaultPinned",
+      "boolean",
+      "false",
+      "Whether it starts pinned when uncontrolled."
+     ],
+     [
+      "onPinnedChange",
+      "((pinned: boolean) => void)",
+      "",
+      "Called with the next state when the pin is toggled."
+     ],
+     [
+      "showLabel",
+      "boolean",
+      "true",
+      "Show Pin / Pinned next to the icon. Icon only, with a tooltip, when false."
+     ],
+     [
+      "name",
+      "string",
+      "",
+      "What is being pinned, for the accessible name (\"Pin {name}\")."
+     ],
+     [
+      "labels",
+      "Partial<{ pin: string; pinned: string; pinName: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a snap on pin and a soft lift on unpin. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "poll-vote": {
+  "title": "Poll Vote",
+  "description": "A one-tap poll: your ring fills with a check, your bar leads a wave of bars to their shares, and the percentages and vote total count up.",
+  "use": [
+   "A blog post, community or newsletter asks a quick question.",
+   "A product page collects feedback with one tap.",
+   "A team chooses between a few options."
+  ],
+  "accessibility": [
+   "Each option is a button with aria-pressed; after voting its name includes its share, such as Springs, 43%.",
+   "Your vote is announced in a polite live region.",
+   "The vote total under the list is plain text.",
+   "With reduced motion the bars and numbers jump to their values and the ring fades instead of popping."
+  ],
+  "api": [
+   {
+    "name": "PollVote",
+    "props": [
+     [
+      "options (required)",
+      "PollOption[]",
+      "",
+      "The choices, each with an id, label and vote count before the viewer's vote."
+     ],
+     [
+      "value",
+      "string | null",
+      "",
+      "The viewer's choice, or null before they vote."
+     ],
+     [
+      "defaultValue",
+      "string | null",
+      "null",
+      "The initial choice when uncontrolled."
+     ],
+     [
+      "onValueChange",
+      "((value: string | null) => void)",
+      "",
+      "Called with the option id when the viewer votes or changes their vote."
+     ],
+     [
+      "labels",
+      "Partial<{ poll: string; percent: string; voted: string; votes: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a crisp select on a vote. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root fieldset."
+     ]
+    ]
+   }
+  ]
+ },
+ "refresh-button": {
+  "title": "Refresh Button",
+  "description": "Arrows that wind back, spin up into a breathing spinner arc, then coast to land upright and hand over to a check as Refresh morphs to Updated.",
+  "use": [
+   "A feed, table or dashboard refetches its data on demand.",
+   "A sync or status check runs from a toolbar.",
+   "A preview rebuilds after a change."
+  ],
+  "accessibility": [
+   "It renders a real button whose name follows its label and reports aria-busy while refreshing.",
+   "With reduced motion the arrows stay still and the steps crossfade."
+  ],
+  "api": [
+   {
+    "name": "RefreshButton",
+    "props": [
+     [
+      "onRefresh",
+      "(() => unknown)",
+      "",
+      "Runs the refresh. Return a promise to keep spinning until it settles."
+     ],
+     [
+      "labels",
+      "Partial<{ refresh: string; refreshing: string; updated: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a tap on refresh and a crisp select once updated. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "resend-button": {
+  "title": "Resend Button",
+  "description": "A resend code button that is its own timer: a primary tint charges across the pill as the seconds roll down, then it turns solid with a spinning arrow, sends, and pops a check with Code sent.",
+  "use": [
+   "Sign in or sign up flows that send a one-time code by SMS or email.",
+   "Email verification screens with a rate limit on resends.",
+   "Any action that must wait a set time before it can run again."
+  ],
+  "accessibility": [
+   "It is a real button with a steady name, Resend code.",
+   "During the cooldown it uses aria-disabled instead of disabled, so it stays focusable, and an aria-describedby text reads the time left.",
+   "While sending it sets aria-busy.",
+   "A polite live region speaks when the button becomes available and when a code is sent, never on each second.",
+   "The labels are stacked in one cell so the width never shifts.",
+   "With reduced motion the charge steps once a second instead of filling smoothly, icons fade without scaling or spinning, the spinner stays still and the press scale is dropped."
+  ],
+  "api": [
+   {
+    "name": "ResendButton",
+    "props": [
+     [
+      "seconds",
+      "number",
+      "30",
+      "Length of the cooldown, in seconds."
+     ],
+     [
+      "onResend",
+      "(() => unknown)",
+      "",
+      "Sends the code again. Return a promise to show Sending until it settles; Code sent shows once it resolves, then the cooldown restarts."
+     ],
+     [
+      "startOnMount",
+      "boolean",
+      "true",
+      "Start in the cooldown, as right after the first code was sent."
+     ],
+     [
+      "onAvailable",
+      "(() => void)",
+      "",
+      "Called once the cooldown ends and the button can be pressed again."
+     ],
+     [
+      "labels",
+      "Partial<{ resend: string; cooldown: string; sending: string; sent: string; wait: string; available: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a send on press and a ping once it can resend. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "send-button": {
+  "title": "Send Button",
+  "description": "A send you can watch go: the paper plane winds up and takes off with a contrail, dots bounce while it sends, a check pops in, and the plane loops back.",
+  "use": [
+   "A chat, comment or contact form sends a message.",
+   "An invite, feedback or support request goes out.",
+   "An email or newsletter is sent from a dashboard."
+  ],
+  "accessibility": [
+   "It renders a real button whose name follows its label and reports aria-busy while sending.",
+   "With reduced motion the plane does not fly, there is no contrail, the dots hold still and the steps crossfade."
+  ],
+  "api": [
+   {
+    "name": "SendButton",
+    "props": [
+     [
+      "onSend",
+      "(() => unknown)",
+      "",
+      "Runs the send. Return a promise to keep Sending up until it settles."
+     ],
+     [
+      "labels",
+      "Partial<{ send: string; sending: string; sent: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a swish as the plane leaves and a success chime once sent. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "share-button": {
+  "title": "Share Button",
+  "description": "A round share button that fans its actions out on an arc, names each on hover, and turns the chosen one into a check. You decide what each action does.",
+  "use": [
+   "A post, product or doc page offers sharing without a modal.",
+   "A dashboard shares a report or invite link.",
+   "Any small set of related actions should open from one button."
+  ],
+  "accessibility": [
+   "The button reports aria-expanded and is named Share, or Close while open.",
+   "Every action is a named button; opening by keyboard moves focus to the first, arrow keys walk the fan, and Escape closes and returns focus.",
+   "While the fan folds home it stops taking input.",
+   "With reduced motion the actions appear in place without flying."
+  ],
+  "api": [
+   {
+    "name": "ShareButton",
+    "props": [
+     [
+      "actions",
+      "ShareAction[]",
+      "",
+      "Replace the default copy link, email and message actions."
+     ],
+     [
+      "onAction",
+      "((id: string) => unknown)",
+      "",
+      "Called with the action's id. The button does no sharing of its own:\ncopy the link, open a composer or call your API here. Return a promise\nto show the check once it settles; if it rejects, the fan stays open."
+     ],
+     [
+      "labels",
+      "Partial<{ share: string; close: string; copy: string; copied: string; email: string; message: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play open and close swishes for the fan and a success chime when an action is done. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "status-icon": {
+  "title": "Status Icon",
+  "description": "One status icon that morphs instead of swapping: a breathing arc spins while syncing, then sweeps on to close the ring, which fills green, amber or red as a white check, exclamation or cross draws in.",
+  "use": [
+   "A save, sync or upload shows its progress and result in one spot.",
+   "A list or table marks each row's job as running, done or failed.",
+   "A status line next to text needs an icon that changes with it."
+  ],
+  "accessibility": [
+   "It renders with the img role and a name for its state, such as Syncing or Done, which you can translate with labels.",
+   "Pass decorative when nearby text already says the status, and it is hidden from assistive technology.",
+   "With reduced motion the arc does not spin and marks fade in instead of drawing."
+  ],
+  "api": [
+   {
+    "name": "StatusIcon",
+    "props": [
+     [
+      "status",
+      "\"success\" | \"warning\" | \"idle\" | \"error\" | \"syncing\"",
+      "idle",
+      "Which state to show. The icon morphs from one state to the next."
+     ],
+     [
+      "size",
+      "number",
+      "20",
+      "Width and height in px."
+     ],
+     [
+      "decorative",
+      "boolean",
+      "false",
+      "Hides the icon from assistive technology, for when nearby text already says the status."
+     ],
+     [
+      "labels",
+      "Partial<{ idle: string; syncing: string; success: string; warning: string; error: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ },
+ "task-check": {
+  "title": "Task Check",
+  "description": "A to-do row whose round box pops full with a bouncy check and a ripple, then a wavy pen stroke strikes through the task text and springs straight as it dims, retracting faster on undo.",
+  "use": [
+   "Checking off items in a to-do list or checklist.",
+   "Marking steps done in an onboarding or setup list.",
+   "Ticking off subtasks inside a card or drawer."
+  ],
+  "accessibility": [
+   "It is a native checkbox input labelled by the task text, so clicking the text toggles it, Space toggles it from the keyboard, and screen readers announce it as checked or not checked.",
+   "A focus ring shows around the circle on keyboard focus.",
+   "With no text it falls back to the name Task, which can be translated through labels.",
+   "With reduced motion the press, bounce, ripple, nudge and drawing movement are dropped, and the strike is straight from the start: the fill, check mark and strike line fade in and out, and the text color still changes."
+  ],
+  "api": [
+   {
+    "name": "TaskCheck",
+    "props": [
+     [
+      "checked",
+      "boolean",
+      "",
+      "Whether the task is done, for controlled use."
+     ],
+     [
+      "defaultChecked",
+      "boolean",
+      "false",
+      "Whether the task starts done when uncontrolled."
+     ],
+     [
+      "onCheckedChange",
+      "((checked: boolean) => void)",
+      "",
+      "Called with the next state when the task is checked or unchecked."
+     ],
+     [
+      "children",
+      "ReactNode",
+      "",
+      "The task text. It is the checkbox's label and is truncated to one line."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root label element."
+     ],
+     [
+      "labels",
+      "Partial<{ task: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a check on done and a light tap on undo. Heard only while sounds are on; `false` keeps this one quiet."
+     ]
+    ]
+   }
+  ]
+ },
+ "upvote-button": {
+  "title": "Upvote Button",
+  "description": "A vote toggle that fills with colour from the bottom as the arrow shoots out the top, a +1 floats away and the count rolls up.",
+  "use": [
+   "A launch board, feature request list or forum ranks posts by votes.",
+   "A roadmap lets users vote on what ships next.",
+   "A Q and A page lets people upvote the best answer."
+  ],
+  "accessibility": [
+   "It renders a button with aria-pressed named Upvote, and the count is read from screen reader text.",
+   "Give each button a unique name in lists through labels.",
+   "With reduced motion the fill and arrow change at once, the +1 is skipped and digits fade instead of rolling."
+  ],
+  "api": [
+   {
+    "name": "UpvoteButton",
+    "props": [
+     [
+      "voted",
+      "boolean",
+      "",
+      "Whether the viewer has voted, for controlled use."
+     ],
+     [
+      "defaultVoted",
+      "boolean",
+      "false",
+      "Whether the viewer starts voted when uncontrolled."
+     ],
+     [
+      "onVotedChange",
+      "((voted: boolean) => void)",
+      "",
+      "Called with the next state when the viewer votes or takes it back."
+     ],
+     [
+      "count (required)",
+      "number",
+      "",
+      "Votes from everyone else. The viewer's own vote is added on top."
+     ],
+     [
+      "orientation",
+      "\"horizontal\" | \"vertical\"",
+      "vertical",
+      "Stack the arrow above the count, or place them side by side."
+     ],
+     [
+      "labels",
+      "Partial<{ upvote: string; }>",
+      "",
+      "Override any built-in string, e.g. for translation."
+     ],
+     [
+      "sound",
+      "boolean",
+      "true",
+      "Play a rising snap on vote and a falling one on unvote. Heard only while sounds are on; `false` keeps this one quiet."
+     ],
+     [
+      "className",
+      "string",
+      "",
+      "Classes merged onto the root element."
+     ]
+    ]
+   }
+  ]
+ }
+}

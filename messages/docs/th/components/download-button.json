@@ -1,0 +1,16 @@
+{
+  "A download button that is its own progress bar.": "ปุ่มดาวน์โหลดที่เป็นแถบความคืบหน้าในตัว",
+  "Example": "ตัวอย่าง",
+  "A file, export or invoice downloads and the wait should be visible.": "ดาวน์โหลดไฟล์ รายงาน หรือใบแจ้งหนี้ ที่อยากให้เห็นว่าต้องรอ",
+  "An app installs a model, plugin or offline pack in the background.": "แอปที่ติดตั้งโมเดล ปลั๊กอิน หรือข้อมูลออฟไลน์อยู่เบื้องหลัง",
+  "A report is generated before it can be saved.": "รายงานที่ต้องสร้างก่อนถึงจะบันทึกได้",
+  "When nobody can tell how far along it is, use a Button with a Spinner.": "ถ้าไม่รู้ว่าไปถึงไหนแล้ว ใช้ Button กับ Spinner แทน",
+  "It renders a real button that reports aria-busy while downloading, with a progressbar named Download progress carrying the current value so screen readers can follow it.": "เป็นปุ่มจริงที่บอก aria-busy ระหว่างดาวน์โหลด และมี progressbar ชื่อ Download progress บอกค่าปัจจุบัน screen reader จึงตามได้",
+  "The white copy of the label is hidden from assistive technology.": "screen reader ไม่อ่านข้อความสีขาวที่ซ้อนอยู่",
+  "When it finishes, the button is named Downloaded and a polite live region announces it.": "พอเสร็จปุ่มจะชื่อ Downloaded และ screen reader จะอ่านให้ฟัง (live region แบบ polite)",
+  "With reduced motion the arrow and stripes stay still, the fill tracks progress without easing, and the fold happens without a spring.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน ลูกศรกับลายทางจะอยู่นิ่ง แถบเต็มขึ้นตามจริง และปุ่มหุบโดยไม่เด้ง",
+  "Runs the download. Call `report` with progress from 0 to 1 to move the\nfill; return a promise to finish when it settles. Without it the fill\nruns on its own, as a demo.": "เริ่มดาวน์โหลด เรียก `report` พร้อมค่า 0 ถึง 1 เพื่อขยับแถบ และคืน promise มาเพื่อบอกว่าเสร็จเมื่อไร ถ้าไม่ใส่แถบจะวิ่งเองเหมือนในตัวอย่าง",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a tap on start and a success chime when done. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงแตะตอนเริ่ม และเสียงสำเร็จตอนเสร็จ ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

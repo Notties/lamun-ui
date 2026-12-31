@@ -1,0 +1,19 @@
+{
+  "Vote for something: the button fills from below and the count rolls up.": "โหวตให้ ปุ่มเต็มสีจากล่างขึ้นบน และตัวเลขเลื่อนขึ้น",
+  "Example": "ตัวอย่าง",
+  "A launch board, feature request list or forum ranks posts by votes.": "หน้ารวมของใหม่ รายการฟีเจอร์ที่ขอ หรือฟอรัม ที่เรียงตามจำนวนโหวต",
+  "A roadmap lets users vote on what ships next.": "แผนงานที่ให้คนใช้ช่วยโหวตว่าจะทำอะไรต่อ",
+  "A Q and A page lets people upvote the best answer.": "หน้าถามตอบ ที่โหวตให้คำตอบที่ดีที่สุด",
+  "When it's about liking something, not ranking it, use Like Button.": "ถ้ากดเพราะชอบ ไม่ได้ใช้จัดอันดับ ใช้ Like Button แทน",
+  "It renders a button with aria-pressed named Upvote, and the count is read from screen reader text.": "เป็นปุ่มที่มี aria-pressed ชื่อ Upvote และตัวเลขมีข้อความให้ screen reader อ่าน",
+  "Give each button a unique name in lists through labels.": "ถ้ามีหลายปุ่มในรายการ ตั้งชื่อแต่ละปุ่มไม่ให้ซ้ำกันผ่าน labels",
+  "With reduced motion the fill and arrow change at once, the +1 is skipped and digits fade instead of rolling.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน สีกับลูกศรเปลี่ยนทันที ไม่มี +1 ลอยขึ้น และตัวเลขจางสลับกันแทนการเลื่อน",
+  "Whether the viewer has voted, for controlled use.": "คนที่ดูอยู่โหวตแล้วหรือยัง ใส่เมื่ออยากคุมเองจากโค้ด",
+  "Whether the viewer starts voted when uncontrolled.": "โหวตแล้วหรือยังตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with the next state when the viewer votes or takes it back.": "ทำงานเมื่อโหวตหรือถอนโหวต และส่งสถานะใหม่มาให้",
+  "Votes from everyone else. The viewer's own vote is added on top.": "จำนวนโหวตจากคนอื่น ๆ ของคนที่ดูอยู่จะบวกเพิ่มให้เอง",
+  "Stack the arrow above the count, or place them side by side.": "วางลูกศรไว้บนตัวเลข หรือวางข้างกัน",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a rising snap on vote and a falling one on unvote. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงเปาะไล่ขึ้นตอนโหวต และไล่ลงตอนถอนโหวต ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

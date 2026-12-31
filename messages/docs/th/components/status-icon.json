@@ -1,0 +1,18 @@
+{
+  "One icon that moves from working to done, needs a look or failed, without swapping.": "ไอคอนเดียวที่เปลี่ยนจากกำลังทำ เป็นเสร็จ ควรดู หรือไม่สำเร็จ โดยไม่ต้องสลับไอคอน",
+  "Example": "ตัวอย่าง",
+  "Beside words": "ข้าง ๆ ข้อความ",
+  "`decorative` leaves the reading to the text next to it.": "`decorative` ให้ screen reader อ่านแค่ข้อความข้าง ๆ",
+  "A save, sync or upload shows its progress and result in one spot.": "บอกความคืบหน้าและผลของการบันทึก ซิงก์ หรืออัปโหลดในที่เดียว",
+  "A list or table marks each row's job as running, done or failed.": "รายการหรือตารางที่บอกว่างานในแต่ละแถวกำลังทำ เสร็จ หรือไม่สำเร็จ",
+  "A status line next to text needs an icon that changes with it.": "บรรทัดบอกสถานะที่ไอคอนต้องเปลี่ยนไปพร้อมข้อความ",
+  "For a status that doesn't change while people look at it, use Badge.": "ถ้าสถานะไม่ได้เปลี่ยนระหว่างที่ดูอยู่ ใช้ Badge แทน",
+  "It renders with the img role and a name for its state, such as Syncing or Done, which you can translate with labels.": "ใช้ role img และมีชื่อตามสถานะ เช่น Syncing หรือ Done แปลได้ผ่าน labels",
+  "Pass decorative when nearby text already says the status, and it is hidden from assistive technology.": "ถ้ามีข้อความข้าง ๆ บอกสถานะอยู่แล้ว ใส่ decorative เพื่อไม่ให้ screen reader อ่านซ้ำ",
+  "With reduced motion the arc does not spin and marks fade in instead of drawing.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน เส้นโค้งจะไม่หมุน และเครื่องหมายจางขึ้นแทนการวาดเส้น",
+  "Which state to show. The icon morphs from one state to the next.": "จะให้แสดงสถานะไหน ไอคอนจะค่อย ๆ เปลี่ยนไปหา",
+  "Width and height in px.": "ความกว้างและสูง เป็น px",
+  "Hides the icon from assistive technology, for when nearby text already says the status.": "ไม่ให้ screen reader อ่านไอคอน ใช้เมื่อข้อความข้าง ๆ บอกสถานะอยู่แล้ว",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

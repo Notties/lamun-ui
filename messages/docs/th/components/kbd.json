@@ -1,0 +1,15 @@
+{
+  "Keycaps for keyboard shortcuts, on their own or inside tooltips, inputs and buttons.": "ปุ่มคีย์บอร์ดเล็ก ๆ ไว้บอกคีย์ลัด ใช้เดี่ยว ๆ หรือใส่ใน tooltip ช่องกรอก และปุ่มก็ได้",
+  "Kbd": "Kbd",
+  "Shortcut list": "รายการคีย์ลัด",
+  "Label on the left, keys on the right.": "ชื่ออยู่ซ้าย ปุ่มอยู่ขวา",
+  "In a sentence": "อยู่ในประโยค",
+  "It sits on the line without pushing the lines apart.": "อยู่ในบรรทัดได้พอดี ไม่ทำให้บรรทัดห่างขึ้น",
+  "One after the other": "กดทีละปุ่มต่อกัน",
+  "“Then” tells it apart from keys held together.": "คำว่า “แล้ว” บอกให้รู้ว่ากดทีละปุ่ม ไม่ใช่กดพร้อมกัน",
+  "On a button and a field": "บนปุ่มและในช่องกรอก",
+  "On a filled button the keycaps turn see-through by themselves.": "บนปุ่มที่มีสีพื้น คีย์ลัดจะโปร่งแสงให้เอง",
+  "Write a shortcut once with `KbdGroup keys`: `keys={[\"mod\", \"K\"]}` shows ⌘ K on a Mac and Ctrl K elsewhere. `ctrl`, `alt` and `shift` use the Mac symbols on a Mac; other keys show as written. The page first renders the Ctrl version, so a Mac switches right after it loads.": "เขียนคีย์ลัดครั้งเดียวด้วย `KbdGroup keys` เช่น `keys={[\"mod\", \"K\"]}` บน Mac จะเห็น ⌘ K เครื่องอื่นเห็น Ctrl K ส่วน `ctrl` `alt` และ `shift` บน Mac จะเป็นสัญลักษณ์ของ Mac ปุ่มอื่นแสดงตามที่เขียน ตอนหน้าเพิ่งเปิดจะเป็นแบบ Ctrl ก่อน แล้วบน Mac จะเปลี่ยนให้ทันที",
+  "Every key gets its own keycap; don't join keys with + in one `Kbd`.": "ปุ่มละ 1 `Kbd` อย่าเอาหลายปุ่มมาต่อกันด้วย + ในอันเดียว",
+  "Inside a tooltip the keycap inverts, and on a primary or destructive button it turns translucent.": "ใน tooltip สีจะกลับกัน (พื้นอ่อนตัวเข้ม) ส่วนบนปุ่มหลักหรือปุ่มลบจะโปร่งแสง"
+}

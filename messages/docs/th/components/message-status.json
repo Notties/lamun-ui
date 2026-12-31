@@ -1,0 +1,15 @@
+{
+  "Where a message is: sending, sent, delivered or read.": "ข้อความไปถึงไหนแล้ว กำลังส่ง ส่งแล้ว ถึงแล้ว หรืออ่านแล้ว",
+  "Example": "ตัวอย่าง",
+  "A chat or support inbox shows whether a message arrived and was read.": "แชตหรือกล่องข้อความฝ่ายช่วยเหลือ ที่บอกว่าถึงและอ่านแล้วหรือยัง",
+  "An AI chat shows a message moving from sending to sent.": "แชต AI ที่บอกว่ากำลังส่งหรือส่งแล้ว",
+  "A notification or email log shows delivery state per row.": "ประวัติการแจ้งเตือนหรืออีเมล ที่บอกผลการส่งในแต่ละแถว",
+  "For a job with a result, such as a sync or an upload, use Status Icon.": "ถ้าเป็นงานที่มีผลลัพธ์ เช่น ซิงก์หรืออัปโหลด ใช้ Status Icon แทน",
+  "Without a label it is an image named after its state, such as Delivered.": "ถ้าไม่มีข้อความ จะเป็นภาพที่ชื่อตรงกับสถานะ เช่น Delivered",
+  "With showLabel the visible word names it.": "ถ้าใส่ showLabel จะใช้คำที่เห็นเป็นชื่อ",
+  "With reduced motion the ring and badges appear without filling, sliding or popping, and the colour simply changes.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน วงแหวนกับเครื่องหมายจะขึ้นมาเลยโดยไม่เลื่อนหรือเด้ง และสีเปลี่ยนทันที",
+  "Delivery stage. Moving forward animates the badges to the next state.": "ส่งไปถึงขั้นไหนแล้ว พอไปขั้นถัดไป เครื่องหมายจะค่อย ๆ เปลี่ยนตาม",
+  "Show the status as a word next to the badges.": "แสดงสถานะเป็นคำข้างเครื่องหมาย",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

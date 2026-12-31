@@ -1,0 +1,22 @@
+{
+  "A modal window over a dimmed page, with 24px corners and a soft shadow.": "หน้าต่างที่ลอยขึ้นมา หน้าข้างหลังมืดลง มุมมน 24px เงานุ่ม ๆ",
+  "Dialog": "Dialog",
+  "With an icon": "มีไอคอน",
+  "An `IconTile` before the title says what it's about at a glance.": "ใส่ `IconTile` ไว้หน้าหัวข้อ มองแวบเดียวก็รู้ว่าเรื่องอะไร",
+  "Long content": "เนื้อหายาว",
+  "The body scrolls; the title and buttons stay.": "เลื่อนเฉพาะเนื้อหา หัวข้อกับปุ่มอยู่กับที่",
+  "Form": "ฟอร์ม",
+  "Submitting closes it once the data is right.": "กดส่งแล้วจะปิดให้ ถ้ากรอกถูกหมด",
+  "Without a close button": "ไม่มีปุ่มปิด",
+  "When people have to pick one of the buttons.": "ใช้เมื่อต้องเลือกปุ่มใดปุ่มหนึ่งก่อน",
+  "Unsaved changes": "ยังไม่ได้บันทึก",
+  "Closing asks first, but only when something was typed.": "ถ้าพิมพ์อะไรไว้แล้ว จะถามก่อนปิด",
+  "Saves, then closes": "บันทึกเสร็จแล้วค่อยปิด",
+  "It stays open while saving, so an error has a place to show.": "ระหว่างบันทึกจะยังไม่ปิด ถ้าไม่สำเร็จจะได้บอกตรงนี้",
+  "Wide, with two sides": "แบบกว้าง มีสองฝั่ง",
+  "Settings on the right follow what's picked on the left.": "เลือกหมวดทางซ้าย ค่าทางขวาจะเปลี่ยนตาม",
+  "In steps": "ทีละขั้น",
+  "One question at a time, with a way back.": "ถามทีละข้อ และย้อนกลับได้",
+  "From the bottom on a phone": "บนมือถือเลื่อนขึ้นมาจากข้างล่าง",
+  "A dialog with a mouse, a sheet under the thumb. Make the window narrow to see it.": "บนคอมเป็น dialog บนมือถือเป็น sheet ลองย่อหน้าต่างให้แคบลงแล้วดู"
+}

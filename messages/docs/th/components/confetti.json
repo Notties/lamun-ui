@@ -1,0 +1,19 @@
+{
+  "A burst of paper for something worth celebrating, called like a toast.": "กระดาษสีโปรยลงมาตอนมีเรื่องน่าฉลอง เรียกใช้เหมือน toast",
+  "Example": "ตัวอย่าง",
+  "Smaller, or in your colors": "เล็กลง หรือใช้สีของเรา",
+  "`count` and `power` set how big it is, `colors` what it's made of.": "`count` กับ `power` กำหนดว่าเยอะและแรงแค่ไหน `colors` กำหนดสี",
+  "A checkout, signup or upgrade just succeeded.": "จ่ายเงิน สมัคร หรืออัปเกรดสำเร็จ",
+  "A user finishes onboarding, a streak or a big task.": "ตั้งค่าครั้งแรกครบ ทำต่อเนื่องได้ตามเป้า หรือจบงานใหญ่",
+  "A launch or announcement page wants a moment of delight on a button.": "หน้าเปิดตัวหรือประกาศข่าว ที่อยากให้ปุ่มมีลูกเล่น",
+  "For everyday saves, use a toast. Confetti means something only while it's rare.": "ถ้าแค่บันทึกทั่วไป ใช้ toast แทน กระดาษสีมีความหมายเมื่อเห็นไม่บ่อย",
+  "The canvas is hidden from assistive technology and never takes pointer events, so nothing under it is blocked.": "screen reader ไม่อ่าน canvas และ canvas ไม่รับเมาส์ ของข้างใต้จึงกดได้ตามปกติ",
+  "Announce the success itself in text or a toast; confetti is decoration.": "บอกว่าสำเร็จด้วยข้อความหรือ toast เสมอ กระดาษสีเป็นแค่ของตกแต่ง",
+  "With reduced motion confetti() draws nothing and resolves at once.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน confetti() จะไม่วาดอะไรและจบทันที",
+  "Where it starts: the middle of an element, or a point in the window. Without it, the middle of the window.": "เริ่มจากตรงไหน จะใส่ element เพื่อเริ่มจากตรงกลางของมัน หรือใส่จุดบนหน้าต่างก็ได้ ถ้าไม่ใส่จะเริ่มจากกลางหน้าต่าง",
+  "How many pieces.": "มีกี่ชิ้น",
+  "What the pieces are made of. The accent and five others unless you say.": "สีของกระดาษ ถ้าไม่ใส่จะใช้สีหลักกับอีก 5 สี",
+  "Which way it goes, in degrees. 90 is straight up, 0 to the right.": "พุ่งไปทางไหน เป็นองศา 90 คือขึ้นตรง ๆ 0 คือไปทางขวา",
+  "How wide it fans out, in degrees.": "กระจายกว้างแค่ไหน เป็นองศา",
+  "How hard it's thrown: 0.5 is a small pop.": "พุ่งแรงแค่ไหน 0.5 คือเบา ๆ"
+}

@@ -1,0 +1,15 @@
+{
+  "Menus of actions and options, with one highlight that glides between the rows.": "เมนูคำสั่งและตัวเลือก ชี้แถวไหน แถบไฮไลต์จะเลื่อนตามไป",
+  "Actions": "คำสั่ง",
+  "Options": "ตัวเลือก",
+  "With a header": "มีชื่อผู้ใช้ข้างบน",
+  "Who is signed in, then groups of links.": "บอกว่าใครล็อกอินอยู่ แล้วตามด้วยลิงก์ที่แบ่งเป็นกลุ่ม",
+  "Sides": "เปิดด้านไหนก็ได้",
+  "Opens on any side and flips when there's no room.": "เปิดได้ทุกด้าน ถ้าที่ไม่พอจะย้ายไปอีกด้านให้เอง",
+  "Pick several": "เลือกได้หลายอัน",
+  "It stays open while you choose, and the button counts.": "เมนูเปิดค้างไว้ให้เลือกต่อ และปุ่มบอกว่าเลือกไปกี่อัน",
+  "With descriptions": "มีคำอธิบาย",
+  "For choices whose names don't say it all.": "ใช้เมื่อชื่อตัวเลือกอย่างเดียวยังไม่พอให้เข้าใจ",
+  "What can't be done now": "ตอนนี้ยังทำไม่ได้",
+  "Turned off, not hidden, with the reason beside it.": "ไม่ต้องซ่อน แค่ปิดใช้งานไว้ แล้วบอกเหตุผลข้าง ๆ"
+}

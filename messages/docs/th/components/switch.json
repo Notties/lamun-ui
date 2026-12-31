@@ -1,0 +1,14 @@
+{
+  "A 42×24px on/off toggle that takes the accent color when on.": "สวิตช์เปิดปิดขนาด 42×24px เปิดแล้วเป็นสีหลัก",
+  "Switch": "Switch",
+  "Settings list": "รายการตั้งค่า",
+  "One switch a row, saved as soon as it's flipped.": "แถวละ 1 สวิตช์ กดแล้วบันทึกทันที",
+  "Sizes and states": "ขนาดและสถานะ",
+  "Both sizes, off, on and disabled.": "มี 2 ขนาด ทั้งตอนปิด ตอนเปิด และตอนปิดใช้งาน",
+  "Saves by itself": "กดแล้วบันทึกให้เอง",
+  "It moves right away, and goes back if saving fails. The second one always fails.": "กดแล้วเลื่อนทันที ถ้าบันทึกไม่สำเร็จจะเลื่อนกลับ (ตัวที่สองตั้งไว้ให้บันทึกไม่สำเร็จทุกครั้ง)",
+  "Turns on a group": "เปิดปิดทั้งกลุ่ม",
+  "The ones below only count while the first is on.": "ต้องเปิดตัวแรกก่อน ตัวข้างล่างถึงจะมีผล",
+  "Asks first": "ถามก่อนปิด",
+  "Turning it off closes the shop, so it asks. Turning it on doesn't.": "ปิดสวิตช์นี้คือปิดร้าน เลยถามให้แน่ใจก่อน ส่วนตอนเปิดไม่ต้องถาม"
+}

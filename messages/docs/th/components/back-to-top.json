@@ -1,0 +1,18 @@
+{
+  "A way back up that shows how far down the page you are.": "ปุ่มกลับขึ้นบน ที่บอกด้วยว่าเลื่อนลงมาแค่ไหนแล้ว",
+  "Example": "ตัวอย่าง",
+  "Long pages like docs, blogs or changelogs where readers need a quick way back up.": "หน้ายาว ๆ เช่น คู่มือ บล็อก หรือรายการอัปเดต ที่คนอ่านอยากกลับขึ้นบนเร็ว ๆ",
+  "Scrollable panels, feeds or chat logs that should show how far down the reader is.": "แผง ฟีด หรือแชตที่เลื่อนได้ และอยากบอกว่าอ่านมาถึงไหนแล้ว",
+  "Any place that wants a compact scroll progress cue without a full width bar.": "ที่ที่อยากบอกว่าเลื่อนมาแค่ไหน แต่ไม่อยากใช้แถบเต็มความกว้าง",
+  "On a page that's only a screen or two long. It would cover something for nothing.": "หน้าที่ยาวแค่จอสองจอ ปุ่มจะบังเนื้อหาเปล่า ๆ",
+  "It is a real button with an accessible name, Back to top, that you can translate through labels, plus a tooltip with the same text.": "เป็นปุ่มจริงชื่อ Back to top แปลชื่อได้ผ่าน labels และมี tooltip ข้อความเดียวกัน",
+  "It has a visible focus ring.": "มีเส้นโฟกัสให้เห็นชัด",
+  "The ring and icon are hidden from screen readers.": "screen reader ไม่อ่านวงแหวนกับไอคอน",
+  "While the button leaves, it is made inert so it cannot be clicked or focused mid exit.": "ระหว่างที่ปุ่มกำลังหายไป จะกดหรือโฟกัสไม่ได้ (inert)",
+  "With reduced motion the button fades in and out without rising, the arrow does not hop or launch (it still turns primary), there is no press scale, and the jump to the top is instant instead of smooth; the ring still tracks scroll position.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน ปุ่มจะจางเข้าออกโดยไม่ลอยขึ้น ลูกศรไม่กระโดด (แต่ยังเปลี่ยนเป็นสีหลัก) กดแล้วไม่หด และกลับขึ้นบนทันทีโดยไม่ค่อย ๆ เลื่อน ส่วนวงแหวนยังบอกระยะตามปกติ",
+  "The scroll container to watch and scroll.": "ส่วนที่เลื่อนได้ ที่จะให้ปุ่มคอยดูและเลื่อนกลับขึ้นบน",
+  "How far the content must scroll before the button shows, in px.": "ต้องเลื่อนลงมากี่ px ปุ่มถึงจะขึ้น",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a rising lift when pressed. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงลอยขึ้นตอนกด ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

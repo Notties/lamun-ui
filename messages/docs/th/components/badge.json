@@ -1,0 +1,21 @@
+{
+  "Small status chips such as Beta, New and Live, plus the nine tag colors.": "ป้ายเล็ก ๆ บอกสถานะ เช่น Beta, New และ Live มีสีของ tag ให้เลือกอีก 9 สี",
+  "Status": "สถานะ",
+  "Tag colors": "สีของ tag",
+  "With icons and counts": "ใส่ไอคอนและตัวเลข",
+  "An icon goes before the text; a count can stand alone.": "ไอคอนอยู่หน้าข้อความ ส่วนตัวเลขใช้เดี่ยว ๆ ได้",
+  "In use": "ตอนใช้จริง",
+  "Beside a title, in a tab and in a row.": "อยู่ข้างหัวข้อ ในแท็บ และในแถว",
+  "Can be removed": "เอาออกได้",
+  "Each one has its own button, with a name of its own.": "แต่ละป้ายมีปุ่มลบของตัวเอง และชื่อปุ่มบอกว่าลบอันไหน",
+  "Happening now": "กำลังสดอยู่ตอนนี้",
+  "A dot that breathes, for the one thing on the page that's live.": "จุดที่กะพริบเบา ๆ ใช้กับสิ่งเดียวในหน้าที่กำลังสดอยู่",
+  "Long names": "ชื่อยาว",
+  "Cut off at a width you choose, with the whole name in `title`.": "ตัดตามความกว้างที่กำหนด ชื่อเต็มอยู่ใน `title`",
+  "More than fit": "ป้ายเยอะเกินที่",
+  "The first few, then a count that opens the rest.": "แสดงไม่กี่อันแรก แล้วมีตัวเลขให้กดดูที่เหลือ",
+  "As a link": "ใช้เป็นลิงก์",
+  "`asChild` makes the badge the link itself.": "ใส่ `asChild` แล้วตัวป้ายจะเป็นลิงก์",
+  "Use `BadgeDot` for a status dot; the `success` variant colors it green.": "อยากได้จุดบอกสถานะใช้ `BadgeDot` ถ้าใช้ variant `success` จุดจะเป็นสีเขียว",
+  "Use `BadgeCount` for how many there are, after the name in a tab or a button.": "อยากบอกจำนวนต่อท้ายชื่อแท็บหรือปุ่ม ใช้ `BadgeCount`"
+}

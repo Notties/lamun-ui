@@ -1,0 +1,16 @@
+{
+  "Pick exactly one option from a short list.": "เลือกได้ข้อเดียวจากตัวเลือกไม่กี่ข้อ",
+  "Radio group": "Radio group",
+  "In a row": "เรียงแถวเดียว",
+  "For two or three short options.": "ใช้กับตัวเลือกสั้น ๆ 2 หรือ 3 ข้อ",
+  "Disabled": "ปิดใช้งาน",
+  "One option, or the whole group.": "ปิดแค่ข้อเดียว หรือทั้งกลุ่ม",
+  "With descriptions": "มีคำอธิบาย",
+  "When the names alone don't say enough.": "ใช้เมื่อชื่ออย่างเดียวยังไม่พอให้เข้าใจ",
+  "More for one answer": "บางข้อมีคำถามต่อ",
+  "Picking the last one asks what it was.": "เลือกข้อสุดท้ายแล้วจะมีช่องให้พิมพ์บอกเพิ่ม",
+  "With a price": "มีราคา",
+  "One list, one border, and the whole row can be clicked.": "อยู่ในกรอบเดียวกัน กดตรงไหนของแถวก็ได้",
+  "Nothing picked yet": "ยังไม่เลือกให้",
+  "No answer is chosen for people when a wrong guess would cost them.": "เรื่องที่เลือกผิดแล้วมีผลเสีย อย่าเลือกไว้ให้ก่อน"
+}

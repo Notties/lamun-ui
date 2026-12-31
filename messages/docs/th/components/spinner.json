@@ -1,0 +1,10 @@
+{
+  "An indeterminate loading indicator.": "วงหมุนบอกว่ากำลังโหลด ใช้เมื่อไม่รู้ว่าจะเสร็จเมื่อไหร่",
+  "Spinner": "Spinner",
+  "In a panel": "ในกล่อง",
+  "Centered while a whole area loads.": "อยู่ตรงกลาง ใช้ตอนโหลดทั้งส่วน",
+  "Over what's there": "ทับข้อมูลเดิม",
+  "While refreshing, the old numbers stay and only step back.": "ตอนรีเฟรช ตัวเลขเดิมยังอยู่ แค่จางลง",
+  "When it takes long": "เมื่อใช้เวลานาน",
+  "After a few seconds the words change, so it doesn't look stuck.": "ผ่านไปไม่กี่วินาทีข้อความจะเปลี่ยน จะได้ไม่ดูเหมือนค้าง"
+}

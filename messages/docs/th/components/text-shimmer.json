@@ -1,0 +1,23 @@
+{
+  "Show ongoing work with a calm light across the words.": "บอกว่ากำลังทำงานอยู่ ด้วยแสงนุ่ม ๆ ที่วิ่งผ่านข้อความ",
+  "Example": "ตัวอย่าง",
+  "Speed and size": "ความเร็วและขนาด",
+  "Slower for long waits, in any text size.": "ถ้าต้องรอนาน ให้วิ่งช้าลง ใช้กับตัวอักษรขนาดไหนก็ได้",
+  "Step by step": "ทีละขั้น",
+  "Finished steps go quiet; only the one that's running shines.": "ขั้นที่เสร็จแล้วจะนิ่ง มีแสงวิ่งแค่ขั้นที่กำลังทำ",
+  "Before an answer": "ก่อนได้คำตอบ",
+  "In Thai: it holds the place where the text is going to be.": "ตัวอย่างภาษาไทย ขึ้นรอไว้ตรงที่คำตอบกำลังจะมา",
+  "AI thinking or loading labels such as Generating summary.": "ข้อความตอน AI กำลังคิดหรือกำลังโหลด เช่น Generating summary",
+  "Short status lines that should show ongoing work and settle when done.": "ข้อความสถานะสั้น ๆ ที่บอกว่ากำลังทำอยู่ แล้วนิ่งเมื่อเสร็จ",
+  "Use text-stream for the response text itself.": "ถ้าเป็นคำตอบที่ทยอยขึ้นมา ใช้ text-stream แทน",
+  "Use skeleton for content placeholders and progress for measurable progress.": "ถ้าจะจองที่ให้เนื้อหา ใช้ skeleton ถ้ารู้ว่าทำไปแล้วเท่าไหร่ ใช้ progress แทน",
+  "Sets aria-busy while active; the text itself stays real, readable text.": "ระหว่างทำงานจะใส่ aria-busy ให้ ข้อความยังเป็นข้อความจริงที่อ่านได้",
+  "Announce completion from your own aria-live region; the component does not.": "component นี้ไม่บอก screen reader ว่าเสร็จแล้ว ให้ใส่ aria-live เอง",
+  "A calm light sweep across a short status line to show that work is ongoing. When active turns false the band glides off and the text settles to solid.": "แสงนุ่ม ๆ วิ่งผ่านข้อความสถานะสั้น ๆ บอกว่ากำลังทำอยู่ พอ active เป็น false แสงจะวิ่งออกไป แล้วข้อความกลับเป็นสีปกติ",
+  "The status text. Keep it to one short line. A new value rises in place.": "ข้อความสถานะ ให้สั้นแค่บรรทัดเดียว เปลี่ยนข้อความแล้วอันใหม่จะลอยขึ้นมาแทน",
+  "Sweep while work is ongoing.": "ให้แสงวิ่งระหว่างที่ยังทำงานอยู่",
+  "Seconds for one sweep across the text.": "แสงวิ่งผ่านข้อความ 1 รอบใช้กี่วินาที",
+  "Rendered element.": "แสดงเป็น element อะไร",
+  "Merged onto the rendered element.": "class ที่อยากเพิ่มให้ element ที่แสดง",
+  "Forwarded to the rendered element.": "props อื่น ๆ ส่งต่อให้ element ที่แสดง"
+}

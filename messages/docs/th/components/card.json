@@ -1,0 +1,19 @@
+{
+  "Bordered containers with 20px corners, 16px padding and no shadow.": "กล่องมีเส้นขอบ มุมมน 20px ขอบด้านในเว้น 16px ไม่มีเงา",
+  "Stat cards": "การ์ดตัวเลข",
+  "Composition": "ส่วนประกอบของการ์ด",
+  "List in a card": "รายการในการ์ด",
+  "Rows with a divider, and an action in the header.": "มีเส้นแบ่งแต่ละแถว และมีปุ่มที่หัวการ์ด",
+  "With a cover": "มีภาพปก",
+  "Any block can lead the card.": "จะเริ่มการ์ดด้วยอะไรก็ได้",
+  "A form in a card": "ฟอร์มในการ์ด",
+  "The buttons sit in the footer, after a line.": "ปุ่มอยู่ท้ายการ์ด ใต้เส้นแบ่ง",
+  "The whole card is a link": "กดได้ทั้งการ์ด",
+  "One link stretched over the card keeps it a single stop for the keyboard.": "มีลิงก์เดียวที่ขยายคลุมทั้งการ์ด คนที่ใช้คีย์บอร์ดกด Tab แค่ครั้งเดียวก็ผ่าน",
+  "Order summary": "สรุปออร์เดอร์",
+  "Lines, what's added, and the total on its own.": "รายการสินค้า ค่าใช้จ่ายเพิ่ม และยอดรวมแยกไว้ข้างล่าง",
+  "Loading": "กำลังโหลด",
+  "The same size as the real one, so the page doesn't jump.": "ขนาดเท่าของจริง พอโหลดเสร็จหน้าจะได้ไม่กระโดด",
+  "A long list inside": "มีรายการยาวข้างใน",
+  "The title and the button stay while the rows move.": "หัวข้อกับปุ่มอยู่กับที่ เลื่อนเฉพาะรายการข้างใน"
+}

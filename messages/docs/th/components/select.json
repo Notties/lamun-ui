@@ -1,0 +1,20 @@
+{
+  "Choose one value from a menu. The trigger uses the outline button style.": "เลือก 1 อย่างจากเมนู ปุ่มเปิดเมนูหน้าตาเหมือนปุ่ม outline",
+  "Select": "Select",
+  "Groups and icons": "แบ่งกลุ่มและใส่ไอคอน",
+  "Labels name each group, and an option can be off.": "แต่ละกลุ่มมีชื่อบอก และปิดบางตัวเลือกได้",
+  "Sizes and states": "ขนาดและสถานะ",
+  "Default, small, invalid and disabled.": "ปกติ เล็ก กรอกผิด และปิดใช้งาน",
+  "Long list": "รายการยาว",
+  "Scrolls, and jumps to an option as you type.": "เลื่อนดูได้ หรือพิมพ์เพื่อข้ามไปหาตัวเลือกที่ต้องการ",
+  "One sets the other": "ช่องแรกเปลี่ยน ช่องที่สองเปลี่ยนตาม",
+  "The second waits for the first, and starts over when it changes.": "ต้องเลือกช่องแรกก่อน ถ้าเปลี่ยนช่องแรก ช่องที่สองจะเริ่มเลือกใหม่",
+  "People": "เลือกคน",
+  "The picture follows the name into the closed field.": "เลือกแล้ว รูปกับชื่อจะแสดงอยู่ในช่องด้วย",
+  "With descriptions": "มีคำอธิบาย",
+  "The menu explains; the closed field shows only the name.": "ในเมนูมีคำอธิบาย พอเลือกแล้วในช่องเหลือแค่ชื่อ",
+  "Can be cleared": "ล้างค่าได้",
+  "For a filter: a cross appears once something is chosen.": "เหมาะกับตัวกรอง เลือกแล้วจะมีกากบาทให้กดล้าง",
+  "In a form": "ใช้ในฟอร์ม",
+  "`name` sends the value with the form, and `required` asks for one.": "ใส่ `name` เพื่อส่งค่าไปกับฟอร์ม และใส่ `required` ถ้าบังคับเลือก"
+}

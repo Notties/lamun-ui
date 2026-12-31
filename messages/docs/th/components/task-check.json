@@ -1,0 +1,19 @@
+{
+  "A to-do row: the box fills and a pen strikes the text through.": "แถวรายการงาน ติ๊กแล้วช่องเต็มสี และมีเส้นขีดทับข้อความ",
+  "Example": "ตัวอย่าง",
+  "Checking off items in a to-do list or checklist.": "ติ๊กสิ่งที่ทำแล้วในรายการงานหรือเช็กลิสต์",
+  "Marking steps done in an onboarding or setup list.": "ติ๊กขั้นตอนที่เสร็จตอนเริ่มใช้งานหรือตั้งค่า",
+  "Ticking off subtasks inside a card or drawer.": "ติ๊กงานย่อยในการ์ดหรือ drawer",
+  "For options in a form, use Checkbox. A line through the text means done, not picked.": "ถ้าเป็นตัวเลือกในฟอร์ม ใช้ Checkbox แทน เพราะเส้นขีดทับแปลว่าทำแล้ว ไม่ใช่เลือกแล้ว",
+  "It is a native checkbox input labelled by the task text, so clicking the text toggles it, Space toggles it from the keyboard, and screen readers announce it as checked or not checked.": "เป็น checkbox ของ HTML ที่ใช้ข้อความงานเป็น label กดที่ข้อความก็ติ๊กได้ บนคีย์บอร์ดกด Space และ screen reader อ่านว่าติ๊กแล้วหรือยัง",
+  "A focus ring shows around the circle on keyboard focus.": "โฟกัสด้วยคีย์บอร์ดแล้วมีเส้นรอบวงกลม",
+  "With no text it falls back to the name Task, which can be translated through labels.": "ถ้าไม่มีข้อความจะใช้ชื่อ Task แปลได้ผ่าน labels",
+  "With reduced motion the press, bounce, ripple, nudge and drawing movement are dropped, and the strike is straight from the start: the fill, check mark and strike line fade in and out, and the text color still changes.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน จะไม่มีการหด เด้ง คลื่น หรือวาดเส้น เส้นขีดเป็นเส้นตรงตั้งแต่แรก สี เครื่องหมายถูก และเส้นขีดจางเข้าออก ส่วนสีข้อความยังเปลี่ยนตามปกติ",
+  "Whether the task is done, for controlled use.": "ทำแล้วหรือยัง ใส่เมื่ออยากคุมเองจากโค้ด",
+  "Whether the task starts done when uncontrolled.": "ทำแล้วหรือยังตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with the next state when the task is checked or unchecked.": "ทำงานเมื่อติ๊กหรือเอาติ๊กออก และส่งสถานะใหม่มาให้",
+  "The task text. It is the checkbox's label and is truncated to one line.": "ข้อความของงาน ใช้เป็น label ของ checkbox ด้วย ถ้ายาวเกินบรรทัดจะตัดท้าย",
+  "Classes merged onto the root label element.": "class ที่อยากเพิ่มให้ label ชั้นนอกสุด",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a check on done and a light tap on undo. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงเช็กตอนทำแล้ว และเสียงแตะเบา ๆ ตอนเอาออก ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ"
+}

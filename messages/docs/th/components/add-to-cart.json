@@ -1,0 +1,22 @@
+{
+  "An add button that turns into a quantity stepper once something is in the cart.": "ปุ่มหยิบใส่ตะกร้า พอมีของแล้วกลายเป็นปุ่มเพิ่มลดจำนวน",
+  "Example": "ตัวอย่าง",
+  "On a product": "บนการ์ดสินค้า",
+  "With `morphWidth` off and a width of its own, the card doesn't move. `max` stops at what's in stock.": "ปิด `morphWidth` แล้วกำหนดความกว้างเอง การ์ดก็ไม่ขยับ ส่วน `max` หยุดไว้เท่าที่มีของ",
+  "A product card or page adds items to a cart.": "หยิบสินค้าใส่ตะกร้าจากการ์ดหรือหน้าสินค้า",
+  "A food ordering menu lets people pick quantities inline.": "เมนูสั่งอาหารที่เลือกจำนวนได้ตรงนั้นเลย",
+  "A ticket or seat picker sets how many to buy.": "เลือกว่าจะซื้อตั๋วหรือที่นั่งกี่ใบ",
+  "For a quantity in a form, where people type numbers, use Number Field.": "ถ้าเป็นจำนวนในฟอร์มที่ต้องพิมพ์ตัวเลข ใช้ Number Field แทน",
+  "Every control is a real button with a clear name: Add to cart, Add one, Remove one and Remove from cart.": "ทุกปุ่มเป็นปุ่มจริงที่มีชื่อชัดเจน คือ Add to cart, Add one, Remove one และ Remove from cart",
+  "The quantity is announced in a polite live region, and focus moves to the new face when a press swaps it, so keyboard users never lose their place.": "screen reader อ่านจำนวนให้ฟัง (live region แบบ polite) และเวลาปุ่มเปลี่ยนหน้าตา โฟกัสจะย้ายตามไปด้วย คนใช้คีย์บอร์ดจึงไม่หลงที่",
+  "With reduced motion the faces crossfade without movement.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน จะสลับแบบจางเข้าออกโดยไม่ขยับ",
+  "Items in the cart, for controlled use. 0 shows the add button.": "จำนวนในตะกร้า ใส่เมื่ออยากคุมเองจากโค้ด 0 คือแสดงปุ่มหยิบใส่ตะกร้า",
+  "The initial quantity when uncontrolled.": "จำนวนตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with the new quantity when an item is added or removed.": "ทำงานเมื่อเพิ่มหรือเอาของออก และส่งจำนวนใหม่มาให้",
+  "Most items one cart line can hold.": "ใส่ได้มากสุดกี่ชิ้น",
+  "Blocks adding and stepping, and dims the button.": "เพิ่มลดไม่ได้ และปุ่มจางลง",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a drop on add, a tick per step and a crumple on remove. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงหย่อนของตอนใส่ตะกร้า เสียงติ๊กทุกครั้งที่เพิ่มลด และเสียงขยำตอนเอาออก ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Resize the pill to fit each face (default). Turn it off and give it a\nwidth, for example `w-full`, to keep one size in both states.": "ปุ่มกว้างพอดีกับแต่ละสถานะ (ค่าปกติ) ถ้าอยากให้กว้างเท่ากันตลอด ให้ปิดแล้วกำหนดความกว้างเอง เช่น `w-full`",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

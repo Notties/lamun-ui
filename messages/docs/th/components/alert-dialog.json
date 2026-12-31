@@ -1,0 +1,14 @@
+{
+  "Confirm destructive or irreversible actions.": "ถามยืนยันก่อนลบ หรือก่อนทำอะไรที่ย้อนกลับไม่ได้",
+  "Confirmation": "ถามยืนยัน",
+  "Default size": "ขนาดปกติ",
+  "Wider and left-aligned, for a longer explanation.": "กว้างขึ้นและชิดซ้าย เหมาะกับคำอธิบายยาว ๆ",
+  "Type to confirm": "พิมพ์เพื่อยืนยัน",
+  "For what can't be undone: the button waits for the name.": "ใช้กับเรื่องที่ย้อนกลับไม่ได้ ต้องพิมพ์ชื่อให้ถูกก่อน ปุ่มถึงจะกดได้",
+  "Waits for the answer": "รอจนเสร็จ",
+  "It stays until the work is done, so nobody presses twice.": "เปิดค้างไว้จนทำเสร็จ จะได้ไม่มีใครกดซ้ำ",
+  "Three answers": "สามทางเลือก",
+  "When there's more than yes and no, each button says what it does.": "ถ้ามีมากกว่า “ใช่” กับ “ไม่ใช่” ให้แต่ละปุ่มบอกว่ากดแล้วเกิดอะไร",
+  "Says what goes": "บอกว่าอะไรจะหายไป",
+  "Names what will be deleted, not only how many.": "บอกชื่อสิ่งที่จะลบ ไม่ใช่บอกแค่จำนวน"
+}

@@ -1,0 +1,937 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+/* Arc's own tokens (--arc-*), then the bridge that points them at this theme. */
+@import "../components/arc/foundation.css";
+@import "../components/arc/theme.css";
+
+/*
+ * Light-only system. The class-based variant keeps shadcn's `dark:` classes
+ * inert: no `.dark` class is ever set, so they never follow the OS preference.
+ */
+@custom-variant dark (&:is(.dark *));
+
+/* Static scales — also emitted as CSS variables for custom CSS. */
+@theme {
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1rem;
+  /* Arc sets UI text at 13px; the 20px line leaves room for Thai marks. */
+  --text-sm: 0.8125rem;
+  --text-sm--line-height: 1.25rem;
+  /* Titles of dialogs and sheets. */
+  --text-lead: 0.9375rem;
+  --text-lead--line-height: 1.375rem;
+  --text-title: 1.625rem;
+  --text-title--line-height: 2rem;
+  --text-title--font-weight: 500;
+  --text-title--letter-spacing: -0.02em;
+  --text-display: 2.5rem;
+  --text-display--line-height: 1.2;
+  --text-display--font-weight: 500;
+  --text-display--letter-spacing: -0.03em;
+
+  /*
+   * Default radius scale (controls 14px, cards & menus 20px, dialogs 24px). The
+   * theme's :root rule redefines it from its base radius; it is unlayered, so
+   * it wins over these @theme values.
+   */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-3xl: 28px;
+  --radius-4xl: 36px;
+
+  --shadow-popover:
+    0 0 0 1px rgba(0, 0, 0, 0.07), 0 1px 3px rgba(0, 0, 0, 0.035),
+    0 8px 24px -8px rgba(0, 0, 0, 0.1);
+  --shadow-dialog:
+    0 0 0 1px rgba(0, 0, 0, 0.07), 0 2px 6px -2px rgba(0, 0, 0, 0.05),
+    0 16px 36px -10px rgba(0, 0, 0, 0.16);
+  --shadow-resting: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/* Semantic tokens mapped to Tailwind utilities (bg-*, text-*, border-*, …). */
+@theme inline {
+  --font-sans:
+    var(--font-ui, var(--font-google-latin)), var(--font-thai, var(--font-google-thai)), ui-sans-serif,
+    system-ui, -apple-system, "Segoe UI", sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol";
+  --font-mono:
+    "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier,
+    monospace;
+  --font-heading:
+    var(--font-display, var(--font-ui, var(--font-google-latin))), var(--font-thai, var(--font-google-thai)),
+    ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-link: var(--link);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-faint-foreground: var(--faint-foreground);
+  --color-icon: var(--icon);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-scrollbar: var(--scrollbar);
+  --color-ring: var(--ring);
+  --color-overlay: var(--overlay);
+
+  /*
+   * Interaction states, mixed from the theme's colors the way Arc does it, so
+   * every accent and gray gets them. `soft` text sits between muted and full
+   * (tabs, breadcrumbs, ghost buttons); `control` is the surface and border of
+   * outline buttons; `focus` is the keyboard outline (components/arc/foundation.css).
+   */
+  --color-soft-foreground: color-mix(in oklab, var(--muted-foreground) 82%, var(--foreground));
+  --color-control: color-mix(in oklab, var(--border) 65%, var(--card));
+  --color-control-hover: color-mix(in oklab, var(--card), black 4.5%);
+  --color-control-hover-border: color-mix(in oklab, var(--border), black 9%);
+  --color-link-strong: color-mix(in oklab, var(--link) 86%, black);
+  --color-focus: color-mix(in oklab, color-mix(in oklab, var(--link) 86%, black) 72%, transparent);
+
+  --color-subtle: var(--subtle);
+  --color-subtle-foreground: var(--subtle-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+
+  --color-tag-gray: var(--tag-gray);
+  --color-tag-gray-foreground: var(--tag-gray-foreground);
+  --color-tag-brown: var(--tag-brown);
+  --color-tag-brown-foreground: var(--tag-brown-foreground);
+  --color-tag-orange: var(--tag-orange);
+  --color-tag-orange-foreground: var(--tag-orange-foreground);
+  --color-tag-yellow: var(--tag-yellow);
+  --color-tag-yellow-foreground: var(--tag-yellow-foreground);
+  --color-tag-green: var(--tag-green);
+  --color-tag-green-foreground: var(--tag-green-foreground);
+  --color-tag-blue: var(--tag-blue);
+  --color-tag-blue-foreground: var(--tag-blue-foreground);
+  --color-tag-purple: var(--tag-purple);
+  --color-tag-purple-foreground: var(--tag-purple-foreground);
+  --color-tag-pink: var(--tag-pink);
+  --color-tag-pink-foreground: var(--tag-pink-foreground);
+  --color-tag-red: var(--tag-red);
+  --color-tag-red-foreground: var(--tag-red-foreground);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/*
+ * Motion: UIArc's timing on the transitions of transitions.dev
+ * (https://transitions.dev, free for commercial use; lib/docs/motion.ts lists
+ * every value with its usage). First the shared
+ * scale, then the tunable values of each transition the components use. Pick
+ * a token by what the motion does, never by the nearest number. Easings and
+ * blurs are utilities (`ease-smooth-out`, `blur-in-small`), and so are the
+ * durations (`duration-fast`) through the --transition-duration-* keys.
+ */
+@theme static {
+  --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Arc's spring: fast start, smooth settle, never overshoots. */
+  --ease-spring: linear(0, 0.0739, 0.2235, 0.3849, 0.5305, 0.6508, 0.7452, 0.8168, 0.8699, 0.9084, 0.9361, 0.9557, 0.9694, 0.979, 0.9857, 0.9902, 0.9955, 1);
+  --ease-in-out: ease-in-out;
+  --ease-out: ease-out;
+  --ease-linear: linear;
+  --ease-bounce: cubic-bezier(0.34, 1.36, 0.64, 1);
+  --ease-bounce-strong: cubic-bezier(0.34, 3.85, 0.64, 1);
+
+  --blur-small: 2px;
+  --blur-medium: 3px;
+  --blur-large: 8px;
+
+  --animate-collapsible-open: collapsible-open var(--acc-expand) var(--acc-ease);
+  --animate-collapsible-close: collapsible-close var(--acc-collapse) var(--acc-ease);
+  --animate-skeleton: skeleton-pulse var(--pulse-dur) ease-in-out infinite;
+  --animate-toggle-on: toggle-on var(--toggle-dur) var(--toggle-ease) both;
+  --animate-toggle-off: toggle-off var(--toggle-dur) var(--toggle-ease) both;
+}
+
+@theme inline {
+  /* Inline, so each line resolves its own --text-reveal-step (a theme
+     variable would resolve it once, on :root). It's over at the end: one that
+     stays on (`both`) keeps the text soft on Windows. */
+  --animate-text-reveal: text-reveal var(--stagger-dur) var(--stagger-ease)
+    calc(var(--stagger-stagger) * var(--text-reveal-step, 0)) backwards;
+
+  --transition-duration-stagger: var(--duration-stagger);
+  --transition-duration-micro: var(--duration-micro);
+  --transition-duration-quick: var(--duration-quick);
+  --transition-duration-fast: var(--duration-fast);
+  --transition-duration-medium: var(--duration-medium);
+  --transition-duration-slow: var(--duration-slow);
+  --transition-duration-very-slow: var(--duration-very-slow);
+}
+
+:root {
+  --duration-stagger: 40ms;
+  --duration-micro: 80ms;
+  --duration-quick: 150ms;
+  --duration-fast: 250ms;
+  --duration-medium: 350ms;
+  --duration-slow: 400ms;
+  --duration-very-slow: 500ms;
+
+  --distance-micro: 4px;
+  --distance-small: 6px;
+  --distance-base: 8px;
+  --distance-medium: 12px;
+  --distance-large: 30px;
+
+  --scale-large: 0.96;
+  --scale-medium: 0.97;
+  --scale-small: 0.98;
+  --scale-tiny: 0.99;
+
+  /* Press: buttons dip to 97% while held; colors change on the same clock.
+     Buttons that open a menu keep still, so it doesn't measure a small one. */
+  --press-dur: 140ms;
+  --press-scale: 0.97;
+  /* Rows of a sidebar or list: small enough that a 30px row isn't a pill. */
+  --radius-row: min(var(--radius-md), 10px);
+  /* Rows inside a menu, concentric with its 4px inset. */
+  --radius-item: max(4px, calc(var(--radius-xl) - 4px));
+  /* Rows of a select's list, concentric with its 6px inset. */
+  --radius-option: max(4px, calc(var(--radius-xl) - 7px));
+  /* Menu dropdown (05): DropdownMenu, Popover, Select. It starts a few pixels
+     toward its trigger and settles away from it. */
+  --dropdown-travel: 5px;
+  --dropdown-open-dur: 140ms;
+  --dropdown-close-dur: 80ms;
+  --dropdown-pre-scale: 0.97;
+  --dropdown-closing-scale: 0.985;
+  --dropdown-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  /* Modal open / close (06): Dialog, AlertDialog */
+  --modal-open-dur: 240ms;
+  --modal-close-dur: 140ms;
+  --modal-scale: 0.96;
+  --modal-scale-close: 0.98;
+  --modal-ease: var(--ease-spring);
+  /* Panel reveal (07): Sheet, and the Sidebar's clocks. The travel applies
+     on either axis, from the panel's own edge. */
+  --panel-open-dur: 280ms;
+  --panel-close-dur: 180ms;
+  --panel-translate-y: 100%;
+  --panel-blur: 0px;
+  --panel-ease: cubic-bezier(0.32, 0.72, 0, 1);
+  /* Tooltip open / close (17) */
+  --tt-in-dur: 160ms;
+  --tt-out-dur: 120ms;
+  --tt-scale: 0.97;
+  --tt-delay: 80ms;
+  --tt-in-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --tt-out-ease: ease-out;
+  /* Accordion expand (21): Collapsible */
+  --acc-expand: 240ms;
+  --acc-collapse: 240ms;
+  --acc-chevron: 240ms;
+  --acc-ease: var(--ease-spring);
+  /* Tabs sliding (16) */
+  --tabs-dur: 240ms;
+  --tabs-ease: var(--ease-spring);
+  /* Checkbox check (25) */
+  --check-box: 140ms;
+  --check-draw: 240ms;
+  --check-delay: 0ms;
+  --check-uncheck: 140ms;
+  --check-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Toggle (27): Switch */
+  --toggle-dur: 240ms;
+  --toggle-ov1: 0px;
+  --toggle-ov2: 0px;
+  --toggle-track: 180ms;
+  --toggle-ease: var(--ease-spring);
+  /* Icon swap (09) */
+  --icon-swap-dur: 250ms;
+  --icon-swap-blur: 2px;
+  --icon-swap-start-scale: 0.25;
+  --icon-swap-ease: ease-in-out;
+  /* Skeleton loader (14) */
+  --pulse-dur: 1800ms;
+  --pulse-min: 0.52;
+  /* Error state shake (12): Field */
+  --shake-distance: 6px;
+  --shake-overshoot: 4px;
+  --shake-dur-a: 80ms;
+  --shake-dur-b: 60ms;
+  --shake-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --revert-dur: 280ms;
+  /* Texts reveal (18): Empty, page headers */
+  --stagger-dur: 500ms;
+  --stagger-distance: 12px;
+  --stagger-stagger: 40ms;
+  --stagger-blur: 3px;
+  --stagger-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Learn more hover (24) */
+  --learn-shift: 2px;
+  --learn-in: 350ms;
+  --learn-out: 350ms;
+  --learn-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/*
+ * Fading edges, for whatever scrolls: `overflow-y-auto fade-edges`. What's cut
+ * off fades out, only where there's more that way: at the bottom to begin with,
+ * at both ends in the middle, and at the top once it's at the end. Sideways the
+ * same. It follows the scrolling by itself, and does nothing when all of it fits.
+ *
+ * It's a mask, and only there while something scrolls. The scrollbar stays whole.
+ * It also cuts off what's `fixed` inside: something that floats goes in a portal.
+ *
+ * Under a mask Windows only draws text sharp on a background that's in it too,
+ * so the scroller gets the color it's on: the last `bg-*` around it, which says
+ * so in `--surface`. Anything else that colors a box says it by hand, and over a
+ * picture or a gradient it's `[--surface:transparent]`. What sticks inside is a
+ * layer too, so it wants a `bg-*` of its own.
+ *
+ * What sticks to the top or the left stays whole as well, given its size:
+ * `[--fade-under:2.25rem]` and `[--fade-beside:15rem]`.
+ *
+ * Right under a heading it also draws a line there with `fade-line`, once
+ * something is scrolled under it. Not under tabs, which have one of their own.
+ */
+@utility bg-* {
+  --surface: --value(--color-*, [color]);
+  /* See-through, as `bg-muted/50` is, there's no one color to give. */
+  --surface: --alpha(transparent / calc(--modifier(integer, [*]) * 1%));
+}
+
+/* Radix sets this on <body> while a menu or a dialog is open. Nothing reads it,
+   so it stays there, and the rest of the page doesn't have to be styled again. */
+@property --removed-body-scroll-bar-size {
+  syntax: "*";
+  inherits: false;
+}
+
+/* What a menu or a panel is told about where it opened: Radix works these out a
+   few times while it opens, and only the panel's own box reads them. Handed on
+   no further than that, what's inside isn't styled again each time. */
+@property --radix-popper-transform-origin { syntax: "*"; inherits: false; }
+@property --radix-popper-available-width { syntax: "*"; inherits: false; }
+@property --radix-popper-available-height { syntax: "*"; inherits: false; }
+@property --radix-popper-anchor-width { syntax: "*"; inherits: false; }
+@property --radix-popper-anchor-height { syntax: "*"; inherits: false; }
+@property --radix-popover-content-transform-origin { syntax: "*"; inherits: false; }
+@property --radix-popover-content-available-width { syntax: "*"; inherits: false; }
+@property --radix-popover-content-available-height { syntax: "*"; inherits: false; }
+@property --radix-popover-trigger-width { syntax: "*"; inherits: false; }
+@property --radix-popover-trigger-height { syntax: "*"; inherits: false; }
+@property --radix-dropdown-menu-content-transform-origin { syntax: "*"; inherits: false; }
+@property --radix-dropdown-menu-content-available-width { syntax: "*"; inherits: false; }
+@property --radix-dropdown-menu-content-available-height { syntax: "*"; inherits: false; }
+@property --radix-dropdown-menu-trigger-width { syntax: "*"; inherits: false; }
+@property --radix-dropdown-menu-trigger-height { syntax: "*"; inherits: false; }
+@property --radix-select-content-transform-origin { syntax: "*"; inherits: false; }
+@property --radix-select-content-available-width { syntax: "*"; inherits: false; }
+@property --radix-select-content-available-height { syntax: "*"; inherits: false; }
+@property --radix-select-trigger-width { syntax: "*"; inherits: false; }
+@property --radix-select-trigger-height { syntax: "*"; inherits: false; }
+@property --radix-tooltip-content-transform-origin { syntax: "*"; inherits: false; }
+@property --radix-tooltip-content-available-width { syntax: "*"; inherits: false; }
+@property --radix-tooltip-content-available-height { syntax: "*"; inherits: false; }
+@property --radix-tooltip-trigger-width { syntax: "*"; inherits: false; }
+@property --radix-tooltip-trigger-height { syntax: "*"; inherits: false; }
+[data-radix-popper-content-wrapper] > * {
+  --radix-popper-transform-origin: inherit;
+  --radix-popper-available-width: inherit;
+  --radix-popper-available-height: inherit;
+  --radix-popper-anchor-width: inherit;
+  --radix-popper-anchor-height: inherit;
+}
+
+/* Set while it scrolls, and nothing otherwise, which leaves it without a mask. */
+@property --fade-on {
+  syntax: "*";
+  inherits: false;
+}
+@property --fade-size {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 24px;
+}
+@property --fade-top-size {
+  syntax: "*";
+  inherits: false;
+}
+/* The line's own, which what sticks comes after. */
+@property --fade-line {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --fade-line-color {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: transparent;
+}
+@property --fade-under {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --fade-beside {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+/* These are only for the keyframes. */
+@property --fade-top {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --fade-bottom {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --fade-left {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --fade-right {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --fade-bar-y {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --fade-bar-x {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+/* A scrollbar only counts while it scrolls that way, which is when these run. */
+@keyframes fade-top {
+  from {
+    --fade-on: ;
+    --fade-top: 0px;
+    --fade-bar-y: var(--scrollbar-size, 0px);
+  }
+  to {
+    --fade-on: ;
+    --fade-top: var(--fade-top-size, var(--fade-size));
+    --fade-bar-y: var(--scrollbar-size, 0px);
+  }
+}
+@keyframes fade-bottom {
+  from {
+    --fade-bottom: var(--fade-size);
+  }
+}
+@keyframes fade-line {
+  to {
+    --fade-line-color: var(--border);
+  }
+}
+@keyframes fade-left {
+  from {
+    --fade-on: ;
+    --fade-left: 0px;
+    --fade-bar-x: var(--scrollbar-size, 0px);
+  }
+  to {
+    --fade-on: ;
+    --fade-left: var(--fade-size);
+    --fade-bar-x: var(--scrollbar-size, 0px);
+  }
+}
+@keyframes fade-right {
+  from {
+    --fade-right: var(--fade-size);
+  }
+}
+
+@utility fade-edges {
+  /* What the keyboard goes to stops clear of the fade. Under something that
+     sticks it doesn't: the buttons in that would move the page. */
+  scroll-padding-top: max(0px, var(--fade-top-size, var(--fade-size)) - var(--fade-under) * 99);
+  scroll-padding-bottom: var(--fade-size);
+  background-color: var(--surface, transparent);
+  /* The two scrollbars, over the fades of both directions. */
+  mask-image:
+    var(--fade-on) linear-gradient(#000 0 0), linear-gradient(#000 0 0),
+    linear-gradient(
+      to bottom,
+      #000 calc(var(--fade-line) + var(--fade-under)),
+      transparent calc(var(--fade-line) + var(--fade-under)),
+      #000 calc(var(--fade-line) + var(--fade-under) + var(--fade-top)),
+      #000 calc(100% - var(--fade-bar-x) - var(--fade-bottom)),
+      transparent calc(100% - var(--fade-bar-x))
+    ),
+    linear-gradient(
+      to right,
+      #000 var(--fade-beside),
+      transparent var(--fade-beside),
+      #000 calc(var(--fade-beside) + var(--fade-left)),
+      #000 calc(100% - var(--fade-bar-y) - var(--fade-right)),
+      transparent calc(100% - var(--fade-bar-y))
+    );
+  mask-size:
+    var(--fade-bar-y) 100%,
+    100% var(--fade-bar-x),
+    100% 100%,
+    100% 100%;
+  mask-position:
+    right,
+    bottom,
+    0 0,
+    0 0;
+  mask-repeat: no-repeat;
+  mask-composite: add, add, intersect, add;
+  /* The scrolling runs them, not time, but Firefox wants a duration. */
+  animation:
+    fade-top 1ms linear both,
+    fade-bottom 1ms linear both,
+    fade-left 1ms linear both,
+    fade-right 1ms linear both,
+    fade-line 1ms linear both;
+  animation-timeline: scroll(self y), scroll(self y), scroll(self x), scroll(self x), scroll(self y);
+  animation-range:
+    0 var(--fade-size),
+    calc(100% - var(--fade-size)) 100%,
+    0 var(--fade-size),
+    calc(100% - var(--fade-size)) 100%,
+    0 0.5rem;
+  /* Turned upside down, the scrolling is counted from the bottom. */
+  &.flex-col-reverse {
+    animation-direction: reverse, reverse, normal, normal, reverse;
+    animation-range:
+      calc(100% - var(--fade-size)) 100%,
+      0 var(--fade-size),
+      0 var(--fade-size),
+      calc(100% - var(--fade-size)) 100%,
+      calc(100% - 0.5rem) 100%;
+  }
+  /* Without its scrollbar it has none to keep whole. */
+  &:is(.no-scrollbar, [class*="scrollbar-width:none"]) {
+    --scrollbar-size: 0px;
+  }
+  /* Its own outline runs along the edges that fade. */
+  &:focus-visible {
+    mask-image: none;
+  }
+}
+
+/* The top edge of what scrolls, as wide as it is. Its room is always there, so nothing moves when it comes. */
+@utility fade-line {
+  --fade-line: 1px;
+  border-top: 1px solid var(--fade-line-color);
+}
+
+/* A page in the docs sidebar (components/docs/docs-sidebar.tsx): text only, 28px
+   tall, dark on gray while it's the one that's open. */
+@utility nav-page {
+  @apply flex h-7 w-full items-center gap-2 overflow-hidden rounded-(--radius-row) py-1 pr-2.5 text-left text-sm font-normal text-sidebar-foreground hover:bg-sidebar-accent active:bg-sidebar-accent data-active:bg-foreground/7 data-active:font-medium data-active:text-foreground;
+}
+
+/* For what opens over the page. Windows draws text sharp only on a background
+   the browser knows is solid, and with a shadow on the same box it doesn't. So
+   the background is there once more, by itself. */
+@utility pop-surface {
+  isolation: isolate;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background-color: inherit;
+    pointer-events: none;
+  }
+  /* The blinking caret is a layer too, and what's drawn after it would be soft. */
+  & :where(input, textarea) {
+    isolation: isolate;
+  }
+}
+
+/* Goes with `pop-surface` where rows, lines or parts reach the edges and the
+   corners are clipped: a box around all of them, drawn on a layer of its own.
+   Not on the box that scrolls, but around it, or its text turns soft once it's
+   longer than the box. The floating box itself can't be a layer as well, or
+   text is soft again: Dialog is one only without this inside. */
+@utility pop-inside {
+  overflow: clip;
+  background-color: inherit;
+  backface-visibility: hidden;
+  & :where(input, textarea) {
+    isolation: isolate;
+  }
+}
+
+/* Accordion expand: the height follows Radix's measured height; the content
+   fades and un-blurs with it, and is clipped only while it moves, so focus
+   rings show at rest. */
+/* What DropdownMenu, Select and Popover do as they open and close: fade, scale
+   from the trigger and travel off its edge, as Arc's menus do. */
+@utility menu-pop {
+  --menu-x: 0px;
+  --menu-y: calc(var(--dropdown-travel) * -1);
+  &[data-side="top"] {
+    --menu-y: var(--dropdown-travel);
+  }
+  &[data-side="left"] {
+    --menu-x: var(--dropdown-travel);
+    --menu-y: 0px;
+  }
+  &[data-side="right"] {
+    --menu-x: calc(var(--dropdown-travel) * -1);
+    --menu-y: 0px;
+  }
+  &[data-state="open"] {
+    animation: menu-pop-in var(--dropdown-open-dur) var(--dropdown-ease);
+  }
+  &[data-state="closed"] {
+    animation: menu-pop-out var(--dropdown-close-dur) ease-out forwards;
+    pointer-events: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    animation: none !important;
+  }
+}
+
+@keyframes menu-pop-in {
+  from {
+    opacity: 0;
+    transform: translate(var(--menu-x), var(--menu-y))
+      scale(var(--dropdown-pre-scale));
+  }
+}
+
+@keyframes menu-pop-out {
+  to {
+    opacity: 0;
+    transform: translate(calc(var(--menu-x) / 2), calc(var(--menu-y) / 2))
+      scale(var(--dropdown-closing-scale));
+  }
+}
+
+@keyframes collapsible-open {
+  from {
+    height: 0;
+    opacity: 0;
+    filter: blur(var(--blur-small));
+    clip-path: inset(0 -1rem);
+  }
+  to {
+    height: var(--radix-collapsible-content-height);
+    opacity: 1;
+    filter: blur(0);
+    clip-path: inset(0 -1rem);
+  }
+}
+@keyframes collapsible-close {
+  from {
+    height: var(--radix-collapsible-content-height);
+    opacity: 1;
+    filter: blur(0);
+    clip-path: inset(0 -1rem);
+  }
+  to {
+    height: 0;
+    opacity: 0;
+    filter: blur(var(--blur-small));
+    clip-path: inset(0 -1rem);
+  }
+}
+
+/* Skeleton loader: the pulse. */
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: var(--pulse-min);
+  }
+}
+
+/* Texts reveal: a line rises into place, un-blurring as it fades in. Give
+   lines after the first `[--text-reveal-step:1]`, 2… to hold them back. */
+@keyframes text-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(var(--stagger-distance));
+    filter: blur(var(--stagger-blur));
+  }
+}
+
+/* Toggle: the thumb overshoots the end, swings back and settles. The travel
+   (--toggle-travel) depends on the switch's size. */
+@keyframes toggle-on {
+  0% {
+    translate: 0 0;
+  }
+  55% {
+    translate: calc(var(--toggle-travel) + var(--toggle-ov1)) 0;
+  }
+  80% {
+    translate: calc(var(--toggle-travel) - var(--toggle-ov2)) 0;
+  }
+  100% {
+    translate: var(--toggle-travel) 0;
+  }
+}
+@keyframes toggle-off {
+  0% {
+    translate: var(--toggle-travel) 0;
+  }
+  55% {
+    translate: calc(0px - var(--toggle-ov1)) 0;
+  }
+  80% {
+    translate: var(--toggle-ov2) 0;
+  }
+  100% {
+    translate: 0 0;
+  }
+}
+
+/*
+ * Surfaces, text, lines, the accent, radius and the UI font come from the theme:
+ * lib/themes.ts defines them and app/[locale]/layout.tsx renders the default as
+ * a :root rule (a theme picked on /theme overrides it on <html>). The tokens
+ * below stay the same in every theme.
+ */
+:root {
+  color-scheme: light;
+
+  --destructive: #cd1526;
+  --destructive-foreground: #ffffff;
+  --overlay: rgba(5, 5, 5, 0.22);
+
+  /* Status */
+  --success: #edf6f0;
+  --success-foreground: #00812e;
+  --warning: #f9f4ed;
+  --warning-foreground: #995602;
+
+  /* Tag palette (background / text) */
+  --tag-gray: #f3f3f3;
+  --tag-gray-foreground: #525252;
+  --tag-brown: #f6f3f1;
+  --tag-brown-foreground: #7e5239;
+  --tag-orange: #faf2ed;
+  --tag-orange-foreground: #b14700;
+  --tag-yellow: #f7f4ed;
+  --tag-yellow-foreground: #866700;
+  --tag-green: #edf6f0;
+  --tag-green-foreground: #00812e;
+  --tag-blue: #eef4fd;
+  --tag-blue-foreground: #0f67e0;
+  --tag-purple: #f4f3fa;
+  --tag-purple-foreground: #6850b9;
+  --tag-pink: #f8f2f8;
+  --tag-pink-foreground: #943fa2;
+  --tag-red: #fbeff0;
+  --tag-red-foreground: #cd1526;
+
+  --chart-2: #7128a5;
+  --chart-3: #e58f00;
+  --chart-4: #009e84;
+  --chart-5: #bb2c54;
+
+  /* Code colors for Shiki's css-variables theme (lib/highlight.ts). They come
+     from the theme's text colors and the tag palette, so code follows the
+     theme. */
+  --shiki-foreground: var(--foreground);
+  --shiki-background: transparent;
+  --shiki-token-keyword: var(--link);
+  --shiki-token-string: var(--tag-green-foreground);
+  --shiki-token-string-expression: var(--tag-green-foreground);
+  --shiki-token-constant: var(--tag-orange-foreground);
+  --shiki-token-function: var(--tag-purple-foreground);
+  --shiki-token-parameter: var(--tag-pink-foreground);
+  --shiki-token-comment: var(--faint-foreground);
+  --shiki-token-punctuation: var(--muted-foreground);
+  --shiki-token-link: var(--link);
+  --shiki-token-inserted: var(--tag-green-foreground);
+  --shiki-token-deleted: var(--tag-red-foreground);
+  --shiki-token-changed: var(--tag-yellow-foreground);
+}
+
+/* Shiki's token classes (lib/highlight.ts), colored by the --shiki-* tokens above. */
+@layer components {
+  .shiki {
+    background-color: var(--shiki-background);
+    color: var(--shiki-foreground);
+  }
+  .shiki .k { color: var(--shiki-token-keyword); }
+  .shiki .c { color: var(--shiki-token-constant); }
+  .shiki .s { color: var(--shiki-token-string); }
+  .shiki .e { color: var(--shiki-token-string-expression); }
+  .shiki .m { color: var(--shiki-token-comment); }
+  .shiki .f { color: var(--shiki-token-function); }
+  .shiki .p { color: var(--shiki-token-parameter); }
+  .shiki .u { color: var(--shiki-token-punctuation); }
+  .shiki .l { color: var(--shiki-token-link); }
+  .shiki .i { color: var(--shiki-token-inserted); }
+  .shiki .d { color: var(--shiki-token-deleted); }
+  .shiki .g { color: var(--shiki-token-changed); }
+  .shiki .it { font-style: italic; }
+  .shiki .b { font-weight: bold; }
+  .shiki .ul { text-decoration: underline; }
+}
+
+@layer base {
+  /* Icons keep a 4px grid (12, 14, 16, 18, 20px) whatever the theme's
+     spacing, like text: size-* on an svg reads this --spacing. */
+  svg {
+    --spacing: 0.25rem;
+  }
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    scrollbar-color: var(--scrollbar) transparent;
+  }
+  /* Slim bars for what scrolls inside the page, as in Arc's lists. The window
+     keeps the browser's own. */
+  body * {
+    scrollbar-width: thin;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    line-height: 1.5;
+  }
+  /* While a menu or a dialog is open, Radix takes the pointer away from the
+     page by way of <body>, and every element would get its style worked out
+     again for it, twice, just as the menu starts to move. So the page keeps its
+     own, and a clear sheet over it takes the clicks. */
+  body > * {
+    pointer-events: auto;
+  }
+  body[data-scroll-locked]::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    pointer-events: auto;
+  }
+  /* Motion leaves `blur(0px)` on what it brought in, and text under a filter
+     is soft on Windows. The second is how the server writes it. */
+  [style*="filter: blur(0px)"],
+  [style*="filter:blur(0px)"] {
+    filter: none !important;
+  }
+  ::selection {
+    background: var(--selection);
+  }
+  /* Everything that answers a click shows the hand. */
+  :is(
+      button,
+      summary,
+      label[for],
+      [role="button"],
+      [role="tab"],
+      [role="option"],
+      [role^="menuitem"],
+      input:is([type="checkbox"], [type="radio"], [type="color"], [type="range"], [type="file"])
+    ):not(:disabled, [aria-disabled="true"], [data-disabled=""], [data-disabled="true"]) {
+    cursor: pointer;
+  }
+  /* A bare link's focus outline gets soft corners like every other one. */
+  a:focus-visible {
+    border-radius: 4px;
+  }
+
+  /* Icons: a 1.75 stroke instead of Solar's 1.5, so they hold up at 16 to
+     18px. An icon's strokeWidth prop still changes that one. */
+  :root {
+    --solar-stroke-width: 1.75;
+  }
+}
+
+/* The docs' panel beside the page, hidden with its button or before paint. */
+html[data-aside="closed"] [data-docs-aside] {
+  width: 0;
+  visibility: hidden;
+  border-color: transparent;
+}
+
+/* The page comes first in the HTML and can be painted before the panel is there:
+   its room is kept from the start, or everything moves over when it comes.
+   (:last-child matches nothing in Chrome before all of the parent is there.) */
+@media (width >= 80rem) {
+  html:not([data-aside="closed"]) [data-docs-page]:not(:has(+ *)) {
+    margin-inline-end: calc(var(--spacing) * 66);
+  }
+}
+
+/* A docs sidebar saved as closed (components/docs/sidebar-script.tsx) stays
+   closed while React loads, instead of rendering open and sliding shut. */
+@media (width >= 48rem) {
+  html[data-sidebar="closed"]
+    [data-slot="sidebar"][data-state="expanded"]
+    [data-slot="sidebar-gap"] {
+    width: 0;
+  }
+  html[data-sidebar="closed"]
+    [data-slot="sidebar"][data-state="expanded"]
+    [data-slot="sidebar-container"][data-side="left"] {
+    translate: -100% 0;
+  }
+}
+
+/* How tight the rows of a table are, as someone set it for themselves. */
+[data-rows="tight"] [data-slot="table-cell"] {
+  padding-block: 0.3125rem;
+}
+[data-rows="roomy"] [data-slot="table-cell"] {
+  padding-block: 1rem;
+}
+
+/* As little motion as can be, for someone who asked for it here and not on
+   their computer. What moves is there at once: a moment is still needed for
+   what waits until it's done. The fades of what scrolls go by the scrolling
+   and stay, and so does what turns while something loads. */
+[data-motion="less"] :not(.animate-spin),
+[data-motion="less"] ::before,
+[data-motion="less"] ::after,
+[data-motion="less"] ::backdrop {
+  transition-duration: 1ms !important;
+  transition-delay: 0s !important;
+  animation-duration: 1ms !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+  scroll-behavior: auto !important;
+}

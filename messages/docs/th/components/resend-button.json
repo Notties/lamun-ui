@@ -1,0 +1,21 @@
+{
+  "Send a code again, in a button that counts down until it can.": "ขอรหัสอีกครั้ง ปุ่มนับถอยหลังให้จนกว่าจะกดได้",
+  "Example": "ตัวอย่าง",
+  "Sign in or sign up flows that send a one-time code by SMS or email.": "หน้าล็อกอินหรือสมัคร ที่ส่งรหัสครั้งเดียวทาง SMS หรืออีเมล",
+  "Email verification screens with a rate limit on resends.": "หน้ายืนยันอีเมล ที่จำกัดว่าส่งซ้ำได้บ่อยแค่ไหน",
+  "Any action that must wait a set time before it can run again.": "อะไรก็ตามที่ต้องรอสักพักก่อนทำซ้ำได้",
+  "For an action that can always be repeated, use Button.": "ถ้าทำซ้ำได้ตลอด ใช้ Button แทน",
+  "It is a real button with a steady name, Resend code.": "เป็นปุ่มจริงที่ใช้ชื่อ Resend code ตลอด",
+  "During the cooldown it uses aria-disabled instead of disabled, so it stays focusable, and an aria-describedby text reads the time left.": "ระหว่างรอจะใช้ aria-disabled แทน disabled ปุ่มจึงยังโฟกัสได้ และมีข้อความบอกเวลาที่เหลือผ่าน aria-describedby",
+  "While sending it sets aria-busy.": "ระหว่างส่งจะตั้ง aria-busy",
+  "A polite live region speaks when the button becomes available and when a code is sent, never on each second.": "screen reader อ่านให้ฟังเมื่อกดได้แล้วและเมื่อส่งรหัสแล้ว ไม่ได้อ่านทุกวินาที",
+  "The labels are stacked in one cell so the width never shifts.": "ข้อความทุกแบบซ้อนอยู่ในช่องเดียวกัน ความกว้างจึงไม่ขยับ",
+  "With reduced motion the charge steps once a second instead of filling smoothly, icons fade without scaling or spinning, the spinner stays still and the press scale is dropped.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน แถบจะขยับวินาทีละครั้งแทนการไหลต่อเนื่อง ไอคอนจางสลับกันโดยไม่ขยายหรือหมุน วงหมุนอยู่นิ่ง และกดแล้วปุ่มไม่หด",
+  "Length of the cooldown, in seconds.": "ต้องรอกี่วินาที",
+  "Sends the code again. Return a promise to show Sending until it settles; Code sent shows once it resolves, then the cooldown restarts.": "ส่งรหัสอีกครั้ง คืน promise มาเพื่อแสดง Sending จนเสร็จ เสร็จแล้วขึ้น Code sent และเริ่มนับถอยหลังใหม่",
+  "Start in the cooldown, as right after the first code was sent.": "เริ่มจากกำลังนับถอยหลัง เหมือนเพิ่งส่งรหัสแรกไป",
+  "Called once the cooldown ends and the button can be pressed again.": "ทำงานเมื่อนับถอยหลังจบ และกดปุ่มได้อีกครั้ง",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a send on press and a ping once it can resend. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงส่งตอนกด และเสียงปิ๊งเมื่อส่งซ้ำได้แล้ว ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

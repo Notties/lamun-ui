@@ -1,0 +1,19 @@
+{
+  "Follow someone, and stop from the same button.": "กดติดตามใครสักคน และเลิกติดตามจากปุ่มเดิม",
+  "Example": "ตัวอย่าง",
+  "In a list of people": "ในรายชื่อคน",
+  "`name` says who, for people who can't see the row.": "`name` บอกว่าเป็นใคร สำหรับคนที่มองไม่เห็นแถว",
+  "A profile, creator page or people list needs follow and unfollow.": "หน้าโปรไฟล์หรือรายชื่อคน ที่กดติดตามและเลิกติดตามได้",
+  "A newsletter or channel offers subscribe.": "จดหมายข่าวหรือช่องที่กดรับข่าวสารได้",
+  "A team directory lets people watch a teammate's updates.": "รายชื่อในทีม ที่กดตามอัปเดตของเพื่อนร่วมทีมได้",
+  "For picking people in a form, use Multi Select.": "ถ้าเลือกคนในฟอร์ม ใช้ Multi Select แทน",
+  "It renders a button with aria-pressed and a steady name, Follow or Follow {name}, so screen readers announce the state rather than a changing label.": "เป็นปุ่มที่มี aria-pressed และใช้ชื่อเดิมตลอด คือ Follow หรือ Follow {name} screen reader จึงบอกว่ากดอยู่หรือไม่ แทนที่จะอ่านชื่อที่เปลี่ยนไปมา",
+  "With reduced motion labels and icons crossfade without rolling or blur.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน ข้อความกับไอคอนจะจางสลับกันโดยไม่หมุนหรือเบลอ",
+  "Whether the user is following, for controlled use.": "บอกว่าติดตามอยู่ไหม ใส่เมื่ออยากคุมเองจากโค้ด",
+  "Whether it starts in the following state when uncontrolled.": "ติดตามอยู่ไหมตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with the new state when the button is clicked.": "ทำงานเมื่อกดปุ่ม และส่งสถานะใหม่มาให้",
+  "Who is being followed, for the accessible name (\"Follow {name}\").": "ชื่อคนที่จะติดตาม ให้ screen reader อ่าน (\"Follow {name}\")",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a crisp select on follow, lower on unfollow. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงเลือกแบบคม ๆ ตอนติดตาม และเสียงต่ำกว่าตอนเลิกติดตาม ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

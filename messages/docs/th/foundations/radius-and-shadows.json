@@ -1,0 +1,19 @@
+{
+  "The raised tab and alerts": "แท็บที่เลือกอยู่ และ alert",
+  "Menus, selects, popovers, toasts": "เมนู select popover และ toast",
+  "Dialogs and sheets, over the overlay": "dialog และ sheet ที่อยู่เหนือฉากมืด",
+  "Controls": "ปุ่มและช่องกรอก",
+  "Buttons, inputs, select triggers": "ปุ่ม ช่องกรอก และปุ่มเปิด select",
+  "Small controls": "ปุ่มขนาดเล็ก",
+  "Dense toolbars, inline actions": "แถบเครื่องมือที่มีปุ่มเยอะ และปุ่มที่แทรกในบรรทัด",
+  "Large controls": "ปุ่มขนาดใหญ่",
+  "Prominent calls to action": "ปุ่มหลักที่อยากให้เด่น",
+  "Sidebar rows": "แถวในแถบข้าง",
+  "Navigation items": "รายการในเมนูนำทาง",
+  "Menu rows": "แถวในเมนู",
+  "Dropdown items; `h-8` in a select, `h-9` in a command list": "รายการใน dropdown ใช้ `h-8` ใน select และ `h-9` ในช่องค้นหาคำสั่ง",
+  "Switch": "Switch",
+  "Track with a `size-4.5` thumb": "รางของสวิตช์ มีปุ่มกลมขนาด `size-4.5`",
+  "Checkbox": "Checkbox",
+  "1px border, 5px corners": "ขอบ 1px มุม 5px"
+}

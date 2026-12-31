@@ -1,0 +1,19 @@
+{
+  "A one-question poll whose options fill up with the result once you vote.": "โพลคำถามเดียว โหวตแล้วแต่ละตัวเลือกเต็มขึ้นตามผล",
+  "Example": "ตัวอย่าง",
+  "A blog post, community or newsletter asks a quick question.": "ถามสั้น ๆ ในบล็อก ชุมชน หรือจดหมายข่าว",
+  "A product page collects feedback with one tap.": "หน้าสินค้าที่เก็บความเห็นด้วยการกดครั้งเดียว",
+  "A team chooses between a few options.": "ทีมช่วยกันเลือกจากไม่กี่ตัวเลือก",
+  "For an answer that's sent with a form, use Radio Group or Radio Cards.": "ถ้าคำตอบส่งไปกับฟอร์ม ใช้ Radio Group หรือ Radio Cards แทน",
+  "Each option is a button with aria-pressed; after voting its name includes its share, such as Springs, 43%.": "แต่ละตัวเลือกเป็นปุ่มที่มี aria-pressed โหวตแล้วชื่อจะมีเปอร์เซ็นต์ต่อท้าย เช่น Springs, 43%",
+  "Your vote is announced in a polite live region.": "screen reader อ่านให้ฟังว่าโหวตอะไรไป (live region แบบ polite)",
+  "The vote total under the list is plain text.": "จำนวนโหวตทั้งหมดใต้รายการเป็นข้อความธรรมดา",
+  "With reduced motion the bars and numbers jump to their values and the ring fades instead of popping.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน แถบกับตัวเลขจะไปที่ค่าจริงทันที และวงแหวนจางขึ้นแทนการเด้ง",
+  "The choices, each with an id, label and vote count before the viewer's vote.": "ตัวเลือก แต่ละอันมี id, label และจำนวนโหวตก่อนที่คนดูอยู่จะโหวต",
+  "The viewer's choice, or null before they vote.": "ตัวเลือกที่คนดูอยู่โหวต หรือ null ถ้ายังไม่โหวต",
+  "The initial choice when uncontrolled.": "ตัวเลือกตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with the option id when the viewer votes or changes their vote.": "ทำงานเมื่อโหวตหรือเปลี่ยนใจ และส่ง id ของตัวเลือกมาให้",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a crisp select on a vote. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงเลือกแบบคม ๆ ตอนโหวต ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root fieldset.": "class ที่อยากเพิ่มให้ fieldset ชั้นนอกสุด"
+}

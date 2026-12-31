@@ -1,0 +1,14 @@
+{
+  "White panels for tips, notices and warnings; only the icon carries the color.": "กล่องสีขาวสำหรับคำแนะนำ ประกาศ และคำเตือน มีสีแค่ที่ไอคอน",
+  "Callouts": "กล่องข้อความ",
+  "With an action": "มีปุ่ม",
+  "A button on the right for the one thing to do next.": "มีปุ่มทางขวาปุ่มเดียว สำหรับสิ่งที่ควรทำต่อ",
+  "Title only": "มีแค่หัวข้อ",
+  "One line is enough for a small notice.": "เรื่องเล็ก ๆ บรรทัดเดียวก็พอ",
+  "Can be closed": "ปิดได้",
+  "For news people only need once. Problems stay until they're solved.": "ใช้กับข่าวที่อ่านครั้งเดียวก็พอ ถ้าเป็นปัญหาให้ค้างไว้จนกว่าจะแก้เสร็จ",
+  "Errors in a form": "กรอกฟอร์มผิด",
+  "Each line leads to the field it's about.": "กดแต่ละบรรทัดแล้วจะพาไปช่องที่ต้องแก้",
+  "With details to open": "มีรายละเอียดให้กางดู",
+  "Plain words first. The code is there for whoever has to fix it.": "บอกด้วยคำง่าย ๆ ก่อน ส่วนรหัส error มีไว้ให้คนที่ต้องแก้"
+}

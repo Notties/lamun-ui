@@ -1,0 +1,14 @@
+{
+  "Multi-line text that grows with its content.": "ช่องพิมพ์ข้อความหลายบรรทัด ยิ่งพิมพ์ยาว ช่องยิ่งสูงขึ้น",
+  "Textarea": "Textarea",
+  "States": "สถานะ",
+  "Filled, invalid and disabled.": "พิมพ์แล้ว กรอกผิด และปิดใช้งาน",
+  "With a counter": "นับตัวอักษร",
+  "Counts while you type and warns past the limit.": "นับไประหว่างพิมพ์ เกินเมื่อไหร่ก็เตือน",
+  "Grows with the text": "สูงขึ้นตามข้อความ",
+  "Up to a height, then it scrolls. No script needed.": "สูงขึ้นได้ถึงจุดหนึ่ง หลังจากนั้นจะเลื่อนดูแทน ไม่ต้องเขียนโค้ดเพิ่ม",
+  "Sent from the keyboard": "กดส่งจากคีย์บอร์ด",
+  "Enter starts a new line; with Ctrl or ⌘ it sends.": "กด Enter เพื่อขึ้นบรรทัดใหม่ กด Ctrl หรือ ⌘ พร้อม Enter เพื่อส่ง",
+  "Starts from a reply": "เริ่มจากข้อความที่เตรียมไว้",
+  "Pick one that's close, then change the words.": "เลือกข้อความที่ใกล้เคียง แล้วค่อยแก้คำ"
+}

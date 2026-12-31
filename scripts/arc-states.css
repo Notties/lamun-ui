@@ -1,0 +1,383 @@
+/*
+ * Hover, focus and disabled states that are off in Arc itself, put right,
+ * and a few layouts: the login's header, which had no room for a brand longer
+ * than Arc's; the empty slope and waffle charts, whose message sat below a
+ * blank plot; and on phones the code, the rating and the scrub input, which
+ * stuck out of their box or had their label against the number. What scrolls
+ * also gets this system's fading edges, `fade-edges` in app/globals.css, and
+ * says what color it's on in `--surface` where Arc colors the box itself.
+ *
+ * `bun run sync:arc` adds each part to the end of the stylesheet named above
+ * it, so a sync keeps them. Edit them here, then sync.
+ *
+ * Most have one of two causes. Arc draws many buttons with its shared Button,
+ * whose opaque hover fill then lands on a button that shows hover its own way.
+ * And the focus outline sits 2px outside a control, where a parent that clips
+ * cuts it off; --focus-outline-offset pulls it inside.
+ */
+
+/* @file accordion.module.css */
+.trigger { border-radius: var(--arc-radius-min); }
+
+/* @file activity-heatmap.module.css */
+/* Outlines that stay in the gap to the next square, which would cover them. */
+.cell { --focus-outline-offset: 1px; }
+.swatch { --focus-outline-offset: -1px; }
+@media (hover: hover) and (pointer: fine) {
+  .swatch:not([aria-pressed="true"]):hover { box-shadow: inset 0 0 0 1.5px color-mix(in oklab, var(--arc-foreground) 32%, transparent); }
+}
+
+/* @file announcement-bar.module.css */
+/* Every control tints the bar it sits on. The link gets room for the tint without moving. */
+.bar .cta { --focus-outline-offset: -2px; margin-inline: -8px; border-radius: var(--arc-radius-pill); padding: 2px 8px; transition: background-color var(--arc-duration-fast) var(--arc-ease-standard); }
+.bar[data-tone="inverted"] { --focus-outline: currentColor; }
+/* Narrow bars read from the start edge, which would cut the tint: that edge moves out and the text stays. */
+@container (max-width: 560px) {
+  .viewport { margin-left: -8px; }
+  .face { left: 8px; }
+}
+@media (hover: hover) and (pointer: fine) {
+  :root .bar:not([data-tone="inverted"]) :is(.icon, .ring, .cta):hover { background: color-mix(in oklab, currentColor 8%, transparent); }
+}
+
+/* @file brush-chart.module.css */
+.plot, .handle { border-radius: var(--arc-radius-min); }
+
+/* @file button.module.css */
+.button:where([aria-disabled="true"]:not([aria-busy="true"])) { cursor: default; }
+/* A press goes one step darker on every pointer, and a button stays there while its menu is open. Opacity made the accent paler instead. */
+:root .primary:is(:active, [aria-haspopup][data-state="open"]):not(:disabled, [aria-disabled="true"]) { --btn-hover: color-mix(in oklab, var(--arc-accent) calc(100% - var(--btn-step-amount)), var(--btn-step)); border-color: var(--btn-hover); background: var(--btn-hover); opacity: 1; }
+:root .secondary[aria-haspopup][data-state="open"]:not(:disabled) { border-color: color-mix(in oklab, var(--arc-border) calc(100% - var(--btn-step-amount)), var(--btn-step)); background: color-mix(in oklab, var(--arc-surface) calc(100% - var(--btn-step-amount) / 2), var(--btn-step)); }
+
+/* @file button-group.module.css */
+/* The outline traces the highlight, which is inset and rounded; the group's corners cut a square one. */
+.segment { --focus-outline-offset: calc(-2px - var(--bg-inset)); border-radius: calc(var(--bg-radius) - 1px); }
+.solid { --focus-outline: var(--arc-accent-foreground); }
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.menu { composes: pop-surface from global; position: relative; z-index: 50; }
+
+/* @file calendar.module.css */
+.navigation :is(.navButton, .todayButton)[aria-disabled="true"] { opacity: .42; }
+
+/* @file code-block.module.css */
+.pre { --focus-outline-offset: -4px; border-radius: calc(var(--arc-radius-panel) - 1px); }
+/* Its ends fade while there is more past them. */
+.pre { composes: fade-edges from global; --surface: var(--arc-surface); }
+
+/* @file color-picker.module.css */
+.format { --focus-outline-offset: -4px; }
+.field:has(.input:focus):not([data-invalid]) { border-color: var(--arc-accent); }
+/* The add button is a circle like the swatches beside it, and lights up like any quiet button. */
+.swatches .add { height: 32px; min-height: 0; border-radius: 50%; }
+.swatches .add:hover { border-color: transparent; }
+/* Room for the outline inside the scrolling row. */
+.swatchList { margin: -4px; padding: 4px; }
+/* Dark between two whites, so it shows on every color under the thumb. */
+.areaThumb:focus-visible { --focus-outline-width: 0px; box-shadow: 0 0 0 3px #fff, 0 0 0 5px oklch(0% 0 0 / .72), 0 0 0 6px #fff; }
+.swatch:focus-visible { box-shadow: 0 0 0 2px var(--arc-surface-raised), 0 0 0 4px color-mix(in oklab, var(--arc-accent-strong) 72%, transparent); }
+.swatch[data-current]:focus-visible { box-shadow: inset 0 0 0 2px var(--arc-accent), 0 0 0 2px var(--arc-surface-raised), 0 0 0 4px color-mix(in oklab, var(--arc-accent-strong) 72%, transparent); }
+@media (hover: hover) and (pointer: fine) {
+  .swatch:not([data-current]):hover .swatchChip { scale: 1.1; }
+}
+
+/* @file comparison-table.module.css */
+.pick { --focus-outline-offset: -2px; }
+@media (hover: hover) and (pointer: fine) {
+  .pick:not([aria-pressed="true"]):hover { color: var(--arc-foreground); }
+}
+
+/* @file confirm-morph.module.css */
+/* The button fills the pill, so its hover and outline do too. */
+.surface .face .trigger { height: 100%; }
+
+/* @file contact-section.module.css */
+.channel { --focus-outline-offset: -2px; }
+
+/* @file context-menu.module.css */
+.target { border-radius: var(--arc-radius-control); }
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.menu { z-index: 50; }
+
+/* @file date-range-picker.module.css */
+.trigger { border-radius: var(--arc-radius-control); }
+/* Solid and on a layer of its own, or its text is soft on Windows: see pop-inside. */
+.panel { composes: pop-inside from global; }
+.panel > * { isolation: isolate; }
+
+/* @file empty-states.module.css */
+.tab { --focus-outline-offset: -2px; }
+
+/* @file expandable-card.module.css */
+.trigger { --focus-outline-offset: -4px; }
+.trigger:focus-visible { border-radius: calc(var(--arc-radius-surface) - 1px); }
+
+/* @file expanding-search.module.css */
+/* The circle carries hover and press. The button over it stays clear, or its fill covers the magnifier. */
+:root .shell .trigger:is(:hover, :active):not(:disabled) { background: transparent; }
+:root .shell:not([data-expanded]):has(> .trigger:active) { background: color-mix(in oklab, var(--arc-surface) 95.5%, black); color: var(--arc-foreground); }
+@media (hover: hover) and (pointer: fine) {
+  :root .shell:not([data-expanded]):hover { border-color: color-mix(in oklab, var(--arc-border) 91%, black); background: color-mix(in oklab, var(--arc-surface) 95.5%, black); }
+}
+.shell:has(> .trigger:focus-visible) { outline: var(--focus-outline-width, 2px) solid var(--focus-outline, color-mix(in oklab, var(--arc-accent-strong) 72%, transparent)); outline-offset: 2px; }
+/* Its ends fade while there is more past them. */
+.body { composes: fade-edges from global; --surface: var(--arc-surface-raised); }
+
+/* @file faq-section.module.css */
+.trigger { --focus-outline-offset: -2px; border-radius: var(--arc-radius-min); }
+.category { --focus-outline-offset: -2px; }
+
+/* @file filter-toolbar.module.css */
+@media (hover: hover) and (pointer: fine) {
+  :root .chip button:hover { background: color-mix(in oklab, currentColor 14%, transparent); }
+}
+/* Its ends fade while there is more past them. */
+.list { composes: fade-edges from global; --surface: var(--arc-surface-raised); }
+
+/* @file json-viewer.module.css */
+@media (hover: hover) and (pointer: fine) {
+  :root .row .action:hover:not(:disabled) { background: color-mix(in oklab, currentColor 9%, transparent); }
+}
+/* Its ends fade while there is more past them. */
+.tree { composes: fade-edges from global; --surface: var(--arc-surface); }
+
+/* @file line-chart.module.css */
+.plot { border-radius: var(--arc-radius-min); }
+
+/* @file login-centered.module.css */
+@container login-centered (max-width: 320px) {
+  .switchPrompt { display: none; }
+  .sso { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* @file notification-center.module.css */
+.itemToggle { border-radius: var(--arc-radius-min); }
+@media (hover: hover) and (pointer: fine) {
+  .viewSwitch button:not(.viewActive):hover { color: var(--arc-foreground); }
+}
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.panel { z-index: 50; }
+/* Its parts reach the clipped corners, so each is drawn on a layer of its own: see pop-inside. */
+.panel > * { isolation: isolate; background-color: inherit; }
+.panel > :not(.list) { backface-visibility: hidden; }
+/* An animation that stays on after its end keeps the text soft. */
+.panel[data-state="open"] { animation-fill-mode: backwards; }
+/* Its ends fade while there is more past them. */
+.list { composes: fade-edges from global; --surface: var(--arc-surface-raised); --scrollbar-size: 0px; }
+
+/* @file number-field.module.css */
+.step { --focus-outline-offset: 0px; }
+
+/* @file onboarding-checklist.module.css */
+/* Folding only clips top and bottom; sideways it would cut the action's outline. */
+.panel { overflow: visible clip; }
+.groupToggle { --focus-outline-offset: -2px; }
+/* The title has no padding, so its outline is drawn around it: off the words, and off the line below. */
+.stepTitle { --focus-outline-width: 0px; position: relative; }
+.stepTitle:focus-visible::after { position: absolute; inset: 4px -8px; border-radius: 8px; outline: 2px solid var(--focus-outline, color-mix(in oklab, var(--arc-accent-strong) 72%, transparent)); outline-offset: -2px; content: ""; }
+
+/* @file otp-input.module.css */
+/* The boxes get narrower where there is no room for six. */
+.field { grid-template-columns: minmax(0, 1fr); }
+
+/* @file page-header.module.css */
+/* The tab's highlight is shorter than the tab, so it draws the outline. */
+.tab { --focus-outline-width: 0px; }
+.tab:focus-visible::before { outline: 2px solid var(--focus-outline, color-mix(in oklab, var(--arc-accent-strong) 72%, transparent)); outline-offset: -2px; opacity: 1; }
+.panel { --focus-outline-offset: -4px; border-radius: var(--arc-radius-min); }
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.menu { z-index: 50; overflow: hidden; }
+/* Its ends fade while there is more past them. */
+.scroller { composes: fade-edges from global; --surface: var(--arc-surface); }
+
+/* @file password-field.module.css */
+/* Arc leaves a disabled field looking ready to type in. */
+.shell:has(.input:disabled) { opacity: .5; cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) { .shell:has(.input:disabled):hover:not(:focus-within) { border-color: var(--arc-border-strong); } }
+.shell:has(.input:disabled) :is(input, button) { cursor: not-allowed; }
+
+/* @file phone-input.module.css */
+.trigger, .closeHit { --focus-outline-offset: -2px; }
+/* Its ends fade while there is more past them. */
+.scroll { composes: fade-edges from global; --surface: var(--arc-surface-raised); }
+
+/* @file rating.module.css */
+/* Ten stars get narrower to fit a phone. */
+.field { grid-template-columns: minmax(0, 1fr); }
+.stars { min-width: 0; }
+.cell { min-width: 0; flex-shrink: 1; }
+
+/* @file ridgeline.module.css */
+.plot { border-radius: var(--arc-radius-min); }
+
+/* @file scrub-input.module.css */
+@media (pointer: coarse) { .handle { padding-inline: 10px; } }
+
+/* @file signature-pad.module.css */
+.toolbar :is(.iconButton, .export):disabled { color: color-mix(in oklab, var(--arc-text-muted) 62%, var(--arc-surface)); }
+@media (hover: hover) and (pointer: fine) {
+  .option:hover { background: color-mix(in oklab, var(--arc-foreground) 6%, transparent); }
+}
+
+/* @file signup-form.module.css */
+/* Words in a sentence, so hover underlines them; the gray box of a button would touch the letters. */
+@media (hover: hover) and (pointer: fine) {
+  :root .block .textButton:hover:not(:disabled) { background: transparent; }
+  .block .textButton:hover > span { text-decoration: underline; text-underline-offset: 3px; }
+}
+
+/* @file site-footer.module.css */
+/* Plain links: the text answers hover, without the gray box of a button around the letters. */
+@media (hover: hover) and (pointer: fine) {
+  :root .footer :is(.link, .brand, .status):hover:not(:disabled) { background: transparent; }
+  :root .footer .brand:hover { color: var(--arc-link-accent); }
+  .status:hover > span { filter: brightness(.96); }
+}
+.newsletterRow:focus-within:not([data-invalid]) { border-color: var(--arc-accent); }
+
+/* @file slope-chart.module.css */
+.stage { border-radius: var(--arc-radius-min); }
+.stage:has(> .message) .plot { display: none; }
+
+/* @file sortable-data-table.module.css */
+.sortButton { --focus-outline-offset: -4px; border-radius: calc(var(--arc-radius-control) - 2px); }
+@media (max-width: 620px) {
+  .sortButton:focus-visible { --focus-outline-offset: -2px; }
+}
+/* Its ends fade while there is more past them. */
+.scroller { composes: fade-edges from global; --surface: var(--arc-surface); }
+
+/* @file split-button.module.css */
+/* One button in two halves. A press dips the whole, or the halves come apart; a focused half draws its outline over the other. */
+.group { transition: transform var(--arc-duration-instant) var(--arc-ease-standard); }
+.group .primary { transform: none !important; }
+.group:has(> .primary:active:not(:disabled)) { transform: scale(.97); }
+.group > button:focus-visible { z-index: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .group:has(> .primary:active:not(:disabled)) { transform: none; }
+}
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.menu { z-index: 50; }
+/* Each row is solid and on a layer of its own, or its text is soft on Windows: see pop-inside. */
+.item { background-color: inherit; backface-visibility: hidden; }
+
+/* @file stats-band.module.css */
+.stat { border-radius: var(--arc-radius-min); }
+
+/* @file stepper.module.css */
+/* A finished step is a bare check, so hover puts a soft disc behind it, not one in the check's own blue. */
+@media (hover: hover) and (pointer: fine) {
+  :root .item[data-status="complete"] .head[data-clickable]:hover .disc { background: var(--arc-accent-soft-hover); box-shadow: none; }
+}
+
+/* @file streamgraph.module.css */
+.plot { border-radius: var(--arc-radius-min); }
+
+/* @file swipe-actions.module.css */
+.content .more { --focus-outline-offset: -2px; }
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.menu { z-index: 50; }
+/* Each row is solid and on a layer of its own, or its text is soft on Windows: see pop-inside. */
+.item { background-color: inherit; backface-visibility: hidden; }
+/* An animation that stays on after its end keeps the text soft. */
+.menu[data-state="open"] { animation-fill-mode: backwards; }
+
+/* @file switch.module.css */
+/* Around the track, as on the system's own switch, not a box around the label too. */
+.switch { --focus-outline-width: 0px; }
+.switch:focus-visible .track { outline: 2px solid var(--focus-outline, color-mix(in oklab, var(--arc-accent-strong) 72%, transparent)); outline-offset: 2px; }
+
+/* @file timeline.module.css */
+.trigger { --focus-outline-offset: -2px; }
+/* Its ends fade while there is more past them. */
+.scroller { composes: fade-edges from global; --fade-under: 37px; }
+.scroller[data-scrolls] { mask-image: revert-layer; }
+
+/* @file tree-table.module.css */
+.sort { --focus-outline-offset: -2px; }
+.row { --focus-outline-offset: -2px; }
+.row:focus-visible { border-radius: var(--arc-radius-min); }
+/* Its ends fade while there is more past them. */
+.scroller { composes: fade-edges from global; --surface: var(--arc-surface); --fade-under: 41px; }
+
+/* @file waffle-chart.module.css */
+.grid { border-radius: var(--arc-radius-min); }
+.board:has(> .message) .grid { display: none; }
+
+/* @file floating-button-group.module.css */
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.sideTip { z-index: 50; }
+
+/* @file reactions.module.css */
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.picker { composes: pop-surface from global; position: relative; z-index: 50; }
+
+/* @file hover-card.module.css */
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.card { composes: pop-surface from global; position: relative; z-index: 50; }
+
+/* @file tooltip.module.css */
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.tooltip { composes: pop-surface from global; position: relative; z-index: 50; }
+
+/* @file user-menu.module.css */
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.panel, .scrim, .sheet { z-index: 50; }
+.panel { composes: pop-surface from global; }
+
+/* @file bottom-sheet.module.css */
+/* One layer for everything that floats over the page, as in components/ui: what opens last is on top. */
+.sheet { z-index: 50; }
+/* Its parts reach the clipped corners, so each is drawn on a layer of its own: see pop-inside. */
+.sheet > * { background-color: inherit; backface-visibility: hidden; }
+/* Its ends fade while there is more past them. */
+.body { composes: fade-edges from global; --surface: var(--arc-surface-raised); }
+
+/* @file cookie-consent.module.css */
+/* Over the page and its header, but under a dialog. */
+.layer:not(.absolute) { z-index: 40; }
+/* Its ends fade while there is more past them. */
+.list { composes: fade-edges from global; --surface: var(--arc-surface-raised); }
+
+/* @file combobox.module.css */
+/* Over its neighbours, but under a dialog. */
+.popover { composes: pop-surface from global; z-index: 30; overflow: visible; }
+/* Its ends fade while there is more past them. */
+.listbox { composes: fade-edges from global; --surface: var(--arc-surface-raised); }
+
+/* @file multi-select.module.css */
+/* Over its neighbours, but under a dialog. */
+.menu { composes: pop-surface from global; z-index: 30; overflow: visible; }
+
+/* @file time-picker.module.css */
+/* Over its neighbours, but under a dialog. */
+.menu { z-index: 30; }
+
+/* @file treemap.module.css */
+/* Only has to clear the tiles; 50 put it over a sticky header. */
+.tooltip { z-index: 2; }
+
+/* @file morph-select.module.css */
+/* Its ends fade while there is more past them. */
+.scroll { composes: fade-edges from global; --surface: var(--arc-surface-raised); }
+/* Solid and on a layer of its own, or its text is soft on Windows: see pop-inside. */
+.options { background-color: var(--arc-surface-raised); backface-visibility: hidden; }
+
+/* @file money-input.module.css */
+/* Its ends fade while there is more past them. */
+.list { composes: fade-edges from global; --surface: var(--arc-surface-raised); }
+
+/* @file chat-thread.module.css */
+/* Its ends fade while there is more past them. */
+.scroller { composes: fade-edges from global; }
+
+/* @file comparison-table.module.css */
+/* Seen through a blur, all the text on the page is soft on Windows. */
+.head { background: var(--arc-background); -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* @file image-compare.module.css */
+/* Seen through a blur, all the text on the page is soft on Windows. */
+.chip { background: color-mix(in oklab, var(--arc-background) 92%, transparent); -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* @file segmented-control.module.css */
+/* Masked only while there's more past an end: text under a mask is soft on Windows. */
+.track:not([data-fade-start], [data-fade-end]) { -webkit-mask-image: none; mask-image: none; }

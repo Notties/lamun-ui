@@ -1,0 +1,23 @@
+{
+  "Morph a label into its next state, letter by letter.": "เปลี่ยนข้อความหนึ่งไปเป็นอีกข้อความ ทีละตัวอักษร",
+  "Example": "ตัวอย่าง",
+  "In a heading": "ในหัวข้อ",
+  "Shared letters slide to their new place.": "ตัวอักษรที่มีเหมือนกันจะเลื่อนไปที่ใหม่",
+  "While you write": "ระหว่างพิมพ์",
+  "The word beside the title follows what's happening.": "คำข้างชื่อเปลี่ยนตามว่าตอนนี้เกิดอะไรขึ้น",
+  "A price that changes": "ราคาที่เปลี่ยน",
+  "In Thai: only the letters that differ move.": "ตัวอย่างภาษาไทย ขยับเฉพาะตัวที่ไม่เหมือนเดิม",
+  "Status words that change a few letters at a time, such as Follow and Following.": "คำบอกสถานะที่เปลี่ยนแค่ไม่กี่ตัวอักษร เช่น Follow กับ Following",
+  "Custom buttons or badges that need a morphing label without the rest of the button.": "ปุ่มหรือ badge ที่ทำเอง และอยากได้แค่ข้อความที่ค่อย ๆ เปลี่ยน",
+  "Inline counters or short state labels that should glide instead of jump.": "ตัวนับหรือคำบอกสถานะสั้น ๆ ที่อยากให้เลื่อนไป ไม่ใช่เปลี่ยนปุ๊บปั๊บ",
+  "Use word-rotate for a sentence with one cycling word.": "ถ้าเป็นประโยคที่มีคำหนึ่งเปลี่ยนวนไปเรื่อย ๆ ใช้ word-rotate แทน",
+  "Use button or action-swap when you want the morph plus button behaviour.": "ถ้าอยากได้ทั้งข้อความที่ค่อย ๆ เปลี่ยนและตัวปุ่มด้วย ใช้ button หรือ action-swap แทน",
+  "Avoid it for text that wraps, since it always renders a single line.": "อย่าใช้กับข้อความที่ต้องขึ้นหลายบรรทัด เพราะแสดงได้บรรทัดเดียว",
+  "The plain label is in a visually hidden span; the animated glyphs are aria-hidden.": "ข้อความจริงซ่อนไว้ให้ screen reader ส่วนตัวอักษรที่ขยับเป็น aria-hidden",
+  "It does not announce changes. Wrap it in your own aria-live region if a status change must be announced.": "ข้อความเปลี่ยนแล้ว screen reader จะไม่อ่านเอง ถ้าสถานะนั้นสำคัญ ให้ครอบด้วย aria-live",
+  "Morphs one short label into the next. Shared letters glide to their new positions while other letters crossfade and the width springs to fit.": "ข้อความสั้น ๆ ที่ค่อย ๆ เปลี่ยนเป็นอีกข้อความ ตัวอักษรที่เหมือนกันเลื่อนไปที่ใหม่ ตัวอื่นจางสลับกัน และความกว้างยืดหดตาม",
+  "The current label. Change it to morph.": "ข้อความตอนนี้ เปลี่ยนค่านี้แล้วข้อความจะค่อย ๆ เปลี่ยนตาม",
+  "Rendered element.": "แสดงเป็น element อะไร",
+  "Applied to the rendered element.": "class ของ element ที่แสดง",
+  "Forwarded to the rendered element.": "props อื่น ๆ ส่งต่อให้ element ที่แสดง"
+}

@@ -1,0 +1,9 @@
+{
+  "The first version": "เวอร์ชันแรก",
+  "Everything starts here: the components, the theme they share and the pages that explain them, in Thai and English.": "เริ่มต้นที่นี่ มี component ธีมที่ใช้ร่วมกัน และหน้าอธิบายทุกตัว ทั้งไทยและอังกฤษ",
+  "40 core components: shadcn/ui in a softer look, and 7 built here: Data Table, Date Picker, Filter Menu, Approval Route, Side Panel, Milestone Timeline and Icon Tile": "component หลัก 40 ตัว ปรับจาก shadcn/ui ให้ละมุนขึ้น และ 7 ตัวที่ทำขึ้นเองที่นี่ คือ Data Table, Date Picker, Filter Menu, Approval Route, Side Panel, Milestone Timeline และ Icon Tile",
+  "93 components and 14 blocks from UIArc, drawn with this theme and with Solar icons": "component 93 ตัวกับ block 14 ชิ้นจาก UIArc เปลี่ยนตามธีมนี้และใช้ไอคอน Solar",
+  "23 micro interactions and 49 sounds from beUI. Anyone can turn the sounds off": "micro interaction 23 ตัวกับเสียง 49 เสียงจาก beUI ใครไม่อยากได้ยินก็ปิดได้",
+  "A Theme page to try colors, grays, corners, spacing and fonts, then take the result with you as code or a DESIGN.md": "หน้าธีม ลองเปลี่ยนสี โทนเทา ความมน ระยะห่าง และฟอนต์ได้ แล้วคัดลอกผลเป็นโค้ดหรือ DESIGN.md ไปใช้ต่อ",
+  "Thai and English side by side: Google Sans for both, and every page in both languages": "ไทยกับอังกฤษไปด้วยกัน ใช้ Google Sans ทั้งคู่ และทุกหน้ามีครบ 2 ภาษา"
+}

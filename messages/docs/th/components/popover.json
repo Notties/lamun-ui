@@ -1,0 +1,14 @@
+{
+  "Rich floating content anchored to a trigger.": "กล่องลอยข้างปุ่ม ใส่เนื้อหาอะไรก็ได้",
+  "Popover": "Popover",
+  "Sides": "เปิดด้านไหนก็ได้",
+  "Top, right, bottom or left of the trigger.": "เปิดด้านบน ขวา ล่าง หรือซ้ายของปุ่มก็ได้",
+  "Small form": "ฟอร์มเล็ก ๆ",
+  "A few settings without leaving the page.": "ปรับค่าไม่กี่อย่างได้โดยไม่ต้องออกจากหน้า",
+  "Filters": "ตัวกรอง",
+  "Nothing changes until Apply; the button then counts what's on.": "เลือกแล้วยังไม่เปลี่ยน จนกว่าจะกดใช้ จากนั้นปุ่มจะบอกว่าใช้ตัวกรองอยู่กี่อัน",
+  "Share": "แชร์",
+  "The link, and who can open it.": "ลิงก์สำหรับแชร์ และใครเปิดได้บ้าง",
+  "Explains a number": "อธิบายตัวเลข",
+  "For what's too long for a tooltip, or has a link in it.": "ใช้กับคำอธิบายที่ยาวเกิน tooltip หรือมีลิงก์"
+}

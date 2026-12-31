@@ -1,0 +1,17 @@
+{
+  "One button that fans out into a few ways to share.": "ปุ่มเดียวที่กางออกเป็นวิธีแชร์หลายแบบ",
+  "Example": "ตัวอย่าง",
+  "A post, product or doc page offers sharing without a modal.": "แชร์โพสต์ สินค้า หรือหน้าคู่มือ โดยไม่ต้องเปิด dialog",
+  "A dashboard shares a report or invite link.": "แชร์รายงานหรือลิงก์เชิญจาก dashboard",
+  "Any small set of related actions should open from one button.": "คำสั่งไม่กี่อย่างที่เกี่ยวกัน และอยากให้เปิดจากปุ่มเดียว",
+  "For more than four actions, or ones that need a description, use Dropdown Menu.": "ถ้ามีเกิน 4 อย่าง หรือต้องมีคำอธิบาย ใช้ Dropdown Menu แทน",
+  "The button reports aria-expanded and is named Share, or Close while open.": "ปุ่มบอก aria-expanded ชื่อ Share และเปลี่ยนเป็น Close ตอนกางอยู่",
+  "Every action is a named button; opening by keyboard moves focus to the first, arrow keys walk the fan, and Escape closes and returns focus.": "ทุกคำสั่งเป็นปุ่มที่มีชื่อ เปิดด้วยคีย์บอร์ดแล้วโฟกัสไปที่อันแรก ใช้ลูกศรเลื่อน กด Escape เพื่อปิดและกลับไปที่ปุ่มเดิม",
+  "While the fan folds home it stops taking input.": "ระหว่างที่กำลังหุบ จะกดไม่ได้",
+  "With reduced motion the actions appear in place without flying.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน ปุ่มจะขึ้นที่ของมันเลยโดยไม่บินออกมา",
+  "Replace the default copy link, email and message actions.": "ใส่คำสั่งของเราแทนชุดเดิม (คัดลอกลิงก์ อีเมล และข้อความ)",
+  "Called with the action's id. The button does no sharing of its own:\ncopy the link, open a composer or call your API here. Return a promise\nto show the check once it settles; if it rejects, the fan stays open.": "ทำงานเมื่อเลือก และส่ง id ของคำสั่งมาให้ ปุ่มไม่ได้แชร์ให้เอง ต้องคัดลอกลิงก์ เปิดหน้าเขียน หรือเรียก API ตรงนี้ คืน promise มาเพื่อให้ขึ้นเครื่องหมายถูกเมื่อเสร็จ ถ้าล้มเหลวจะยังกางอยู่",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play open and close swishes for the fan and a success chime when an action is done. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงฟิ้วตอนกางและหุบ และเสียงสำเร็จเมื่อทำเสร็จ ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

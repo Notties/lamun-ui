@@ -1,0 +1,19 @@
+{
+  "Labels, descriptions and layout for form controls, including settings rows.": "จัดวาง label คำอธิบาย และช่องกรอกในฟอร์ม ใช้กับแถวในหน้าตั้งค่าได้ด้วย",
+  "Settings section": "หมวดในหน้าตั้งค่า",
+  "Form": "ฟอร์ม",
+  "Choice cards": "ตัวเลือกแบบการ์ด",
+  "Wrap a `Field` in a `FieldLabel` and the whole card is the target.": "ครอบ `Field` ด้วย `FieldLabel` แล้วกดตรงไหนของการ์ดก็ได้",
+  "Checked on submit": "ตรวจตอนกดส่ง",
+  "The first wrong field gets the focus. Each error leaves as soon as you type.": "กดส่งแล้วจะพาไปที่ช่องแรกที่ผิด พอเริ่มพิมพ์แก้ ข้อความเตือนก็หายไป",
+  "Address in Thai": "ที่อยู่แบบไทย",
+  "Short answers share a row.": "ช่องที่ตอบสั้น ๆ อยู่แถวเดียวกันได้",
+  "Optional answers": "ช่องที่ไม่บังคับ",
+  "Mark the few that can be skipped, not the many that can't.": "บอกเฉพาะช่องที่ข้ามได้ เพราะมีไม่กี่ช่อง ไม่ต้องใส่ดอกจันทุกช่องที่บังคับ",
+  "Beside, then below": "อยู่ข้างกัน พอจอแคบก็ลงมาอยู่ข้างล่าง",
+  "`orientation=\"responsive\"` puts the control under the label when there's no room.": "ใส่ `orientation=\"responsive\"` แล้วถ้าที่ไม่พอ ช่องกรอกจะย้ายลงมาอยู่ใต้ label",
+  "One way or another": "เลือกทางใดทางหนึ่ง",
+  "A line with a word splits two ways to do the same.": "ถ้ามีสองวิธีที่ได้ผลเหมือนกัน คั่นด้วยเส้นที่มีคำอยู่ตรงกลาง",
+  "`orientation=\"horizontal\"` lays out a settings row: label and description on the left, control on the right.": "`orientation=\"horizontal\"` จัดเป็นแถวแบบหน้าตั้งค่า label กับคำอธิบายอยู่ซ้าย สวิตช์หรือช่องกรอกอยู่ขวา",
+  "`FieldLegend` inside a `FieldSet` renders the 16px section heading over a divider.": "ใส่ `FieldLegend` ใน `FieldSet` จะได้หัวข้อหมวดขนาด 16px พร้อมเส้นแบ่งข้างล่าง"
+}

@@ -1,0 +1,14 @@
+{
+  "Fetch the latest: the arrow spins while it loads and lands on Updated.": "ดึงข้อมูลล่าสุด ลูกศรหมุนระหว่างโหลด แล้วขึ้นว่า Updated",
+  "Example": "ตัวอย่าง",
+  "A feed, table or dashboard refetches its data on demand.": "ฟีด ตาราง หรือ dashboard ที่กดดึงข้อมูลใหม่ได้",
+  "A sync or status check runs from a toolbar.": "สั่งซิงก์หรือเช็กสถานะจากแถบเครื่องมือ",
+  "A preview rebuilds after a change.": "สร้างตัวอย่างใหม่หลังแก้ไข",
+  "When the data keeps itself fresh. Say when it was last updated instead.": "ถ้าข้อมูลอัปเดตเองอยู่แล้ว ไม่ต้องมีปุ่ม บอกแค่ว่าอัปเดตล่าสุดเมื่อไร",
+  "It renders a real button whose name follows its label and reports aria-busy while refreshing.": "เป็นปุ่มจริงที่ชื่อเปลี่ยนตามข้อความ และบอก aria-busy ระหว่างโหลด",
+  "With reduced motion the arrows stay still and the steps crossfade.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน ลูกศรจะอยู่นิ่ง และแต่ละขั้นจางสลับกัน",
+  "Runs the refresh. Return a promise to keep spinning until it settles.": "สั่งดึงข้อมูลใหม่ คืน promise มาเพื่อให้หมุนอยู่จนเสร็จ",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a tap on refresh and a crisp select once updated. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงแตะตอนกด และเสียงเลือกแบบคม ๆ เมื่ออัปเดตแล้ว ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

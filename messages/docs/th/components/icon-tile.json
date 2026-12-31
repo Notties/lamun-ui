@@ -1,0 +1,19 @@
+{
+  "An icon on a soft square of color, to tell kinds of things apart in a menu, a list or a dialog.": "ไอคอนบนพื้นสีอ่อน ๆ ให้แยกออกว่าอันไหนคืออะไร ใช้ในเมนู ในรายการ หรือบนหัว dialog",
+  "Kinds of things": "แยกประเภท",
+  "Tones": "สี",
+  "The nine tag colors. Keep red for what's risky or can't be undone.": "ใช้สีชุดเดียวกับ tag มี 9 สี เก็บสีแดงไว้ใช้กับเรื่องที่เสี่ยงหรือย้อนกลับไม่ได้",
+  "Sizes": "ขนาด",
+  "28, 36 and 40px. The icon inside follows by itself.": "28, 36 และ 40px ไอคอนข้างในปรับขนาดตามให้เอง",
+  "In cards to pick from": "ในการ์ดตัวเลือก",
+  "Each choice has its own, so people find theirs before they've read them all.": "แต่ละตัวเลือกมีไอคอนของตัวเอง ไม่ต้องอ่านครบทุกอันก็รู้ว่าต้องกดอันไหน",
+  "In Thai": "ภาษาไทย",
+  "A menu to start a document from. What isn't open yet says when it will be.": "เมนูสร้างเอกสาร อันไหนยังกดไม่ได้จะบอกว่าใช้ได้เมื่อไร",
+  "Give each kind of thing one icon and one tone, and keep them wherever it turns up: in the menu that starts it, in the dialog that opens, and in the list it ends up in.": "ของแต่ละประเภทให้ใช้ไอคอนกับสีเดียวไปตลอด ตั้งแต่ในเมนูที่กดสร้าง ใน dialog ที่เปิดขึ้นมา จนถึงในรายการที่ไปอยู่",
+  "It's decoration, and screen readers skip it. Always write what it stands for beside it.": "ไอคอนนี้มีไว้ให้มองง่ายเท่านั้น screen reader จะข้ามไป เลยต้องมีชื่อเขียนไว้ข้าง ๆ เสมอ",
+  "It works for a few kinds to pick from. When every row is the same kind, use a plain icon, or an `avatar` for people.": "เหมาะกับตอนที่มีไม่กี่ประเภทให้เลือก ถ้าทุกแถวเป็นประเภทเดียวกัน ใช้ไอคอนธรรมดาก็พอ หรือใช้ `avatar` ถ้าเป็นคน",
+  "Before the title in a `DialogHeader` or a `SheetHeader`, it stands beside the title and the line under it.": "ถ้าวางไว้หน้าหัวข้อใน `DialogHeader` หรือ `SheetHeader` ไอคอนจะอยู่ข้างหัวข้อกับคำอธิบายให้เอง",
+  "A `<span>` with one icon in it.": "เป็น `<span>` ที่มีไอคอนหนึ่งตัวข้างใน",
+  "Its color. The icon gets the darker shade of the same one.": "สีของพื้น ตัวไอคอนจะเป็นสีเดียวกันที่เข้มกว่า",
+  "28, 36 or 40px square, with a 16, 18 or 20px icon.": "กว้างและสูง 28, 36 หรือ 40px ไอคอนข้างในขนาด 16, 18 หรือ 20px"
+}

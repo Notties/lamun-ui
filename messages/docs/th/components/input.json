@@ -1,0 +1,21 @@
+{
+  "Single-line text field with a hairline border that takes the accent color on focus.": "ช่องกรอกข้อความบรรทัดเดียว ขอบบาง ๆ จะเปลี่ยนเป็นสีหลักเมื่อคลิกเข้าไปพิมพ์",
+  "States": "สถานะ",
+  "With label": "มี label",
+  "Types": "ชนิดของช่อง",
+  "The keyboard and the browser's own picker follow `type`.": "คีย์บอร์ดบนมือถือและตัวเลือกของเบราว์เซอร์จะเปลี่ยนตามค่า `type`",
+  "With an error": "กรอกผิด",
+  "The message says how to fix it, not only that it's wrong.": "ข้อความควรบอกวิธีแก้ ไม่ใช่บอกแค่ว่าผิด",
+  "With a button": "มีปุ่มข้าง ๆ",
+  "For a form with a single question.": "ใช้กับฟอร์มที่ถามแค่ข้อเดียว",
+  "Checked while typing": "ตรวจระหว่างพิมพ์",
+  "It waits until the typing stops. Try `acme`, which is taken.": "รอให้หยุดพิมพ์ก่อนแล้วค่อยตรวจ ลองพิมพ์ `acme` ดู ชื่อนี้มีคนใช้แล้ว",
+  "Easy to type, easy to read": "พิมพ์ง่าย อ่านก็ง่าย",
+  "Plain digits while typing, grouped once you leave the field.": "ตอนพิมพ์เป็นตัวเลขล้วน พอออกจากช่องจะใส่คอมมาให้",
+  "As wide as the answer": "กว้างพอดีกับคำตอบ",
+  "The width hints at how much to type.": "ความกว้างของช่องช่วยบอกว่าต้องพิมพ์ยาวแค่ไหน",
+  "Read only": "อ่านอย่างเดียว",
+  "To copy, not to change. Unlike a disabled one it takes the focus and is sent with the form.": "คัดลอกได้แต่แก้ไม่ได้ ไม่เหมือนช่องที่ปิดใช้งาน เพราะยังคลิกเข้าไปได้และส่งไปกับฟอร์มด้วย",
+  "38px tall. On focus the border takes the accent color; no ring is added.": "ช่องสูง 38px ตอนโฟกัสมีแค่ขอบที่เปลี่ยนเป็นสีหลัก ไม่มีวงซ้อนอีกชั้น",
+  "Wrap it in `Field` for a label, description and error message.": "ครอบด้วย `Field` ถ้าอยากมี label คำอธิบาย และข้อความตอนกรอกผิด"
+}

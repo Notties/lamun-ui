@@ -1,0 +1,16 @@
+{
+  "A panel that slides in from the edge of the screen.": "แผงที่เลื่อนออกมาจากขอบจอ",
+  "Side peek": "ดูรายละเอียดด้านข้าง",
+  "From each side": "เลื่อนออกมาจากด้านไหนก็ได้",
+  "Left, right, top or bottom, set with `side`.": "ซ้าย ขวา บน หรือล่าง เลือกด้วย `side`",
+  "Navigation": "เมนูนำทาง",
+  "A menu from the left, as on phones.": "เมนูเลื่อนออกมาจากทางซ้าย แบบบนมือถือ",
+  "Form": "ฟอร์ม",
+  "Edit a record beside the page it belongs to.": "แก้ข้อมูลได้โดยยังเห็นหน้าเดิมอยู่ข้าง ๆ",
+  "Filters": "ตัวกรอง",
+  "The list behind stays in view, and the button says how many are left.": "ยังเห็นรายการข้างหลัง และปุ่มบอกว่าเหลือกี่รายการ",
+  "Details of a row": "รายละเอียดของแถว",
+  "One sheet for the whole table; the row that's open stays marked.": "ทั้งตารางใช้ sheet เดียว และแถวที่เปิดอยู่จะมีสีพื้นบอก",
+  "A cart": "ตะกร้าสินค้า",
+  "The items scroll; the total and the button stay.": "เลื่อนดูสินค้าได้ ยอดรวมกับปุ่มอยู่กับที่"
+}

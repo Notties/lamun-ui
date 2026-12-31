@@ -1,0 +1,18 @@
+{
+  "A heart that fills with a small burst while its count rolls up.": "หัวใจที่เต็มสีพร้อมประกายเล็ก ๆ และตัวเลขเลื่อนขึ้น",
+  "Example": "ตัวอย่าง",
+  "A social feed, comment thread or gallery needs a like or favorite action.": "ฟีด คอมเมนต์ หรือแกลเลอรี ที่กดถูกใจได้",
+  "A product card wants a wishlist heart with a little delight.": "การ์ดสินค้าที่กดหัวใจเก็บเป็นรายการโปรด",
+  "A changelog or blog wants readers to react to a post.": "บล็อกหรือรายการอัปเดต ที่อยากให้คนอ่านกดถูกใจ",
+  "When there's more than one way to react, use Reactions.": "ถ้าแสดงความรู้สึกได้หลายแบบ ใช้ Reactions แทน",
+  "It renders a real button with aria-pressed, so screen readers announce it as a toggle named Like.": "เป็นปุ่มจริงที่มี aria-pressed screen reader จึงอ่านว่าเป็นปุ่มเปิดปิดชื่อ Like",
+  "The count has screen reader text.": "ตัวเลขมีข้อความให้ screen reader อ่าน",
+  "With reduced motion the burst and pop are skipped and only the colour and fill change.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน จะไม่มีประกายและไม่เด้ง เปลี่ยนแค่สี",
+  "Whether the viewer has liked it, for controlled use.": "คนที่ดูอยู่กดถูกใจแล้วหรือยัง ใส่เมื่ออยากคุมเองจากโค้ด",
+  "Whether it starts liked when uncontrolled.": "กดถูกใจแล้วหรือยังตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with the new state when the button is pressed.": "ทำงานเมื่อกดปุ่ม และส่งสถานะใหม่มาให้",
+  "Likes from everyone else. The viewer's own like is added on top.": "จำนวนถูกใจจากคนอื่น ๆ ของคนที่ดูอยู่จะบวกเพิ่มให้เอง",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a soft tap on like and unlike. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงแตะเบา ๆ ทั้งตอนกดและเอาออก ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

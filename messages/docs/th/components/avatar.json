@@ -1,0 +1,16 @@
+{
+  "Round for people, square for workspaces. Children inherit the root radius.": "วงกลมใช้กับคน สี่เหลี่ยมใช้กับทีมหรือบริษัท ข้างในมนตามกรอบนอก",
+  "Avatar": "Avatar",
+  "With status": "บอกสถานะ",
+  "The badge sits on the corner and scales with the avatar.": "จุดสถานะอยู่ที่มุม และใหญ่เล็กตาม avatar",
+  "With a name": "มีชื่อ",
+  "Name and email beside it, for lists and menus.": "มีชื่อกับอีเมลข้าง ๆ เหมาะกับรายการและเมนู",
+  "Square": "สี่เหลี่ยม",
+  "For companies, shops and workspaces, so they don't read as people.": "ใช้กับบริษัท ร้านค้า และทีม จะได้ไม่ดูเหมือนรูปคน",
+  "A color per person": "คนละสี",
+  "Worked out from the name, so it's the same everywhere.": "เลือกสีจากชื่อ คนเดียวกันจะได้สีเดิมทุกหน้า",
+  "Change the picture": "เปลี่ยนรูป",
+  "The new picture shows right away, before it's uploaded.": "เลือกแล้วรูปใหม่ขึ้นทันที ไม่ต้องรออัปโหลดเสร็จ",
+  "A stack that opens": "กลุ่มที่กดดูได้",
+  "A few faces and a count; press it for the names.": "เห็นไม่กี่คนกับจำนวนที่เหลือ กดเพื่อดูรายชื่อ"
+}

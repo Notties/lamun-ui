@@ -1,0 +1,16 @@
+{
+  "Four empty states in one illustration whose shapes morph as you switch tabs.": "หน้าตาตอนยังไม่มีอะไร 4 แบบในภาพเดียว กดแท็บแล้วรูปทรงค่อย ๆ เปลี่ยนไปเป็นอีกแบบ",
+  "Example": "ตัวอย่าง",
+  "Tries again": "ลองส่งอีกครั้ง",
+  "Built from `Empty`: the button waits, then the list takes its place.": "ทำจาก `Empty` กดปุ่มแล้วรอครู่หนึ่ง รายการจะขึ้นมาแทน",
+  "Three ways to start": "เริ่มได้ 3 ทาง",
+  "In Thai: when a new shop has nothing yet, each button is a real first step.": "ตัวอย่างภาษาไทย ร้านที่เพิ่งเปิดและยังไม่มีอะไร แต่ละปุ่มพาไปเริ่มทำได้จริง",
+  "A reference for no results, offline, inbox zero, and 404 moments with one shared illustration style.": "ใช้ดูเป็นแบบ ตอนค้นหาไม่เจอ ออฟไลน์ อ่านครบทุกข้อความ หรือหน้า 404 โดยทุกภาพเป็นสไตล์เดียวกัน",
+  "Extracting one scene as a richer empty state for a key screen.": "หยิบไปหนึ่งแบบ ใช้กับหน้าสำคัญที่อยากให้ตอนยังไม่มีข้อมูลดูน่าสนใจขึ้น",
+  "Use empty-state for a simple empty state with an icon, text, and action.": "ถ้าอยากได้แบบง่าย ๆ มีแค่ไอคอน ข้อความ และปุ่ม ใช้ empty-state แทน",
+  "Use onboarding-illustration for first-run screens that teach the product.": "ถ้าเป็นหน้าสอนใช้งานตอนเปิดครั้งแรก ใช้ onboarding-illustration แทน",
+  "Use skeleton while content is still loading.": "ถ้าเนื้อหายังโหลดอยู่ ใช้ skeleton แทน",
+  "Scenes use role=\"tablist\", \"tab\" and \"tabpanel\" with aria-selected and aria-controls.": "แต่ละแบบเลือกได้ด้วย role=\"tablist\", \"tab\" และ \"tabpanel\" ที่มี aria-selected และ aria-controls",
+  "The illustration is a role=\"img\" labelled by the scene; a polite live region reports action results.": "ภาพเป็น role=\"img\" ใช้ชื่อของแบบนั้น กดปุ่มแล้ว screen reader จะอ่านผลให้ฟัง (live region แบบ polite)",
+  "Four empty states (no results, offline, inbox zero, missing page) in one illustration that morphs between scenes via tabs, each with a simulated action. Scene copy is in empty-states.tsx and shapes in empty-states-art.ts.": "หน้าตาตอนยังไม่มีอะไร 4 แบบ (ค้นหาไม่เจอ ออฟไลน์ อ่านครบแล้ว ไม่พบหน้า) อยู่ในภาพเดียวที่เปลี่ยนรูปตามแท็บ แต่ละแบบมีปุ่มจำลองให้กด ข้อความอยู่ใน empty-states.tsx รูปทรงอยู่ใน empty-states-art.ts"
+}

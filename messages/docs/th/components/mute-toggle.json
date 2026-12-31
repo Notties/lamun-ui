@@ -1,0 +1,16 @@
+{
+  "A speaker that folds its waves away when it's muted.": "ลำโพงที่พับคลื่นเสียงเก็บเมื่อปิดเสียง",
+  "Example": "ตัวอย่าง",
+  "A video, call or audio player needs a mute control.": "วิดีโอ สายโทร หรือเครื่องเล่นเพลง ที่ต้องมีปุ่มปิดเสียง",
+  "A game or app toggles sound effects.": "เกมหรือแอปที่เปิดปิดเสียงประกอบได้",
+  "A notification setting silences alerts.": "การตั้งค่าที่ปิดเสียงแจ้งเตือน",
+  "For turning off this system's own sounds, use `SoundToggle` from `components/ui/sound`: it remembers the choice.": "ถ้าจะปิดเสียงของระบบนี้เอง ใช้ `SoundToggle` จาก `components/ui/sound` เพราะจำค่าที่เลือกไว้ให้",
+  "It renders a real button named Mute with aria-pressed showing the state.": "เป็นปุ่มจริงชื่อ Mute มี aria-pressed บอกสถานะ",
+  "With reduced motion the waves fade instead of folding, the slash appears at once, and the speaker and ripple stay still.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน คลื่นเสียงจะจางแทนการพับ เส้นขีดขึ้นทันที และลำโพงอยู่นิ่ง",
+  "Whether sound is muted, for controlled use.": "ปิดเสียงอยู่ไหม ใส่เมื่ออยากคุมเองจากโค้ด",
+  "Whether it starts muted when uncontrolled.": "ปิดเสียงอยู่ไหมตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with the new muted state when the button is pressed.": "ทำงานเมื่อกดปุ่ม และส่งมาให้ว่าปิดเสียงอยู่ไหม",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a falling snap on mute and a rising one on unmute. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงเปาะไล่ลงตอนปิดเสียง และไล่ขึ้นตอนเปิดเสียง ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

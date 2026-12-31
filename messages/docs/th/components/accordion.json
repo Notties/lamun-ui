@@ -1,0 +1,23 @@
+{
+  "Progressively reveal supporting information in place.": "กดเปิดดูรายละเอียดเพิ่มได้ในที่เดิม",
+  "Example": "ตัวอย่าง",
+  "Large, all closed": "ขนาดใหญ่ ปิดไว้ทั้งหมด",
+  "Roomier rows for a page of questions.": "แถวโปร่งขึ้น เหมาะกับหน้าคำถามที่พบบ่อย",
+  "Anything inside": "ข้างในใส่อะไรก็ได้",
+  "A list, a badge or a button works as well as text.": "ใส่รายการ badge หรือปุ่มก็ได้ ไม่ใช่แค่ข้อความ",
+  "In groups": "แบ่งเป็นกลุ่ม",
+  "In Thai: two lists under their own headings, all closed to start.": "ตัวอย่างภาษาไทย มี 2 ชุด แต่ละชุดมีหัวข้อของตัวเอง ตอนแรกปิดไว้ทั้งหมด",
+  "FAQ sections where only one answer should be open at a time.": "FAQ ที่อยากให้เปิดคำตอบได้ทีละข้อ",
+  "Settings or help pages that group long content under short, scannable questions.": "หน้าตั้งค่าหรือหน้าช่วยเหลือ ที่เก็บเนื้อหายาว ๆ ไว้ใต้คำถามสั้น ๆ ให้กวาดตาหาได้",
+  "Page-level FAQs that need larger type, via size=\"lg\".": "หน้า FAQ ทั้งหน้าที่อยากได้ตัวอักษรใหญ่ขึ้น โดยใส่ size=\"lg\"",
+  "Use expandable-card for a single standalone disclosure such as a plan or order summary.": "ถ้ามีอันเดียวเดี่ยว ๆ เช่น สรุปแพ็กเกจหรือออร์เดอร์ ใช้ expandable-card แทน",
+  "Use tabs when sections are peer views that people switch between.": "ถ้าเป็นหลายหน้าที่สำคัญเท่ากันและต้องสลับดู ใช้ tabs แทน",
+  "Use onboarding-checklist when the rows are setup tasks to complete.": "ถ้าแต่ละแถวคือสิ่งที่ต้องทำให้เสร็จ ใช้ onboarding-checklist แทน",
+  "Radix wires aria-expanded, aria-controls, and region labelling between each trigger and panel.": "Radix ใส่ aria-expanded, aria-controls และชื่อของแผงให้ครบ ทั้งปุ่มและเนื้อหา",
+  "Closed panels stay mounted but switch to visibility hidden once collapsed, so they leave the accessibility tree.": "แผงที่ปิดยังอยู่ในหน้า แต่หุบเสร็จแล้วจะเป็น visibility hidden screen reader เลยไม่อ่าน",
+  "Triggers sit inside heading elements; the chevron is aria-hidden.": "ปุ่มอยู่ใน heading และลูกศรเป็น aria-hidden",
+  "A single-open, collapsible list of question and answer rows built on Radix Accordion.": "รายการคำถามคำตอบ เปิดได้ทีละข้อและกดปิดได้ ทำจาก Radix Accordion",
+  "Rows in order. The title is the trigger label; content fills the panel.": "แถวเรียงตามลำดับ title คือข้อความบนปุ่ม ส่วน content คือเนื้อหาข้างใน",
+  "Index of the row open on first render. Pass -1 to start with every row closed.": "เปิดมาให้กางแถวที่เท่าไหร่ ใส่ -1 ถ้าอยากให้ปิดหมด",
+  "\"lg\" sets questions at the large text size for page-level FAQs.": "\"lg\" ทำให้คำถามใช้ตัวอักษรใหญ่ เหมาะกับหน้า FAQ ทั้งหน้า"
+}

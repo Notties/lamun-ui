@@ -1,0 +1,12 @@
+{
+  "Placeholders that pulse while content loads.": "โครงสีเทาที่กะพริบเบา ๆ ระหว่างรอโหลด",
+  "Skeleton": "Skeleton",
+  "Card and text": "การ์ดและข้อความ",
+  "Match the shape of what's coming.": "ทำให้รูปทรงเหมือนของจริงที่กำลังจะขึ้น",
+  "Table rows": "แถวในตาราง",
+  "Different widths look like real text.": "กว้างไม่เท่ากัน จะได้ดูเหมือนข้อความจริง",
+  "Then the real thing": "โหลดเสร็จแล้วเป็นของจริง",
+  "The same size before and after, so nothing around it moves.": "ขนาดเท่ากันทั้งก่อนและหลังโหลด ของรอบ ๆ เลยไม่ขยับ",
+  "A chart": "กราฟ",
+  "Bars at rest hint at what's coming.": "แท่งสีเทาบอกให้รู้ก่อนว่าตรงนี้จะเป็นกราฟ"
+}

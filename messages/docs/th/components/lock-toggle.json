@@ -1,0 +1,19 @@
+{
+  "A padlock that closes and opens, for keeping something from being changed.": "แม่กุญแจที่ล็อกและปลดล็อก กันไม่ให้ใครแก้",
+  "Example": "ตัวอย่าง",
+  "Beside a field": "ข้างช่องกรอก",
+  "Locked, the value can be read and copied but not changed.": "ล็อกแล้วยังอ่านและคัดลอกได้ แต่แก้ไม่ได้",
+  "A document, field or layer can be locked against edits.": "ล็อกเอกสาร ช่องกรอก หรือเลเยอร์ไม่ให้แก้",
+  "A privacy setting makes something public or private.": "ตั้งว่าจะให้คนอื่นเห็นหรือเห็นคนเดียว",
+  "A canvas or design tool locks an object in place.": "โปรแกรมออกแบบที่ล็อกของไว้ไม่ให้ขยับ",
+  "For a setting that has nothing to do with locking, use Switch.": "ถ้าการตั้งค่านั้นไม่เกี่ยวกับการล็อก ใช้ Switch แทน",
+  "It renders a real button named Lock with aria-pressed showing the state, while the visible word changes.": "เป็นปุ่มจริงชื่อ Lock มี aria-pressed บอกสถานะ ส่วนคำที่เห็นเปลี่ยนไปตามจริง",
+  "With reduced motion the shackle changes position without moving, the key does not turn, and only the fill fades.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน ห่วงกุญแจจะเปลี่ยนที่ทันที ลูกกุญแจไม่หมุน มีแค่สีที่จางเข้าออก",
+  "Whether the padlock is locked, for controlled use.": "ล็อกอยู่ไหม ใส่เมื่ออยากคุมเองจากโค้ด",
+  "Whether it starts locked when uncontrolled.": "ล็อกอยู่ไหมตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with the next state when the padlock is toggled.": "ทำงานเมื่อกดล็อกหรือปลดล็อก และส่งสถานะใหม่มาให้",
+  "Show Locked / Unlocked next to the padlock.": "แสดงคำว่า Locked / Unlocked ข้างแม่กุญแจ",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a low press on lock and a light tap on unlock. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงกดต่ำ ๆ ตอนล็อก และเสียงแตะเบา ๆ ตอนปลดล็อก ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

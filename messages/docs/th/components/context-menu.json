@@ -1,0 +1,21 @@
+{
+  "Secondary actions kept close to the selected object.": "เมนูคลิกขวา สำหรับคำสั่งรองของสิ่งที่ชี้อยู่",
+  "Example": "ตัวอย่าง",
+  "Checked and disabled items": "รายการที่ติ๊กไว้ และรายการที่ปิดใช้งาน",
+  "Turn options on where the pointer already is.": "เปิดปิดตัวเลือกได้ตรงที่เมาส์อยู่",
+  "On each file": "บนไฟล์แต่ละไฟล์",
+  "One menu per row, with a label that says whose it is.": "แต่ละแถวมีเมนูของตัวเอง และชื่อเมนูบอกว่าเป็นของไฟล์ไหน",
+  "Secondary actions on a file, card, or row where a visible menu button would add clutter.": "คำสั่งรองของไฟล์ การ์ด หรือแถว ถ้าใส่ปุ่มเมนูให้เห็นทุกอันแล้วจะรก",
+  "Desktop-style right-click menus that also open from the keyboard with Shift+F10 or the ContextMenu key.": "เมนูคลิกขวาแบบบนคอม เปิดจากคีย์บอร์ดได้ด้วย Shift+F10 หรือปุ่ม ContextMenu",
+  "Short flat lists of item actions with one destructive option.": "รายการคำสั่งสั้น ๆ ไม่มีเมนูย่อย และมีคำสั่งลบอยู่ 1 อย่าง",
+  "Use dropdown-menu when the actions deserve a visible trigger.": "ถ้าอยากให้เห็นปุ่มเมนูชัด ๆ ใช้ dropdown-menu แทน",
+  "Use swipe-actions for touch-first lists like an inbox.": "ถ้าเป็นรายการที่ใช้นิ้วเป็นหลัก เช่น กล่องข้อความ ใช้ swipe-actions แทน",
+  "Avoid it on targets that need their own click action, since a plain click on the target also opens the menu.": "อย่าใช้กับสิ่งที่คลิกแล้วต้องทำอย่างอื่น เพราะคลิกธรรมดาก็เปิดเมนูนี้เหมือนกัน",
+  "The target is focusable with aria-haspopup=\"menu\" and aria-expanded; the menu has role=\"menu\" and items role=\"menuitem\".": "ส่วนที่คลิกขวาได้จะโฟกัสได้ด้วย มี aria-haspopup=\"menu\" และ aria-expanded ตัวเมนูใช้ role=\"menu\" แต่ละรายการใช้ role=\"menuitem\"",
+  "Opening focuses the first enabled item; closing returns focus to the target.": "เปิดแล้วโฟกัสไปที่รายการแรกที่กดได้ ปิดแล้วกลับมาที่เดิม",
+  "Items without an icon show a check when checked, but checked state is not exposed to assistive tech, so say it in the label if it matters.": "ถ้ารายการไม่มีไอคอนและติ๊กไว้ จะเห็นเครื่องหมายถูก แต่ screen reader ไม่รู้ว่าติ๊กอยู่ ถ้าสำคัญให้เขียนบอกในข้อความด้วย",
+  "Wraps content and opens a menu at the pointer on right-click, or under the target on click and keyboard.": "ครอบอะไรไว้ก็คลิกขวาตรงนั้นเพื่อเปิดเมนูได้ ถ้าคลิกธรรมดาหรือใช้คีย์บอร์ด เมนูจะเปิดข้างล่าง",
+  "The target area.": "ส่วนที่คลิกขวาได้",
+  "Items: { id, label, icon?, onSelect?, disabled?, destructive?, checked? }.": "รายการในเมนู: { id, label, icon?, onSelect?, disabled?, destructive?, checked? }",
+  "Accessible name for both the target and the menu.": "ชื่อที่ screen reader อ่าน ใช้ทั้งกับส่วนที่คลิกขวาและตัวเมนู"
+}

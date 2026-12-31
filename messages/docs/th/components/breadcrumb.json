@@ -1,0 +1,16 @@
+{
+  "The page path, with chevrons between the crumbs.": "บอกว่าตอนนี้อยู่หน้าไหน มีลูกศรคั่นแต่ละขั้น",
+  "Breadcrumb": "Breadcrumb",
+  "Simple path": "แบบง่าย",
+  "Links to each parent, and the current page as text.": "หน้าก่อนหน้าเป็นลิงก์ หน้าปัจจุบันเป็นข้อความธรรมดา",
+  "Collapsed into a menu": "ย่อเก็บไว้ในเมนู",
+  "The middle of a long path opens from the dots.": "ถ้ายาวเกินไป ช่วงกลางจะย่อเป็นจุดสามจุด กดเพื่อดูได้",
+  "With icons": "ใส่ไอคอน",
+  "One on the first step is enough to find the way home.": "ใส่ไอคอนแค่ขั้นแรกก็พอ จะได้รู้ว่ากลับหน้าหลักตรงไหน",
+  "Jump to a neighbor": "ข้ามไปหน้าใกล้ ๆ",
+  "A step can open the pages beside it.": "กดที่แต่ละขั้น จะเห็นหน้าอื่นในระดับเดียวกัน",
+  "Long names": "ชื่อยาว",
+  "Each step is cut at a width of its own, with the whole name in `title`.": "แต่ละขั้นตัดสั้นได้ไม่เท่ากัน ชื่อเต็มอยู่ใน `title`",
+  "On a phone": "บนมือถือ",
+  "Only the way back; the page's title says the rest.": "เหลือแค่ปุ่มย้อนกลับ เพราะหัวเรื่องของหน้าบอกอยู่แล้วว่าอยู่ที่ไหน"
+}

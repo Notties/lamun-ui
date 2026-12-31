@@ -1,0 +1,23 @@
+{
+  "Keep an item at the top: the pin lifts, then drops into place.": "ปักไว้บนสุด หมุดยกขึ้นแล้วหล่นลงปัก",
+  "Example": "ตัวอย่าง",
+  "In a list": "ในรายการ",
+  "What's pinned moves to the top.": "อันที่ปักไว้จะขึ้นไปอยู่บนสุด",
+  "Pinning notes, chats or files to the top of a list.": "ปักโน้ต แชต หรือไฟล์ไว้บนสุดของรายการ",
+  "Keeping a key item in view in a feed or sidebar.": "ให้เรื่องสำคัญอยู่ในสายตาตลอด ในฟีดหรือแถบข้าง",
+  "An icon-only pin action on list rows.": "ปุ่มปักแบบมีแค่ไอคอนในแต่ละแถว",
+  "For saving something to read later, use Bookmark Button.": "ถ้าจะเก็บไว้อ่านทีหลัง ใช้ Bookmark Button แทน",
+  "It is a real button with aria-pressed, and its name stays Pin (or Pin {name} when you pass name), so screen readers announce the state change instead of a new label.": "เป็นปุ่มจริงที่มี aria-pressed และใช้ชื่อ Pin ตลอด (หรือ Pin {name} ถ้าใส่ name) screen reader จึงบอกสถานะที่เปลี่ยน แทนที่จะอ่านชื่อใหม่",
+  "The icon and the morphing label are hidden from assistive tech.": "screen reader ไม่อ่านไอคอนกับข้อความที่เปลี่ยนไปมา",
+  "Icon-only mode adds a tooltip with the same name.": "แบบมีแค่ไอคอนจะมี tooltip ชื่อเดียวกัน",
+  "Focus shows a visible ring.": "มีเส้นโฟกัสให้เห็น",
+  "With reduced motion the pin does not lift, lean, bounce or pulse, and the press does not scale; the fill and color still change.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน หมุดจะไม่ยก ไม่เอียง ไม่เด้ง และกดแล้วไม่หด เปลี่ยนแค่สี",
+  "Whether the item is pinned, for controlled use.": "ปักอยู่ไหม ใส่เมื่ออยากคุมเองจากโค้ด",
+  "Whether it starts pinned when uncontrolled.": "ปักอยู่ไหมตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with the next state when the pin is toggled.": "ทำงานเมื่อปักหรือเอาหมุดออก และส่งสถานะใหม่มาให้",
+  "Show Pin / Pinned next to the icon. Icon only, with a tooltip, when false.": "แสดงคำว่า Pin / Pinned ข้างไอคอน ถ้าเป็น false จะเหลือแค่ไอคอนกับ tooltip",
+  "What is being pinned, for the accessible name (\"Pin {name}\").": "ชื่อของสิ่งที่ปัก ให้ screen reader อ่าน (\"Pin {name}\")",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a snap on pin and a soft lift on unpin. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงเปาะตอนปัก และเสียงยกเบา ๆ ตอนเอาออก ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

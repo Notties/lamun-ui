@@ -1,0 +1,20 @@
+{
+  "Inputs with leading icons, trailing badges, keyboard hints or inline buttons.": "ช่องกรอกที่มีไอคอน ป้าย คีย์ลัด หรือปุ่มอยู่ในช่องเดียวกัน",
+  "Search with badge": "ค้นหาพร้อมป้าย",
+  "Addons": "ของในช่อง",
+  "With a textarea": "ใช้กับ textarea",
+  "Addons can sit above or below the text.": "จะวางไว้เหนือหรือใต้ข้อความก็ได้",
+  "States": "สถานะ",
+  "Loading, invalid and disabled.": "กำลังโหลด กรอกผิด และปิดใช้งาน",
+  "Clear and shortcut": "ปุ่มล้างและคีย์ลัด",
+  "The keycap makes way for a clear button once there's text.": "พอเริ่มพิมพ์ ปุ่มล้างจะมาแทนคีย์ลัด",
+  "With a menu": "มีเมนู",
+  "Choose what the number means, right beside it.": "เลือกหน่วยของตัวเลขได้ตรงข้าง ๆ",
+  "A link to copy": "ลิงก์สำหรับคัดลอก",
+  "The button says so once it's copied.": "คัดลอกแล้ว ปุ่มจะบอกให้รู้",
+  "Two in one": "สองช่องรวมเป็นช่องเดียว",
+  "One border for a pair that belongs together.": "ของที่ต้องใช้คู่กัน ใส่ไว้ในกรอบเดียวกัน",
+  "Message with files": "ข้อความพร้อมไฟล์แนบ",
+  "Files on top, actions below.": "ไฟล์อยู่ข้างบน ปุ่มอยู่ข้างล่าง",
+  "Addons inherit the icon gray. Place `InputGroupAddon` after the input; `align` positions it.": "ของที่ใส่เพิ่มจะเป็นสีเทาเดียวกับไอคอน ให้วาง `InputGroupAddon` ไว้หลังช่องกรอก แล้วบอกตำแหน่งด้วย `align`"
+}

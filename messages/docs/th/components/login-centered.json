@@ -1,0 +1,23 @@
+{
+  "A passkey-first login card that morphs through email and code.": "การ์ดล็อกอินที่ให้ใช้ passkey ก่อน แล้วค่อยเปลี่ยนไปเป็นขั้นอีเมลและรหัส",
+  "Example": "ตัวอย่าง",
+  "Knows who signed in": "รู้ว่าใครล็อกอินเข้ามา",
+  "`onSignIn` gives the email, how they did it, and whether they're new.": "`onSignIn` บอกอีเมล วิธีที่ใช้ล็อกอิน และเป็นคนใหม่หรือเปล่า",
+  "A full screen sign in or sign up page where passkeys are the main method.": "หน้าล็อกอินหรือสมัครแบบเต็มจอ ที่ใช้ passkey เป็นหลัก",
+  "Auth flows that fall back to a six digit email code.": "หน้าล็อกอินที่มีรหัส 6 หลักทางอีเมลเป็นทางสำรอง",
+  "Products that want one card for both sign in and sign up.": "แอปที่อยากใช้การ์ดเดียวทั้งล็อกอินและสมัคร",
+  "Use login-split for password sign in beside a brand photo.": "ถ้าล็อกอินด้วยรหัสผ่านและมีรูปแบรนด์ข้าง ๆ ใช้ login-split แทน",
+  "Use login-immersive for magic link auth over a full-bleed photo.": "ถ้าล็อกอินด้วยลิงก์ในอีเมลบนพื้นหลังรูปเต็มจอ ใช้ login-immersive แทน",
+  "The email field uses autoComplete=\"email\" and the code step uses the OTP input group.": "ช่องอีเมลใช้ autoComplete=\"email\" ส่วนขั้นรหัสใช้ช่องกรอก OTP",
+  "Busy buttons use aria-busy and aria-disabled so focus stays put during simulated requests.": "ระหว่างรอผล ปุ่มใช้ aria-busy กับ aria-disabled โฟกัสเลยยังอยู่ที่เดิม",
+  "A polite role=\"status\" region announces step changes and errors.": "เปลี่ยนขั้นหรือมีข้อผิดพลาดเมื่อไหร่ screen reader จะอ่านให้ฟังผ่าน role=\"status\"",
+  "A passkey-first sign in and sign up card on a ring backdrop that morphs through email and a six digit code. Passkey, email delivery and SSO are simulated.": "การ์ดล็อกอินและสมัครที่ให้ใช้ passkey ก่อน อยู่บนพื้นหลังลายวงแหวน แล้วเปลี่ยนไปเป็นขั้นอีเมลและรหัส 6 หลัก ส่วน passkey การส่งอีเมล และ SSO เป็นแค่การจำลอง",
+  "Your mark and name, at the top left.": "โลโก้และชื่อของคุณ อยู่มุมบนซ้าย",
+  "Fill the viewport (100dvh, no frame) when the block is the whole page.": "ให้เต็มจอ (100dvh ไม่มีกรอบ) เมื่อใช้เป็นทั้งหน้า",
+  "Called once the simulated sign in or sign up succeeds. LoginMethod is \"Passkey\" | \"Email code\" | \"Google\" | \"Apple\" | \"GitHub\".": "ทำงานเมื่อล็อกอินหรือสมัครในตัวอย่างสำเร็จ LoginMethod คือ \"Passkey\" | \"Email code\" | \"Google\" | \"Apple\" | \"GitHub\"",
+  "The code the simulated email contains.": "รหัสที่อยู่ในอีเมลตัวอย่าง",
+  "The account a simulated passkey or single sign-on resolves to.": "บัญชีที่จะได้เมื่อล็อกอินด้วย passkey หรือ SSO ในตัวอย่าง",
+  "Terms link in the footer.": "ลิงก์ข้อตกลงการใช้งานข้างล่าง",
+  "Privacy link in the footer.": "ลิงก์นโยบายความเป็นส่วนตัวข้างล่าง",
+  "Appended to the root element.": "class ที่อยากเพิ่มให้ element นอกสุด"
+}

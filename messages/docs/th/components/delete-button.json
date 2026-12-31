@@ -1,0 +1,21 @@
+{
+  "A bin that asks once more in place, then shows the delete running and done.": "ถังขยะที่ถามยืนยันอีกครั้งตรงที่เดิม แล้วบอกว่ากำลังลบและลบแล้ว",
+  "Example": "ตัวอย่าง",
+  "In a list": "ในรายการ",
+  "Each bin names its own file. The spinner stays until `onDelete` is done.": "ถังขยะแต่ละอันบอกชื่อไฟล์ของตัวเอง วงหมุนอยู่จนกว่า `onDelete` จะเสร็จ",
+  "A list row, file or comment needs a delete that a stray click cannot trigger.": "ลบแถว ไฟล์ หรือคอมเมนต์ โดยไม่ลบเพราะกดพลาด",
+  "A settings page removes an API key, a member or a saved card.": "หน้าตั้งค่าที่ลบ API key สมาชิก หรือบัตรที่บันทึกไว้",
+  "A table action deletes in place without opening a dialog.": "ลบจากตารางได้เลย ไม่ต้องเปิด dialog",
+  "When people need to read what they're about to lose, use Alert Dialog.": "ถ้าต้องอ่านก่อนว่าจะเสียอะไรไปบ้าง ใช้ Alert Dialog แทน",
+  "For a delete with a label, or one that can be undone from the button, use Confirm Morph.": "ถ้าอยากให้ปุ่มมีข้อความ หรือให้กดเลิกทำจากปุ่มได้ ใช้ Confirm Morph แทน",
+  "Every step is a real button with its own name: Delete, then Cancel and Confirm delete.": "ทุกขั้นเป็นปุ่มจริงที่มีชื่อของตัวเอง เริ่มจาก Delete แล้วเป็น Cancel กับ Confirm delete",
+  "Opening the pair moves focus to Cancel, the safe choice, so Enter never deletes by accident.": "พอเปิดปุ่มคู่ขึ้นมา โฟกัสจะไปที่ Cancel ซึ่งปลอดภัยกว่า กด Enter แล้วจึงไม่ลบโดยไม่ตั้งใจ",
+  "Escape or moving focus away cancels.": "กด Escape หรือย้ายโฟกัสออกไป คือยกเลิก",
+  "The spinner is a status named Deleting and the result a status reading Deleted.": "screen reader อ่านวงหมุนว่า Deleting และอ่านผลว่า Deleted",
+  "With reduced motion the steps crossfade without scaling or sliding.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน แต่ละขั้นจะจางสลับกันโดยไม่ขยายหรือเลื่อน",
+  "Runs when the delete is confirmed. Return a promise to keep the spinner\nup until it settles; if it rejects, the button goes back to the bin.": "ทำงานเมื่อยืนยันลบ คืน promise มาเพื่อให้วงหมุนอยู่จนเสร็จ ถ้า promise ล้มเหลว ปุ่มจะกลับไปเป็นถังขยะ",
+  "Disable the bin button and dim the control.": "กดถังขยะไม่ได้ และปุ่มจางลง",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a tap to arm, a close on cancel and a crumple once deleted. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงแตะตอนกดครั้งแรก เสียงปิดตอนยกเลิก และเสียงขยำตอนลบแล้ว ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

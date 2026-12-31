@@ -1,0 +1,22 @@
+{
+  "The way a request goes from person to person, as one line of faces: who's done, who has it now, and who comes next.": "เส้นทางของคำขอจากคนหนึ่งไปอีกคน แสดงเป็นรูปคนเรียงกัน เห็นเลยว่าใครอนุมัติแล้ว ตอนนี้อยู่ที่ใคร และต่อไปถึงใคร",
+  "Example": "ตัวอย่าง",
+  "On its way, asked about, sent back, and approved by everyone.": "กำลังเดินเรื่อง ถูกถามเพิ่ม ถูกส่งกลับ และอนุมัติครบทุกคน",
+  "In a table": "ในตาราง",
+  "It's 24px tall, so it fits a cell. The names show on hover.": "สูงแค่ 24px ใส่ในช่องตารางได้พอดี ชี้แล้วเห็นชื่อ",
+  "With names and reasons": "มีชื่อและเหตุผล",
+  "`ApprovalSign` puts the same signs on the faces of a `MilestoneTimeline`.": "ใช้ `ApprovalSign` ติดเครื่องหมายแบบเดียวกันบนรูปคนใน `MilestoneTimeline`",
+  "Any one of them": "ใครอนุมัติก่อนก็ได้",
+  "Faces that touch share a step: the first to approve moves it on.": "รูปที่ซ้อนกันคืออยู่ขั้นเดียวกัน ใครอนุมัติก่อนก็ไปขั้นถัดไปได้เลย",
+  "In Thai": "ภาษาไทย",
+  "`labels` in Thai, and the current step in words beside it.": "ตั้ง `labels` เป็นภาษาไทย และเขียนบอกข้าง ๆ ว่าตอนนี้อยู่ขั้นไหน",
+  "Next to it, say in words who has it now: \"With Sara, step 2 of 3\". Faces alone don't tell a new colleague anything.": "เขียนบอกข้าง ๆ ด้วยว่าอยู่ที่ใคร เช่น \"อยู่ที่สิริน ขั้นที่ 2 จาก 3\" คนที่เพิ่งเข้ามาทำงานดูแค่รูปจะไม่รู้ว่าเป็นใคร",
+  "When people need the times and the reasons, use `milestone-timeline` with `ApprovalSign`.": "ถ้าต้องบอกเวลาและเหตุผลด้วย ใช้ `milestone-timeline` คู่กับ `ApprovalSign`",
+  "The line. It also takes the props of an `ol`, such as `aria-label`.": "ทั้งเส้นทาง ใส่ props ของ `ol` ได้ด้วย เช่น `aria-label`",
+  "The words before each name, for screen readers and on hover. English when left out.": "คำที่อยู่หน้าชื่อแต่ละคน ใช้ตอน screen reader อ่านและตอนชี้ ถ้าไม่ใส่จะเป็นภาษาอังกฤษ",
+  "One step. Put an `Avatar` inside, or a few when any one of them can approve.": "1 ขั้น ข้างในใส่ `Avatar` ถ้าใครอนุมัติก็ได้ให้ใส่หลายรูป",
+  "Where it is. `current` gets a ring, `upcoming` is faded after a dashed line, and the others get a sign on the corner.": "ขั้นนี้ถึงไหนแล้ว `current` มีวงแหวนรอบรูป `upcoming` รูปจะจางและเส้นเป็นเส้นประ ส่วนแบบอื่นมีเครื่องหมายที่มุมรูป",
+  "Who it is: \"Sara\", or \"Leo or Sara\".": "ชื่อคน เช่น \"สิริน\" หรือ \"วราลีหรือสิริน\"",
+  "The sign on its own, for the corner of an `Avatar` anywhere else.": "เครื่องหมายอย่างเดียว เอาไปติดมุม `Avatar` ที่อื่นได้",
+  "The same states. `sent`, `current` and `upcoming` have no sign.": "ใช้ค่าเดียวกับข้างบน ส่วน `sent` `current` และ `upcoming` ไม่มีเครื่องหมาย"
+}

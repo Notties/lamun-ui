@@ -1,0 +1,17 @@
+{
+  "Switch between views, as a segmented control or an underlined row.": "แท็บไว้สลับดูเนื้อหา มีทั้งแบบแถบแบ่งช่องและแบบขีดเส้นใต้",
+  "Segmented": "แบบแบ่งช่อง",
+  "Line": "แบบขีดเส้นใต้",
+  "Vertical": "แนวตั้ง",
+  "The list sits beside the content.": "แท็บอยู่ข้างเนื้อหา",
+  "Counts and disabled": "มีตัวเลข และแท็บที่ปิดใช้งาน",
+  "A badge for the count; a tab can be off.": "ใส่ป้ายบอกจำนวนได้ และปิดบางแท็บได้",
+  "With icons": "ใส่ไอคอน",
+  "On a narrow screen the icons can stand alone, if each tab keeps its name.": "บนจอแคบเหลือแค่ไอคอนก็ได้ แต่แต่ละแท็บต้องยังมีชื่อให้ screen reader อ่าน",
+  "Full width": "เต็มความกว้าง",
+  "Equal shares, for a form or a phone.": "แบ่งเท่า ๆ กัน เหมาะกับฟอร์มหรือมือถือ",
+  "More than fit": "ป้ายเยอะเกินที่",
+  "The row scrolls sideways instead of wrapping.": "ถ้าแท็บเยอะ แถวจะเลื่อนไปด้านข้าง ไม่ขึ้นบรรทัดใหม่",
+  "Moved from inside": "เปลี่ยนแท็บจากปุ่มข้างใน",
+  "Keep the value yourself, and a button in one tab can open the next.": "ถ้าเก็บค่าแท็บไว้เอง ปุ่มในแท็บหนึ่งก็พาไปแท็บถัดไปได้"
+}

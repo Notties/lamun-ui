@@ -1,0 +1,16 @@
+{
+  "What to show when there is nothing to show yet.": "หน้าที่ยังไม่มีข้อมูล ควรบอกอะไรบ้าง",
+  "Empty state": "หน้าที่ยังไม่มีข้อมูล",
+  "No results": "หาไม่เจอ",
+  "Say what was searched and offer a way back.": "บอกว่าหาคำไหน และให้ปุ่มกลับไปเริ่มใหม่",
+  "Something went wrong": "เกิดข้อผิดพลาด",
+  "Explain what happened and let people retry.": "บอกว่าเกิดอะไรขึ้น และให้ลองใหม่ได้",
+  "The first time": "เข้ามาครั้งแรก",
+  "Says what will be here, and the one thing to do now.": "บอกว่าตรงนี้จะมีอะไร และตอนนี้ควรทำอะไร",
+  "No access": "ไม่มีสิทธิ์เข้าถึง",
+  "Says who can help, so it isn't a dead end.": "บอกว่าติดต่อใครได้ จะได้ไปต่อถูก",
+  "Small, in a card": "แบบเล็กในการ์ด",
+  "No icon and one line, when the space around it already says what it is.": "ไม่มีไอคอน มีแค่บรรทัดเดียว ใช้เมื่อดูจากรอบ ๆ ก็รู้อยู่แล้วว่าคืออะไร",
+  "All done": "เคลียร์หมดแล้ว",
+  "Empty can be good news, so say that.": "บางทีว่างก็เป็นเรื่องดี บอกให้รู้ด้วย"
+}

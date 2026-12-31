@@ -1,0 +1,22 @@
+{
+  "Muted 12px headers and hairline row dividers.": "ตารางที่หัวเป็นตัวอักษรสีเทา 12px และมีเส้นบาง ๆ แบ่งแต่ละแถว",
+  "Table": "Table",
+  "Numbers and a total": "ตัวเลขและยอดรวม",
+  "Numbers align right, and the footer sums them.": "ตัวเลขชิดขวา ยอดรวมอยู่ท้ายตาราง",
+  "Loading and empty": "กำลังโหลด และยังไม่มีข้อมูล",
+  "Keep the header, so the page doesn't jump.": "หัวตารางยังอยู่ หน้าจะได้ไม่กระโดด",
+  "Pick rows, then act": "เลือกแถวแล้วสั่งงาน",
+  "The bar takes the title's place, so nothing moves when it shows up.": "แถบคำสั่งขึ้นมาแทนที่หัวข้อ ของอื่นเลยไม่ขยับ",
+  "Search, filter, pages": "ค้นหา กรอง แบ่งหน้า",
+  "The count and the pages follow what's found.": "จำนวนรายการและเลขหน้าเปลี่ยนตามสิ่งที่เจอ",
+  "A menu for each row": "เมนูของแต่ละแถว",
+  "The button's name says which row it's for.": "ชื่อปุ่มบอกว่าเป็นเมนูของแถวไหน",
+  "Rows that open": "กดดูรายละเอียดของแถว",
+  "The details sit in a row of their own, right below.": "รายละเอียดจะกางออกมาใต้แถวนั้น",
+  "The header stays": "หัวตารางอยู่กับที่",
+  "The rows scroll under it.": "เลื่อนแถวแล้วหัวตารางยังอยู่ข้างบน",
+  "Edit in the table": "แก้ในตาราง",
+  "The fields look like text until you touch them, and the total follows.": "ดูเหมือนข้อความธรรมดา แตะแล้วแก้ได้เลย ยอดรวมเปลี่ยนตามทันที",
+  "On a phone": "บนมือถือ",
+  "The same rows as a list, instead of columns too narrow to read.": "บนจอแคบ เปลี่ยนตารางเป็นรายการ จะได้ไม่ต้องอ่านคอลัมน์แคบ ๆ"
+}

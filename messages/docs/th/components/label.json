@@ -1,0 +1,12 @@
+{
+  "An accessible label for a form control.": "ชื่อของช่องในฟอร์ม screen reader อ่านได้ด้วย",
+  "Label": "Label",
+  "With other controls": "ใช้กับช่องแบบอื่น",
+  "Above a text field, or beside a switch.": "วางเหนือช่องกรอก หรือข้าง switch",
+  "Required": "บังคับกรอก",
+  "The star is for the eyes. `required` tells the browser and screen readers.": "ดอกจันไว้ให้คนเห็น ส่วน `required` ไว้บอกเบราว์เซอร์กับ screen reader",
+  "With a hint": "มีคำใบ้",
+  "For a word people may not know. Keep what everyone needs under the field.": "ใช้อธิบายคำที่บางคนอาจไม่รู้จัก ถ้าเป็นเรื่องที่ทุกคนต้องรู้ ให้เขียนไว้ใต้ช่องเลย",
+  "Hidden, but there": "มองไม่เห็น แต่ screen reader อ่านได้",
+  "`sr-only` names a field whose place already says what it is.": "ถ้าดูจากตำแหน่งก็รู้ว่าเป็นช่องอะไร ใช้ `sr-only` ซ่อนชื่อไว้ได้"
+}

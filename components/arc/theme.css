@@ -1,0 +1,65 @@
+/*
+ * Points Arc's tokens at this system's theme, so Arc components follow the
+ * accent, grays, radius, spacing and font picked in lib/themes.ts. Arc's own
+ * values are in foundation.css; `bun run sync:arc` regenerates that file and
+ * leaves this one alone.
+ */
+:root {
+  --arc-background: var(--background);
+  --arc-surface: var(--card);
+  --arc-surface-raised: var(--popover);
+  --arc-surface-muted: var(--muted);
+  --arc-foreground: var(--foreground);
+  --arc-text-secondary: color-mix(in oklab, var(--muted-foreground) 82%, var(--foreground));
+  --arc-text-muted: var(--muted-foreground);
+  --arc-border: var(--border);
+  --arc-border-subtle: color-mix(in oklab, var(--border) 60%, var(--card));
+  --arc-border-strong: var(--input);
+
+  --arc-accent: var(--primary);
+  --arc-accent-strong: color-mix(in oklab, var(--link) 86%, black);
+  --arc-accent-subtle: color-mix(in oklab, var(--primary) 12%, transparent);
+  --arc-accent-foreground: var(--primary-foreground);
+  --arc-link-accent: var(--link);
+  --arc-control-on: var(--primary);
+  --arc-control-fill: var(--primary);
+  --arc-control-glyph: var(--primary-foreground);
+  --arc-control-track: var(--switch-background);
+  --arc-control-track-hover: color-mix(in oklab, var(--switch-background) 94%, var(--foreground));
+
+  --arc-v2-green: var(--success-foreground);
+  --arc-v2-amber: var(--warning-foreground);
+  --arc-v2-red: var(--destructive);
+  --arc-scrim: var(--overlay);
+
+  /* Multiples of the theme's spacing: Arc's own sizes at 4px. */
+  --arc-space-1: calc(var(--spacing) * 1);
+  --arc-space-2: calc(var(--spacing) * 2);
+  --arc-space-3: calc(var(--spacing) * 3);
+  --arc-space-4: calc(var(--spacing) * 4);
+  --arc-space-5: calc(var(--spacing) * 4.5);
+  --arc-space-6: calc(var(--spacing) * 5);
+  --arc-space-8: calc(var(--spacing) * 6);
+  --arc-space-10: calc(var(--spacing) * 8);
+  --arc-space-12: calc(var(--spacing) * 10);
+  --arc-space-16: calc(var(--spacing) * 12);
+  --arc-space-20: calc(var(--spacing) * 14);
+  --arc-space-24: calc(var(--spacing) * 16);
+  --arc-control-height-xs: calc(var(--spacing) * 7);
+  --arc-control-height-sm: calc(var(--spacing) * 8);
+  --arc-control-height-md: calc(var(--spacing) * 9.5);
+  --arc-control-height-lg: calc(var(--spacing) * 10.5);
+
+  /* The smallest corner Arc nests inside another: 8px, less in a sharp theme. */
+  --arc-radius-min: min(8px, var(--radius-md));
+  --arc-radius-control: var(--radius-md);
+  --arc-radius-panel: var(--radius-xl);
+  --arc-radius-surface: var(--radius-2xl);
+
+  --arc-font-body:
+    var(--font-ui, var(--font-google-latin)), var(--font-thai, var(--font-google-thai)), ui-sans-serif,
+    system-ui, sans-serif;
+  --arc-font-display:
+    var(--font-display, var(--font-ui, var(--font-google-latin))), var(--font-thai, var(--font-google-thai)),
+    ui-sans-serif, system-ui, sans-serif;
+}

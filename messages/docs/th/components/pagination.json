@@ -1,0 +1,22 @@
+{
+  "Move through a long collection with clear bounds.": "แบ่งรายการยาว ๆ เป็นหน้า ให้รู้ว่าอยู่หน้าไหนและมีกี่หน้า",
+  "Example": "ตัวอย่าง",
+  "Few pages": "มีไม่กี่หน้า",
+  "Every number shows when they fit.": "ถ้ามีที่พอ จะเห็นครบทุกเลข",
+  "Under a list": "ใต้รายการ",
+  "The rows change with the page, and the text says where you are.": "เปลี่ยนหน้าแล้วแถวเปลี่ยนตาม และมีข้อความบอกว่าอยู่ตรงไหน",
+  "Hundreds of pages": "หลายร้อยหน้า",
+  "A field beside it goes straight to a page.": "มีช่องข้าง ๆ ให้พิมพ์เลขหน้าแล้วไปได้เลย",
+  "Paged server results and long tables.": "ข้อมูลจากเซิร์ฟเวอร์ที่แบ่งหน้ามา หรือตารางยาว ๆ",
+  "Lists where the page should live in the URL or state and fetch on change.": "รายการที่อยากเก็บเลขหน้าไว้ใน URL หรือ state แล้วโหลดใหม่เมื่อเปลี่ยนหน้า",
+  "Use carousel for browsing slides.": "ถ้าเป็นการเลื่อนดูสไลด์ ใช้ carousel แทน",
+  "Use timeline with maxHeight for a scrolling feed instead of pages.": "ถ้าอยากให้เลื่อนดูเป็นฟีด ไม่แบ่งหน้า ใช้ timeline ที่ตั้ง maxHeight แทน",
+  "Renders a nav landmark with the label as its name.": "เป็น nav ใช้ label เป็นชื่อ",
+  "Page buttons are labelled \"Page 3\" and the current one has aria-current=\"page\".": "ปุ่มเลขหน้ามีชื่อแบบ \"Page 3\" หน้าที่อยู่ตอนนี้มี aria-current=\"page\"",
+  "Previous and next are disabled at the ends and carry aria-labels.": "ปุ่มก่อนหน้ากับถัดไปจะปิดเมื่อถึงหน้าแรกหรือหน้าสุดท้าย และมี aria-label",
+  "Previous and next buttons around a sliding five page window with a traveling current page mark.": "ปุ่มก่อนหน้ากับถัดไป ตรงกลางแสดงทีละ 5 หน้า และแถบบอกหน้าปัจจุบันเลื่อนตามไป",
+  "Current page, 1-based. Clamped to the range.": "หน้าปัจจุบัน เริ่มนับที่ 1 ถ้าใส่เกินจะปัดให้อยู่ในช่วงที่มี",
+  "Total pages. Zero renders an empty nav.": "มีทั้งหมดกี่หน้า ถ้าเป็นศูนย์จะไม่มีปุ่มให้เห็น",
+  "Called with the requested page.": "ทำงานเมื่อเปลี่ยนหน้า และส่งเลขหน้ามาให้",
+  "Accessible name for the nav landmark.": "ชื่อของ nav ที่ screen reader อ่าน"
+}

@@ -1,0 +1,14 @@
+{
+  "Dark hints for icon buttons, with optional shortcuts.": "ข้อความสั้น ๆ พื้นเข้ม บอกว่าปุ่มไอคอนนี้คืออะไร ใส่คีย์ลัดได้ด้วย",
+  "Tooltip": "Tooltip",
+  "Sides": "เปิดด้านไหนก็ได้",
+  "Pick the side that covers the least.": "เลือกด้านที่บังอย่างอื่นน้อยที่สุด",
+  "On a disabled button": "บนปุ่มที่ปิดใช้งาน",
+  "A disabled button gets no hover, so a wrapper carries the hint.": "ปุ่มที่ปิดใช้งานจะไม่รับการชี้เมาส์ ต้องครอบด้วยกรอบอีกชั้นเพื่อให้ tooltip ขึ้น",
+  "Across a toolbar": "เลื่อนเมาส์ไปตามแถบเครื่องมือ",
+  "After the first one, the next show at once.": "พออันแรกขึ้นแล้ว อันต่อไปจะขึ้นทันทีไม่ต้องรอ",
+  "Longer text": "ข้อความยาวขึ้น",
+  "It wraps at 20rem. More than two lines belongs in a popover.": "กว้างได้ถึง 20rem แล้วขึ้นบรรทัดใหม่ ถ้ายาวเกินสองบรรทัดควรใช้ popover",
+  "When text is cut off": "เมื่อชื่อยาวจนโดนตัด",
+  "It only opens if the name doesn't fit.": "จะขึ้นเฉพาะตอนที่ชื่อยาวเกินช่อง"
+}

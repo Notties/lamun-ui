@@ -1,0 +1,21 @@
+{
+  "Organize items with direct drag and drop.": "ลากเพื่อเรียงลำดับใหม่",
+  "Example": "ตัวอย่าง",
+  "Using the new order": "เอาลำดับใหม่ไปใช้",
+  "The list hands back its new order, written out here below it.": "ลากแล้วได้ลำดับใหม่กลับมา ในตัวอย่างนี้เขียนให้ดูข้างล่าง",
+  "The first one is next": "อันบนสุดคือคิวต่อไป",
+  "In Thai: serve a customer and the rest move up.": "ตัวอย่างภาษาไทย ให้บริการลูกค้าหนึ่งคนแล้วคนที่เหลือเลื่อนขึ้น",
+  "Saved with a button": "กดปุ่มเพื่อบันทึก",
+  "The buttons wake up once the order is different.": "ปุ่มจะกดได้เมื่อลำดับเปลี่ยนไปแล้ว",
+  "Short user-ordered lists such as priorities or a playlist.": "รายการสั้น ๆ ที่คนเรียงเอง เช่น ลำดับความสำคัญหรือเพลย์ลิสต์",
+  "Lists that must be reorderable by keyboard as well as by drag.": "รายการที่ต้องเรียงได้ทั้งลากและใช้คีย์บอร์ด",
+  "Use sortable-data-table when order comes from a column.": "ถ้าเรียงตามคอลัมน์ ใช้ sortable-data-table แทน",
+  "Use swipe-actions when rows need quick actions rather than reordering.": "ถ้าแถวต้องมีคำสั่งด่วน ไม่ใช่เรียงลำดับ ใช้ swipe-actions แทน",
+  "Each handle is a button labelled like \"Reorder Ship pricing page. Position 1 of 3. Use arrow keys.\"": "ที่จับแต่ละอันเป็นปุ่ม มีชื่อแบบ \"Reorder Ship pricing page. Position 1 of 3. Use arrow keys.\"",
+  "Focus stays on the moved item's handle after a keyboard move.": "ย้ายด้วยคีย์บอร์ดแล้วโฟกัสยังอยู่ที่รายการเดิม",
+  "Only the handle starts a drag, so text in rows stays selectable.": "ลากได้จากที่จับเท่านั้น ข้อความในแถวเลยยังลากคลุมเพื่อเลือกได้",
+  "A vertical list reordered by dragging a grip handle or with arrow keys.": "รายการแนวตั้งที่เรียงใหม่ได้ จะลากจากที่จับหรือกดลูกศรก็ได้",
+  "Items in their current order.": "รายการตามลำดับตอนนี้",
+  "Called with the new order on drag or keyboard move.": "ทำงานเมื่อลากหรือย้ายด้วยคีย์บอร์ด และส่งลำดับใหม่มาให้",
+  "Accessible name for the list.": "ชื่อของรายการที่ screen reader อ่าน"
+}

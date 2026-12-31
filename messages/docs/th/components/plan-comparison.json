@@ -1,0 +1,18 @@
+{
+  "The meaningful differences between plans and billing periods.": "บอกให้เห็นว่าแต่ละแพ็กเกจต่างกันตรงไหน และจ่ายรายเดือนกับรายปีต่างกันเท่าไหร่",
+  "Example": "ตัวอย่าง",
+  "Two plans, a few lines": "2 แพ็กเกจ เทียบแค่ไม่กี่ข้อ",
+  "Built from Table in Thai, when a full comparison is more than people need.": "ทำจาก Table เป็นภาษาไทย ใช้เมื่อไม่ต้องเทียบละเอียดทุกข้อ",
+  "Priced by the seat": "คิดราคาตามจำนวนคน",
+  "Move the slider, and the plan that costs less is marked.": "เลื่อน slider แล้วจะบอกว่าแพ็กเกจไหนถูกกว่า",
+  "Comparing two tiers side by side with a feature matrix.": "เทียบ 2 แพ็กเกจข้างกัน พร้อมตารางฟีเจอร์",
+  "Pricing pages that switch between monthly and yearly prices.": "หน้าราคาที่สลับดูรายเดือนกับรายปีได้",
+  "Long feature lists where people want to see only the differences.": "รายการฟีเจอร์ยาว ๆ ที่คนอยากดูแค่ข้อที่ต่างกัน",
+  "Use pricing-calculator when price depends on seats or volume.": "ถ้าราคาขึ้นอยู่กับจำนวนคนหรือปริมาณที่ใช้ ใช้ pricing-calculator แทน",
+  "Use segmented-control alone for a simple billing toggle.": "ถ้าแค่สลับรายเดือนกับรายปี ใช้ segmented-control อย่างเดียวก็พอ",
+  "Use cancel-flow for downgrade or cancellation decisions.": "ถ้าเป็นการลดหรือยกเลิกแพ็กเกจ ใช้ cancel-flow แทน",
+  "The matrix uses table, row, columnheader, rowheader, and cell roles.": "ตารางใช้ role ของ table, row, columnheader, rowheader และ cell",
+  "Prices are aria-live with aria-atomic so the full value is read.": "ราคาเป็น aria-live และ aria-atomic screen reader เลยอ่านราคาเต็มทุกครั้ง",
+  "The chosen plan is announced in a role=\"status\" footer.": "เลือกแพ็กเกจแล้ว screen reader จะอ่านให้ฟังจากส่วนท้ายที่เป็น role=\"status\"",
+  "A Team vs Studio comparison with a monthly or yearly toggle, animated prices, and a feature matrix. Takes no props; plans, prices, and features are sample data in the file.": "เทียบแพ็กเกจ Team กับ Studio สลับรายเดือนกับรายปีได้ ราคาหมุนเปลี่ยน และมีตารางฟีเจอร์ ไม่มี props แพ็กเกจ ราคา และฟีเจอร์เป็นข้อมูลตัวอย่างในไฟล์"
+}

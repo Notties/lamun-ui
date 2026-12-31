@@ -1,0 +1,18 @@
+{
+  "Save something for later: a ribbon drops into the bookmark and the label turns to Saved.": "เก็บไว้ดูทีหลัง ริบบิ้นหล่นลงมาในที่คั่น และข้อความเปลี่ยนเป็น Saved",
+  "Example": "ตัวอย่าง",
+  "An article list or reader needs save for later.": "เก็บบทความไว้อ่านทีหลัง",
+  "A listings or job board lets people shortlist items.": "เก็บประกาศหรืองานที่สนใจไว้เทียบกัน",
+  "A docs site lets readers pin pages.": "คั่นหน้าคู่มือที่ต้องกลับมาดูบ่อย",
+  "For keeping something at the top of its own list, use Pin Button.": "ถ้าอยากให้อยู่บนสุดของรายการ ใช้ Pin Button แทน",
+  "It renders a button with aria-pressed and a steady accessible name, Save or Save {name}, so screen readers announce the state rather than a changing label.": "เป็นปุ่มที่มี aria-pressed และใช้ชื่อเดิมตลอด คือ Save หรือ Save {name} screen reader จึงบอกว่ากดอยู่หรือไม่ แทนที่จะอ่านชื่อที่เปลี่ยนไปมา",
+  "With reduced motion the ribbon fades in and out instead of dropping.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน ริบบิ้นจะจางเข้าออกแทนการหล่นลงมา",
+  "Whether the item is saved, for controlled use.": "บอกว่าเก็บไว้แล้วหรือยัง ใส่เมื่ออยากคุมเองจากโค้ด",
+  "The initial saved state when uncontrolled.": "เก็บไว้แล้วหรือยังตอนเริ่มต้น หลังจากนั้น component จัดการเอง",
+  "Called with the new state when the button is pressed.": "ทำงานเมื่อกดปุ่ม และส่งสถานะใหม่มาให้",
+  "Show \"Save\" / \"Saved\" next to the icon. Icon only when false.": "แสดงคำว่า \"Save\" / \"Saved\" ข้างไอคอน ถ้าเป็น false จะเหลือแค่ไอคอน",
+  "What is being saved, for the accessible name (\"Save {name}\").": "ชื่อของสิ่งที่เก็บ ให้ screen reader อ่าน (\"Save {name}\")",
+  "Override any built-in string, e.g. for translation.": "เปลี่ยนข้อความในปุ่มได้ทุกคำ เช่น ตอนแปลภาษา",
+  "Play a soft drop on save and a tap on unsave. Heard only while sounds are on; `false` keeps this one quiet.": "เสียงหล่นเบา ๆ ตอนเก็บ และเสียงแตะตอนเอาออก ได้ยินเฉพาะตอนเปิดเสียงไว้ ใส่ `false` ถ้าอยากให้ตัวนี้เงียบ",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}

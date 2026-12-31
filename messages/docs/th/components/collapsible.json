@@ -1,0 +1,12 @@
+{
+  "Show and hide content, like a toggle list.": "กดเพื่อกางหรือพับเนื้อหา",
+  "Toggle list": "รายการที่กดกางได้",
+  "Show more": "แสดงเพิ่ม",
+  "The first row stays; the button brings the rest.": "แถวแรกเห็นตลอด กดปุ่มเพื่อดูที่เหลือ",
+  "Extra settings": "ตั้งค่าเพิ่มเติม",
+  "What few people need stays out of the way.": "ค่าที่นาน ๆ ใช้ที เก็บไว้ก่อนจะได้ไม่รก",
+  "Details of a row": "รายละเอียดของแถว",
+  "The short version stays readable while it's open.": "ตอนกางดูเต็ม ๆ ก็ยังเห็นข้อความย่ออยู่",
+  "Rows of a list": "แถวในรายการ",
+  "An open row and what's in it share a ground, and the others stay as they are.": "แถวที่เปิดกับเนื้อหาอยู่บนพื้นเดียวกัน แถวอื่นยังอยู่เหมือนเดิม"
+}

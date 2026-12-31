@@ -1,0 +1,16 @@
+{
+  "Scrollable regions with a slim gray scrollbar and edges that fade.": "กล่องที่เลื่อนดูข้างในได้ มีแถบเลื่อนสีเทาเส้นบาง และขอบที่ค่อย ๆ จาง",
+  "Scroll area": "Scroll area",
+  "Edges that fade": "ขอบจาง",
+  "One class, `fade-edges`, on anything that scrolls. An edge fades only while there's more that way.": "ใส่ class เดียว `fade-edges` ให้กล่องไหนก็ได้ที่เลื่อนได้ ขอบจะจางเฉพาะด้านที่ยังเลื่อนไปต่อได้",
+  "Under a heading": "ใต้หัวข้อ",
+  "With `variant=\"line\"` a line comes under the heading as soon as something is scrolled, together with the fade.": "ใส่ `variant=\"line\"` แล้วพอเริ่มเลื่อน จะมีเส้นขึ้นใต้หัวข้อพร้อมกับขอบจาง",
+  "Sideways": "เลื่อนด้านข้าง",
+  "For a row of cards or chips wider than the page.": "ใช้กับแถวของการ์ดหรือชิปที่ยาวเกินหน้า",
+  "Headings that stay": "หัวข้อค้างอยู่ข้างบน",
+  "Each letter stays on top until the next one pushes it off.": "ตัวอักษรของแต่ละหมวดค้างอยู่ข้างบน จนกว่าหมวดถัดไปจะเลื่อนมาแทน",
+  "Starts at the newest": "เปิดมาเห็นอันล่าสุด",
+  "The list is turned upside down, so the last line shows first.": "เรียงจากล่างขึ้นบน เปิดมาเลยเห็นบรรทัดล่าสุดก่อน",
+  "Both ways": "เลื่อนได้สองทาง",
+  "A plan of the week that's wider and taller than its box.": "ตารางทั้งสัปดาห์ที่กว้างและสูงเกินกล่อง"
+}

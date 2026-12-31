@@ -1,0 +1,618 @@
+{
+  "metadata": {
+    "description": "Lamun UI is a gentle design system in Thai and English: soft shapes, clean grays and calm motion, on shadcn/ui, UIArc and Tailwind CSS."
+  },
+  "language": {
+    "label": "Language"
+  },
+  "pages": {
+    "/": {
+      "title": "Overview",
+      "description": "Lamun (ละมุน) is Thai for gentle. Soft shapes, clean grays and calm motion in the style of UIArc, for screens in Thai and English."
+    },
+    "/components": {
+      "title": "All components",
+      "description": "Everything in the system at a glance, drawn in your current theme."
+    },
+    "/theme": {
+      "title": "Theme",
+      "description": "Pick a template or tune each setting. Changes apply to the whole site right away and are saved in this browser."
+    },
+    "/changelog": {
+      "title": "Changelog",
+      "description": "What each version added, changed, fixed and took out, from the first one."
+    },
+    "/foundations/colors": {
+      "title": "Colors",
+      "description": "Gray tones, one accent color and the tag palette, all as CSS variables."
+    },
+    "/foundations/typography": {
+      "title": "Typography",
+      "description": "Google Sans for Thai and Latin, and a compact type scale."
+    },
+    "/foundations/icons": {
+      "title": "Icons",
+      "description": "Solar's linear icons with a 1.75 stroke, at 16px in controls and 18px in navigation."
+    },
+    "/foundations/radius-and-shadows": {
+      "title": "Radius & shadows",
+      "description": "Corner radii, elevation and the sizing rules every component follows."
+    },
+    "/foundations/motion": {
+      "title": "Motion",
+      "description": "The motion scale, and the transition each component uses."
+    },
+    "/foundations/sound": {
+      "title": "Sound",
+      "description": "Small sounds for what people do. They're on, and one press turns them off."
+    }
+  },
+  "nav": {
+    "main": "Main",
+    "docs": "Docs",
+    "components": "Components",
+    "theme": "Theme",
+    "sound": "Sound",
+    "toggleSidebar": "Open or close the sidebar",
+    "mute": "Mute interface sounds",
+    "toasts": {
+      "label": "Notifications",
+      "close": "Close",
+      "undoWithin": "Undo within {seconds} seconds",
+      "success": "Success",
+      "info": "Info",
+      "warning": "Warning",
+      "error": "Error",
+      "loading": "In progress"
+    },
+    "version": "Version {version}",
+    "status": {
+      "new": "New",
+      "updated": "Updated"
+    },
+    "groups": {
+      "getting-started": "Getting started",
+      "foundations": "Foundations",
+      "components": "Components",
+      "blocks": "Blocks",
+      "actions": "Actions",
+      "micro-interactions": "Micro interactions",
+      "inputs": "Inputs",
+      "display": "Display",
+      "charts": "Charts",
+      "navigation": "Navigation",
+      "overlays": "Overlays",
+      "feedback": "Feedback",
+      "text-effects": "Text effects",
+      "utility": "Utility",
+      "app": "App",
+      "marketing": "Marketing"
+    }
+  },
+  "search": {
+    "button": "Search",
+    "title": "Search the docs",
+    "description": "Jump to any page, from colors to whole screens.",
+    "placeholder": "Search pages, in English or Thai…",
+    "empty": "No pages found."
+  },
+  "shortcuts": {
+    "title": "Keyboard shortcuts",
+    "description": "Get around the docs from the keyboard.",
+    "search": "Search pages",
+    "sidebar": "Open or close the sidebar"
+  },
+  "toc": {
+    "title": "On this page",
+    "description": "The sections of this page."
+  },
+  "code": {
+    "show": "Code",
+    "copy": "Copy code",
+    "copied": "Copied to clipboard",
+    "copiedImport": "Copied import for {name}",
+    "failed": "Couldn't copy to the clipboard"
+  },
+  "themes": {
+    "label": "Theme",
+    "custom": "Custom",
+    "customize": "Customize theme…",
+    "templates": {
+      "default": "Default",
+      "notion": "Notion",
+      "orange": "Orange",
+      "graphite": "Graphite",
+      "ocean": "Ocean",
+      "forest": "Forest",
+      "berry": "Berry",
+      "lavender": "Lavender",
+      "clay": "Clay"
+    }
+  },
+  "notFound": {
+    "title": "This page couldn't be found",
+    "description": "It may have been moved, or the link might be wrong.",
+    "back": "Back to the docs"
+  },
+  "component": {
+    "source": "Source <code>{path}</code>",
+    "sourceArc": "Source <code>{path}</code> · From <link>UIArc</link>, MIT license",
+    "sourceBeui": "Source <code>{path}</code> · From <link>beUI</link>, MIT license",
+    "sounds": {
+      "title": "Sound",
+      "description": "Heard by itself while <link>sounds</link> are on. Press a row to hear it.",
+      "press": "Quiet, because most presses change nothing by themselves. Give the few that matter one of the <link>sounds</link>."
+    },
+    "anatomy": {
+      "title": "Anatomy",
+      "description": "How the parts nest."
+    },
+    "api": {
+      "title": "API reference",
+      "description": "Props beyond the element's own (each part also takes its element's props, like className).",
+      "name": "Name",
+      "required": "required",
+      "type": "Type",
+      "default": "Default",
+      "meaning": "Description"
+    },
+    "notes": "Notes",
+    "use": "When to use",
+    "avoid": "When not to use",
+    "accessibility": "Accessibility",
+    "builtFrom": "Built from"
+  },
+  "catalog": {
+    "show": "Show",
+    "all": "All",
+    "search": "Search items",
+    "clear": "Clear search",
+    "count": "{count, plural, one {# item} other {# items}}",
+    "empty": "Nothing matches “{query}”",
+    "shorter": "Try a shorter name.",
+    "notInGroup": "Nothing in {group}. Try all of them.",
+    "showAll": "Show all: {group}"
+  },
+  "overview": {
+    "principles": {
+      "title": "Principles",
+      "quiet": {
+        "title": "Quiet chrome",
+        "description": "Clean grays and hairline borders keep the interface in the background so the content leads."
+      },
+      "accent": {
+        "title": "One accent",
+        "description": "Blue marks the primary action, focus and links. Everything else stays neutral."
+      },
+      "soft": {
+        "title": "Soft shapes, calm motion",
+        "description": "Rounded corners that nest inside each other, and springs that settle without a bounce."
+      },
+      "languages": {
+        "title": "Thai and English",
+        "description": "Google Sans draws both, so they look alike on one line, and line-heights leave room for vowels and tone marks."
+      }
+    },
+    "stack": {
+      "title": "Stack",
+      "shadcn": "shadcn/ui on Radix, restyled in place in <code>components/ui</code>, with 7 more of its own.",
+      "arc": "The free components of <link>UIArc</link> (MIT license) in <code>components/arc</code>, drawn with this theme's tokens.",
+      "icons": "<link>Solar</link> icons by 480 Design (CC BY 4.0) from <code>@solar-icons/react</code>. ESLint blocks <code>lucide-react</code> imports.",
+      "tailwind": "Tailwind CSS v4 with CSS-variable tokens. The theme (accent, grays, radius, font) is set in <code>lib/themes.ts</code> and can be tried out on the <link>Theme</link> page.",
+      "next": "Next.js 16 with Cache Components. Fonts load through <code>next/font</code>.",
+      "languages": "English and Thai with <link>next-intl</link>. The words are in <code>messages</code>."
+    },
+    "usage": {
+      "title": "Usage",
+      "description": "Import components from components/ui or components/arc, and icons from @solar-icons/react/linear."
+    },
+    "adding": {
+      "title": "Adding a component",
+      "add": "Add it with the shadcn CLI, for example <code>bunx --bun shadcn@latest add menubar</code>.",
+      "lint": "Run <code>bun run lint</code>. It flags the <code>lucide-react</code> imports the CLI writes; swap them for Solar icons such as <code>AltArrowDownIcon</code>, <code>CheckIcon</code>, <code>CloseIcon</code> and <code>MenuDotsIcon</code>.",
+      "metrics": "Apply the metrics: <code>h-9.5</code> controls with <code>rounded-md</code>, floating layers with <code>rounded-xl shadow-popover</code>, icons in <code>text-icon</code> and disabled states at <code>opacity-50</code>.",
+      "document": "Document it with an entry in <code>lib/docs/registry.ts</code> and a demo in <code>components/demos</code>.",
+      "translate": "Write its Thai in <code>messages/docs/th</code>. <code>bun test</code> lists what is missing."
+    },
+    "foundations": "Foundations",
+    "core": {
+      "title": "Core components",
+      "description": "{count} components in components/ui: shadcn/ui restyled, and some built here, such as Data Table and Date Picker. Each has live demos and source. See everything at once on <link>All components</link>."
+    },
+    "arc": {
+      "title": "From UIArc",
+      "description": "{count} more in components/arc, for what the core set doesn't cover."
+    },
+    "beui": {
+      "title": "From beUI",
+      "description": "{count} small interactions in components/beui, with <link>sounds</link> that anyone can turn off."
+    },
+    "blocks": {
+      "title": "Blocks",
+      "description": "{count} bigger pieces from UIArc, ready to place on a page."
+    }
+  },
+  "changelog": {
+    "lead": "Now at version {version}, from {date}. Here is what each version brought.",
+    "current": "Current",
+    "seeIt": "See it on",
+    "kinds": {
+      "new": "New",
+      "changed": "Changed",
+      "fixed": "Fixed",
+      "removed": "Removed"
+    },
+    "numbers": {
+      "title": "How versions are numbered",
+      "minor": "The middle number goes up when something is added or its look changes: 0.10.0 to 0.11.0.",
+      "patch": "The last number goes up when something is only fixed: 0.11.0 to 0.11.1.",
+      "major": "The first number stays 0 until the system is settled enough for other projects to rely on. That will be 1.0.0."
+    }
+  },
+  "colors": {
+    "lead": "Clean neutrals, one blue accent and nine tag colors, in the style of UIArc. Surfaces, text and the accent come from the theme (lib/themes.ts); status and tag colors live in app/globals.css.",
+    "using": {
+      "title": "Using tokens",
+      "body": "Each token maps to Tailwind utilities with the same name: <code>bg-primary</code>, <code>text-muted-foreground</code>, <code>border-input</code>, <code>bg-tag-green text-tag-green-foreground</code>. Values shown below are read live, so they follow the theme you pick on the <link>Theme</link> page."
+    },
+    "surfaces": {
+      "title": "Surfaces",
+      "description": "White cards and fields on a page that is a hair off white. Hover fills are translucent so they work on both."
+    },
+    "text": {
+      "title": "Text & icons",
+      "description": "Steps of gray text. Anything people read is at least 4.5:1 on the page (WCAG AA); the faint step and icons are 3:1, for markers and decoration."
+    },
+    "lines": {
+      "title": "Lines",
+      "description": "Hairlines are almost invisible; control borders are one step darker."
+    },
+    "status": {
+      "title": "Action & status",
+      "description": "The theme's accent is the only accent. Status colors appear as tinted badges, never as large fills."
+    },
+    "tokens": {
+      "background": "Pages",
+      "card": "Cards, fields, the raised tab",
+      "muted": "Code blocks, table footers",
+      "sidebar": "Sidebar",
+      "secondary": "Gray-filled controls",
+      "accent": "Hover and selected rows",
+      "input-background": "Inputs and selects",
+      "overlay": "Behind dialogs and sheets",
+      "foreground": "Primary text",
+      "muted-foreground": "Descriptions, labels, placeholders, metadata",
+      "faint-foreground": "List markers and separators, never text to read",
+      "sidebar-foreground": "Sidebar rows",
+      "icon": "Icons",
+      "border": "Dividers, cards, tables",
+      "input": "Control borders",
+      "switch-background": "Switch track when off",
+      "scrollbar": "Scrollbar thumb",
+      "primary": "Primary buttons, switches, focus",
+      "primary-hover": "Primary button hover",
+      "link": "Links and other accent-colored text",
+      "destructive": "Destructive actions",
+      "info": "“New” badges",
+      "success": "“Live” badges",
+      "warning": "Warning badges",
+      "subtle": "Neutral badges and keys"
+    },
+    "tags": {
+      "title": "Tag palette",
+      "description": "Nine background and text pairs for tags, callouts and highlights. Use them through the Badge and Alert variants.",
+      "pair": "text: {token}",
+      "names": {
+        "gray": "Gray",
+        "brown": "Brown",
+        "orange": "Orange",
+        "yellow": "Yellow",
+        "green": "Green",
+        "blue": "Blue",
+        "purple": "Purple",
+        "pink": "Pink",
+        "red": "Red"
+      }
+    }
+  },
+  "typography": {
+    "lead": "Google Sans draws Latin and Thai letters alike, so lines that mix them look like one font. Each can be changed on its own in the theme.",
+    "families": {
+      "title": "Families",
+      "sans": "<code>font-sans</code> · theme font, then Thai font (both Google Sans by default), then system UI",
+      "mono": "<code>font-mono</code> · SF Mono, Menlo, Consolas"
+    },
+    "scale": {
+      "title": "Scale",
+      "description": "UI text is 13px; page content is 16px. Two weights only: regular and medium."
+    },
+    "thai": {
+      "title": "Thai",
+      "description": "Body text uses a line-height of 1.5 or more so stacked vowels and tone marks never collide or clip."
+    },
+    "weights": "Weights"
+  },
+  "icons": {
+    "lead": "Icons come from <link>Solar</link>, a set of 1,692 icons by 480 Design. They inherit the text color and render as SVG.",
+    "usage": {
+      "title": "Usage",
+      "description": "Size icons with Tailwind classes, not the size prop: that sets an inline width, which classes can't change. Components already size the icons you pass them."
+    },
+    "sizes": {
+      "title": "Sizes",
+      "16": "Buttons, inputs, menus",
+      "18": "Sidebar and navigation",
+      "24": "Empty states, large actions"
+    },
+    "styles": {
+      "title": "Styles",
+      "description": "Linear is the default. Use bold sparingly: for selected states, status icons and the dots of a “more” menu. Linear icons have a 1.75 stroke (Solar draws 1.5), set once as <code>--solar-stroke-width</code> in <code>app/globals.css</code>; pass <code>strokeWidth</code> to change one icon."
+    },
+    "common": {
+      "title": "Common icons",
+      "description": "The icons the components and docs use. Click one to copy its import."
+    },
+    "license": {
+      "title": "License",
+      "description": "Solar is free to use, also in commercial products, under <link>CC BY 4.0</link>. That asks for visible credit, so put a line such as “Icons: Solar by 480 Design, CC BY 4.0” in your product, for example on its About page."
+    }
+  },
+  "radius": {
+    "lead": "Generous corners and soft, layered shadows. Most surfaces sit flat with a hairline border; only floating layers cast a shadow.",
+    "radius": {
+      "title": "Radius",
+      "description": "The scale is set by the theme (Arc, None, Sharp, Medium or Round on the <link>Theme</link> page). Pixel values below are for Arc, the default. Shapes nest: an inner corner is the outer radius minus the gap between them.",
+      "round": "always round",
+      "uses": {
+        "rounded-sm": "Extra-small buttons",
+        "rounded-md": "Buttons, inputs, tabs, alerts",
+        "rounded-lg": "Cards, previews",
+        "rounded-xl": "Menus, popovers, toasts",
+        "rounded-2xl": "Dialogs, sheets",
+        "rounded-full": "Badges, switches, avatars"
+      }
+    },
+    "shadows": {
+      "title": "Shadows",
+      "description": "Both shadows include a 1px ring, so floating layers never need a border."
+    },
+    "overlay": {
+      "title": "Overlay",
+      "description": "Dialogs and sheets dim the page with <code>bg-overlay</code>, a 22% near-black. There is no blur."
+    },
+    "sizing": {
+      "title": "Sizing",
+      "description": "Heights every component follows, in Tailwind spacing units. The sizes listed are at the default 4px spacing; the theme's Spacing option scales them, and every padding and gap, up to 5px (Spacious).",
+      "touch": "{size} on touch screens"
+    }
+  },
+  "motion": {
+    "lead": "Quick, with springs that settle without a bounce, in the style of UIArc. The shared scale and the shape of each transition come from <link>transitions.dev</link>. Opening feels deliberate, closing gets out of the way, and every animation stops when the system asks for reduced motion.",
+    "play": "Play",
+    "durations": "Pick a duration by what the motion does, never by the nearest number. Play sends each dot across on the smooth ease-out.",
+    "easings": "The smooth ease-out is the default for anything that opens, closes, slides or resizes. Play runs each curve over one second.",
+    "transitions": {
+      "title": "Transitions",
+      "description": "The recipe each component follows, with its tunable values. app/globals.css declares them all."
+    },
+    "rules": "Rules"
+  },
+  "sound": {
+    "lead": "Short sounds that answer what people do, from <link>beUI</link>. The browser makes them as they play, so there are no files to load.",
+    "play": "Play {name}",
+    "copy": "Copy {code}",
+    "ms": "{ms} ms",
+    "setting": {
+      "title": "Interface sounds",
+      "description": "Hear the switches, tabs and menus on every page. The browser remembers it."
+    },
+    "match": {
+      "title": "Which component plays what",
+      "description": "Heard by itself while sounds are on, with nothing to add. Press a row to hear it.",
+      "search": "Search components or sounds",
+      "clear": "Clear search",
+      "count": "{count, plural, one {# component} other {# components}}",
+      "empty": "Nothing matches “{query}”"
+    },
+    "quiet": {
+      "title": "Quiet on purpose",
+      "description": "If everything made a sound, none would mean anything.",
+      "reasons": {
+        "press": "A press by itself changes nothing. Give the few that matter a <code>data-sound</code>",
+        "typing": "For typing, where a sound a key would be noise",
+        "shows": "Shows something or takes you somewhere, and changes nothing",
+        "itself": "Moves by itself, without anyone using it",
+        "charts": "Changes with every move of the pointer",
+        "parts": "Plays what the components inside it play"
+      }
+    },
+    "moments": {
+      "picked": "Picked",
+      "opened": "Opens",
+      "closed": "Closes",
+      "unfolded": "Unfolds",
+      "folded": "Folds back",
+      "on": "Turned on",
+      "off": "Turned off",
+      "ticked": "Ticked",
+      "unticked": "Unticked",
+      "step": "Each step",
+      "shown": "Shown",
+      "hidden": "Hidden",
+      "month": "Month changes",
+      "sorted": "Sorted",
+      "pressed": "Pressed",
+      "asked": "Asks first",
+      "cancelled": "Cancelled",
+      "done": "Done",
+      "failed": "Failed",
+      "warned": "A warning",
+      "informed": "Something new",
+      "other": "Anything else",
+      "saved": "Saved",
+      "refused": "Not accepted",
+      "copied": "Copied",
+      "added": "Added",
+      "removed": "Removed",
+      "filed": "Files are added",
+      "lifted": "Picked up",
+      "placed": "Put down",
+      "swiped": "Swiped",
+      "page": "Page changes",
+      "stage": "Step changes",
+      "dismissed": "Dismissed",
+      "finished": "All done",
+      "sent": "Sent",
+      "ready": "Can be sent again",
+      "rated": "Rated",
+      "reacted": "A reaction",
+      "liked": "Liked",
+      "undone": "Taken back",
+      "locked": "Locked",
+      "unlocked": "Unlocked",
+      "pinned": "Pinned",
+      "cleared": "Read"
+    },
+    "usage": {
+      "title": "In code",
+      "description": "The name of a sound is what goes in <code>data-sound</code>."
+    },
+    "rules": "Rules"
+  },
+  "theme": {
+    "templates": {
+      "title": "Templates",
+      "description": "Each template sets every option below. Start from one, then adjust.",
+      "about": {
+        "default": "Arc blue on clean grays.",
+        "notion": "Soft blue on warm grays.",
+        "orange": "Warm orange accent.",
+        "graphite": "Monochrome, crisp corners.",
+        "ocean": "Blue on cool slate.",
+        "forest": "Green with IBM Plex Sans.",
+        "berry": "Pink on pure grays.",
+        "lavender": "Purple on cool slate.",
+        "clay": "Earthy brown, sharp corners."
+      }
+    },
+    "customize": {
+      "title": "Customize",
+      "description": "Current theme: {name}. Saved in this browser.",
+      "reset": "Reset to default"
+    },
+    "accent": {
+      "title": "Accent color",
+      "description": "Buttons, links, switches, checkboxes and focus rings.",
+      "names": {
+        "arc": "Arc blue",
+        "blue": "Blue",
+        "orange": "Orange",
+        "green": "Green",
+        "purple": "Purple",
+        "pink": "Pink",
+        "red": "Red",
+        "brown": "Brown",
+        "yellow": "Yellow",
+        "graphite": "Graphite"
+      },
+      "custom": "Custom color",
+      "customTitle": "Custom accent",
+      "customDescription": "Any color. Hover and text colors are derived from it.",
+      "pick": "Pick a color",
+      "hex": "Hex color",
+      "contrast": "Text contrast {ratio}:1",
+      "passes": "passes AA",
+      "largeOnly": "AA for large text only",
+      "tooLow": "too low for text"
+    },
+    "neutral": {
+      "title": "Gray tone",
+      "short": "Gray",
+      "description": "Surfaces, text, borders and the sidebar.",
+      "names": {
+        "arc": "Arc",
+        "warm": "Warm",
+        "sand": "Sand",
+        "rose": "Rose",
+        "neutral": "Neutral",
+        "cool": "Cool",
+        "sage": "Sage",
+        "iris": "Iris"
+      }
+    },
+    "radius": {
+      "title": "Corner radius",
+      "short": "Radius",
+      "description": "Buttons, inputs, cards, menus and dialogs.",
+      "names": {
+        "arc": "Arc",
+        "none": "None",
+        "sharp": "Sharp",
+        "default": "Medium",
+        "round": "Round"
+      }
+    },
+    "spacing": {
+      "title": "Spacing",
+      "description": "Padding, gaps and the height of controls and rows.",
+      "names": {
+        "compact": "Compact",
+        "default": "Default",
+        "spacious": "Spacious"
+      }
+    },
+    "font": {
+      "title": "Font",
+      "description": "Latin letters and digits.",
+      "names": {
+        "google": "Google Sans",
+        "inter": "Inter",
+        "plex": "IBM Plex Sans",
+        "system": "System"
+      }
+    },
+    "thai": {
+      "title": "Thai font",
+      "description": "Thai letters, next to any Latin font. Google Sans has small loops; the others have none."
+    },
+    "preview": {
+      "title": "Preview",
+      "description": "Every component in the live theme. Change a setting on the bar and watch them follow."
+    },
+    "export": {
+      "title": "Use this theme",
+      "description": "Make it the project default, or take it to another project.",
+      "config": "Config",
+      "configHint": "Replace <code>defaultTheme</code> in <code>lib/themes.ts</code> to make this the default for everyone.",
+      "cssHint": "The resolved variables, for another shadcn/ui and Tailwind CSS project."
+    },
+    "doc": {
+      "description": "This theme and the design system as a document, for your project's DESIGN.md or an AI assistant. Choose what to include, then copy it or download the file.",
+      "include": "Include",
+      "tokens": "Theme tokens",
+      "parts": {
+        "foundations": "Foundations",
+        "layout": "Layout",
+        "components": "Components",
+        "accessibility": "Accessibility",
+        "rules": "Rules"
+      },
+      "preview": "Preview",
+      "copy": "Copy",
+      "download": "Download",
+      "copied": "DESIGN.md copied",
+      "failed": "Couldn't copy. Use the Markdown tab instead."
+    },
+    "overview": {
+      "category": "Category",
+      "all": "All",
+      "find": "Find a component",
+      "clear": "Clear search",
+      "empty": "No components match “{query}”",
+      "shorter": "Try a shorter name.",
+      "notInGroup": "Nothing in {group}. Try all categories.",
+      "docs": "Docs",
+      "docsOf": "{name} docs"
+    }
+  }
+}

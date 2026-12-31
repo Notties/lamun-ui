@@ -1,0 +1,20 @@
+{
+  "A small burst of stars from the point of a click, around any control.": "ดาวเล็ก ๆ แตกออกจากจุดที่กด เอาไปครอบปุ่มหรืออะไรก็ได้",
+  "Example": "ตัวอย่าง",
+  "Only the last one": "เฉพาะอันสุดท้าย",
+  "`enabled` picks the clicks that count: here, the tick that finishes the list.": "`enabled` เลือกว่ากดครั้งไหนถึงจะมีดาว ในตัวอย่างนี้คือตอนติ๊กจนครบทุกข้อ",
+  "Ticking a task, finishing a step or completing a habit should feel rewarding.": "ติ๊กงาน จบขั้นตอน หรือทำกิจวัตรครบ แล้วอยากให้รู้สึกดี",
+  "A like, star or save button wants a small moment of delight.": "ปุ่มถูกใจ ติดดาว หรือบันทึก ที่อยากให้มีลูกเล่นเล็ก ๆ",
+  "A game, quiz or streak marks a correct answer.": "เกมหรือแบบทดสอบ ตอนตอบถูก",
+  "On something people press all day. A burst is for the few clicks that finish something.": "ปุ่มที่กดกันทั้งวัน เก็บไว้ใช้กับไม่กี่ครั้งที่กดแล้วจบงาน",
+  "The burst is drawn on a layer that is hidden from assistive technology and never takes pointer events, so the wrapped control works and is announced exactly as before.": "ดาวอยู่บนชั้นที่ screen reader ไม่อ่านและไม่รับเมาส์ สิ่งที่อยู่ข้างในจึงใช้งานและอ่านได้เหมือนเดิม",
+  "A click from the keyboard bursts from the element's centre.": "กดจากคีย์บอร์ด ดาวจะแตกออกจากกลางปุ่ม",
+  "With reduced motion nothing is drawn.": "ถ้าตั้งเครื่องให้ลดแอนิเมชัน จะไม่มีดาวเลย",
+  "The element to burst from: a checkbox, a button, a card. Its own clicks still work.": "สิ่งที่จะให้ดาวแตกออกมา เช่น checkbox ปุ่ม หรือการ์ด กดได้ตามปกติ",
+  "Whether a click bursts right now, e.g. only when a task is being checked, not unchecked.": "กดตอนนี้แล้วมีดาวไหม เช่น มีเฉพาะตอนติ๊ก ไม่มีตอนเอาติ๊กออก",
+  "Where the burst starts: the click point, or the wrapper's centre. Keyboard clicks always use the centre.": "ดาวเริ่มจากจุดที่กด หรือจากตรงกลาง ถ้ากดจากคีย์บอร์ดจะเริ่มจากตรงกลางเสมอ",
+  "How many pieces fly out.": "มีกี่ชิ้น",
+  "How far the pieces fly, in px.": "แต่ละชิ้นกระเด็นไปไกลแค่ไหน เป็น px",
+  "Piece colours, any CSS colour.": "สีของแต่ละชิ้น ใช้สี CSS แบบไหนก็ได้",
+  "Classes merged onto the root element.": "class ที่อยากเพิ่มให้ชั้นนอกสุด"
+}
