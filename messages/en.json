@@ -1,6 +1,9 @@
 {
   "metadata": {
-    "description": "Lamun UI is a gentle design system in Thai and English: soft shapes, clean grays and calm motion, on shadcn/ui, UIArc and Tailwind CSS."
+    "description": "Lamun UI is a gentle design system in Thai and English: soft shapes, clean grays and calm motion, on shadcn/ui, UIArc and Tailwind CSS.",
+    "home": "a gentle design system for Thai and English",
+    "components": "{components} React components, {interactions} micro interactions and {blocks} blocks from shadcn/ui, UIArc, beUI and our own, in one theme. Each has live examples and code to copy.",
+    "image": "Lamun UI, a gentle design system for screens in Thai and English"
   },
   "language": {
     "label": "Language"

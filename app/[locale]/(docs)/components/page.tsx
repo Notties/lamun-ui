@@ -10,7 +10,17 @@ import { beuiComponents } from "@/lib/docs/beui-registry"
 import { pageMetadata } from "@/lib/docs/page-metadata"
 import { components } from "@/lib/docs/registry"
 
-export const generateMetadata = () => pageMetadata("/components")
+export async function generateMetadata() {
+  const t = await getTranslations("metadata")
+
+  return pageMetadata("/components", {
+    description: t("components", {
+      components: components.length + arcComponents.length,
+      interactions: beuiComponents.length,
+      blocks: arcBlocks.length,
+    }),
+  })
+}
 
 export default async function AllComponentsPage() {
   const t = await getTranslations("pages")

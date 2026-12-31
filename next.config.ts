@@ -1,8 +1,11 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
 
+import { resolveSiteUrl } from "./lib/site";
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  // The site's own address, for search engines and link previews.
+  env: { SITE_URL: resolveSiteUrl(process.env) },
   experimental: {
     agentFeedback: true,
     // Much of the first compile is the React compiler. Its faster version is

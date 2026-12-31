@@ -1,8 +1,10 @@
-import { useTranslations } from "next-intl"
+import { useLocale, useTranslations } from "next-intl"
+import { getTranslations } from "next-intl/server"
 
 import { DocHeader, DocSection, textTags } from "@/components/docs/doc-page"
 import { HighlightedCodeBlock } from "@/components/docs/highlighted-code-block"
 import { PageLinks } from "@/components/docs/page-links"
+import { StructuredData } from "@/components/docs/structured-data"
 import {
   Card,
   CardDescription,
@@ -15,9 +17,18 @@ import { beuiComponents } from "@/lib/docs/beui-registry"
 import { navFolderId } from "@/lib/docs/nav"
 import { pageMetadata } from "@/lib/docs/page-metadata"
 import { components, foundations, type NavLink } from "@/lib/docs/registry"
+import { aboutSite } from "@/lib/docs/structured-data"
 import { siteConfig } from "@/lib/site"
 
-export const generateMetadata = () => pageMetadata("/")
+export async function generateMetadata() {
+  const t = await getTranslations("metadata")
+
+  // "Overview" says enough in the menu, not in a list of search results.
+  return pageMetadata("/", {
+    title: { absolute: `${siteConfig.name}: ${t("home")}` },
+    description: t("description"),
+  })
+}
 
 const principles = ["quiet", "accent", "soft", "languages"] as const
 
@@ -56,9 +67,11 @@ export default function OverviewPage() {
   const t = useTranslations("overview")
   const pages = useTranslations("pages")
   const groupName = useTranslations("nav.groups")
+  const about = useTranslations("metadata")
 
   return (
     <>
+      <StructuredData data={aboutSite(useLocale(), about("description"))} />
       <DocHeader title={siteConfig.name} description={pages("/.description")} />
 
       <DocSection id="principles" title={t("principles.title")}>

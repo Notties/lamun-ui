@@ -2,7 +2,7 @@ import { Fragment, Suspense } from "react"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { useTranslations } from "next-intl"
-import { getTranslations } from "next-intl/server"
+import { getLocale, getTranslations } from "next-intl/server"
 
 import { CodeBlock } from "@/components/docs/code-block"
 import { ComponentPreview } from "@/components/docs/component-preview"
@@ -14,6 +14,7 @@ import {
   textTags,
 } from "@/components/docs/doc-page"
 import { SoundMatches } from "@/components/docs/sound-matches"
+import { StructuredData } from "@/components/docs/structured-data"
 import { WideContent } from "@/components/docs/wide-content"
 import { Skeleton } from "@/components/ui/skeleton"
 import {
@@ -33,6 +34,7 @@ import { beuiComponents, getBeuiComponent } from "@/lib/docs/beui-registry"
 import { demosOf, vendoredDocs, type ArcDocs } from "@/lib/docs/component-docs"
 import { componentSounds, quietComponents } from "@/lib/docs/component-sounds"
 import { getDocsText } from "@/lib/docs/docs-text"
+import { describePage } from "@/lib/docs/page-metadata"
 import { groupsOfPath, navFolderId } from "@/lib/docs/nav"
 import {
   components,
@@ -40,6 +42,8 @@ import {
   type ComponentApi,
 } from "@/lib/docs/registry"
 import { sectionId } from "@/lib/docs/sections"
+import { breadcrumbs } from "@/lib/docs/structured-data"
+import { siteConfig } from "@/lib/site"
 
 const onCard = (slug: string) => drawnOnCard.has(slug) || hoversOnCard.has(slug)
 
@@ -66,7 +70,10 @@ export async function generateMetadata({
   }
   const text = await getDocsText("components", slug)
 
-  return { title: component.title, description: text(component.description) }
+  return describePage(`/components/${slug}`, {
+    title: component.title,
+    description: text(component.description),
+  })
 }
 
 // The page itself stays synchronous so navigations can show the skeleton
@@ -89,7 +96,12 @@ async function ComponentDoc({ params }: { params: Params }) {
   const text = await getDocsText("components", slug)
 
   if (vendored && docs) {
-    return <VendoredDoc component={vendored} docs={docs} text={text} />
+    return (
+      <>
+        <ComponentData slug={slug} title={vendored.title} />
+        <VendoredDoc component={vendored} docs={docs} text={text} />
+      </>
+    )
   }
   if (!component) {
     notFound()
@@ -98,6 +110,7 @@ async function ComponentDoc({ params }: { params: Params }) {
 
   return (
     <>
+      <ComponentData slug={slug} title={component.title} />
       <DocHeader
         trail={["components", navFolderId(component.category)]}
         title={component.title}
@@ -134,6 +147,21 @@ async function ComponentDoc({ params }: { params: Params }) {
         </DocSection>
       )}
     </>
+  )
+}
+
+/** Where the page is, for search engines to show in place of its address. */
+async function ComponentData({ slug, title }: { slug: string; title: string }) {
+  const t = await getTranslations("pages")
+
+  return (
+    <StructuredData
+      data={breadcrumbs(await getLocale(), [
+        { name: siteConfig.name, path: "/" },
+        { name: t("/components.title"), path: "/components" },
+        { name: title, path: `/components/${slug}` },
+      ])}
+    />
   )
 }
 

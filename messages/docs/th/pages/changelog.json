@@ -1,4 +1,9 @@
 {
+  "Easier to find and share": "ค้นเจอง่ายขึ้น แชร์สวยขึ้น",
+  "Search engines now know every page in both languages, and a shared link shows its page in the language it was copied in.": "search engine รู้จักทุกหน้าทั้ง 2 ภาษา และลิงก์ที่แชร์จะแสดงเป็นภาษาเดียวกับหน้าที่คัดลอกมา",
+  "A picture in Thai beside links to the Thai pages": "ลิงก์ของหน้าภาษาไทยมีรูปภาษาไทยแล้ว",
+  "A sitemap of every page in Thai and English, for search engines": "sitemap ที่รวมทุกหน้าทั้งไทยและอังกฤษ ให้ search engine อ่าน",
+  "The overview and All components say more about themselves in search results and link previews": "หน้าภาพรวมและหน้า Component ทั้งหมดบอกรายละเอียดมากขึ้น ทั้งในผลค้นหาและตอนแชร์ลิงก์",
   "The first version": "เวอร์ชันแรก",
   "Everything starts here: the components, the theme they share and the pages that explain them, in Thai and English.": "เริ่มต้นที่นี่ มี component ธีมที่ใช้ร่วมกัน และหน้าอธิบายทุกตัว ทั้งไทยและอังกฤษ",
   "40 core components: shadcn/ui in a softer look, and 7 built here: Data Table, Date Picker, Filter Menu, Approval Route, Side Panel, Milestone Timeline and Icon Tile": "component หลัก 40 ตัว ปรับจาก shadcn/ui ให้ละมุนขึ้น และ 7 ตัวที่ทำขึ้นเองที่นี่ คือ Data Table, Date Picker, Filter Menu, Approval Route, Side Panel, Milestone Timeline และ Icon Tile",

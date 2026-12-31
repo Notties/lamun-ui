@@ -5,6 +5,7 @@ something, start with [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 - [Structure](#structure)
 - [Languages](#languages)
+- [Search engines and shared links](#search-engines-and-shared-links)
 - [Theming](#theming)
 - [Tokens](#tokens)
 - [UIArc components](#uiarc-components)
@@ -31,6 +32,8 @@ components/docs/         Docs-only chrome: sidebar, "On this page" panel, search
 lib/docs/registry.ts     Navigation and component page metadata
 lib/docs/arc-registry.ts The same for components/arc: its components and blocks
 lib/docs/beui-registry.ts The same for components/beui
+lib/site.ts              The site's name and address
+lib/docs/page-metadata.ts What search engines and link previews show of a page
 lib/docs/changelog.ts    The Changelog page: every version and what it brought
 lib/docs/sounds.ts       The Sound page: every sound and what it's for
 lib/interface-sounds.ts  Which sound goes with what somebody just did
@@ -65,8 +68,28 @@ for, or English.
   are the same in both languages. So is the generated `DESIGN.md`.
 - Search finds a page by its name or by the words in `lib/docs/search-words.ts`,
   in either language.
-- To add a language: add it to `i18n/routing.ts`, `messages/<language>.json` and
-  `messages/docs/<language>/`.
+- To add a language: add it to `i18n/routing.ts`, `messages/<language>.json`,
+  `messages/docs/<language>/` and `lib/docs/page-metadata.ts`, with a picture in
+  `app/share`.
+
+## Search engines and shared links
+
+`describePage` in `lib/docs/page-metadata.ts` gives a page its title, description,
+address, other language and picture for shared links. A page named in
+`messages/*.json` uses `pageMetadata("/theme")`, which finds the words itself.
+
+- They need the site's own address. Vercel says what it is. Anywhere else, set it
+  when building, or they point to localhost:
+
+  ```bash
+  SITE_URL=https://example.com bun run build
+  ```
+
+- `app/sitemap.ts` lists every page of `docLinks` in every language, so a new
+  component is in it once it's in its registry.
+- The pictures are in `app/share`, one per language, 1280 by 640.
+- `lib/docs/structured-data.ts` says what the site is, and where a component's page
+  is, in [schema.org](https://schema.org)'s words.
 
 ## Theming
 
