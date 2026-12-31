@@ -10,4 +10,8 @@ export const routing = defineRouting({
   defaultLocale: "en",
   // Remember a picked language for a year instead of only this visit.
   localeCookie: { maxAge: 60 * 60 * 24 * 365 },
+  // Each page names its other language itself (lib/docs/page-metadata.ts), with
+  // the site's own address. next-intl's header would add the address it was
+  // opened at, and pages that don't exist.
+  alternateLinks: false,
 })

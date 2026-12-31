@@ -1,6 +1,9 @@
 {
   "metadata": {
-    "description": "Lamun UI คือ design system หน้าตาละมุน ใช้ได้ทั้งไทยและอังกฤษ มุมมน สีเทาสบายตา แอนิเมชันนุ่ม ๆ สร้างจาก shadcn/ui, UIArc และ Tailwind CSS"
+    "description": "Lamun UI คือ design system หน้าตาละมุน ใช้ได้ทั้งไทยและอังกฤษ มุมมน สีเทาสบายตา แอนิเมชันนุ่ม ๆ สร้างจาก shadcn/ui, UIArc และ Tailwind CSS",
+    "home": "design system หน้าตาละมุน ใช้ได้ทั้งไทยและอังกฤษ",
+    "components": "React component {components} ตัว micro interaction {interactions} ตัว และ block {blocks} ชิ้น จาก shadcn/ui, UIArc, beUI และที่ทำขึ้นเอง ใช้ธีมเดียวกันหมด ทุกตัวมีตัวอย่างให้ลองกดและโค้ดให้คัดลอก",
+    "image": "Lamun UI design system หน้าตาละมุน ใช้ได้ทั้งไทยและอังกฤษ"
   },
   "language": {
     "label": "ภาษา"

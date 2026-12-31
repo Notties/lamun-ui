@@ -21,7 +21,7 @@ import { Toaster } from "@/components/ui/toast"
 import { TooltipProvider } from "@/components/ui/tooltip"
 import { ClientMessages } from "@/i18n/client-messages"
 import { routing } from "@/i18n/routing"
-import { siteConfig } from "@/lib/site"
+import { siteConfig, siteUrl } from "@/lib/site"
 import { themeToCss } from "@/lib/theme-vars"
 import { defaultTheme } from "@/lib/themes"
 
@@ -99,6 +99,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("metadata")
 
   return {
+    metadataBase: new URL(siteUrl),
     title: {
       default: siteConfig.name,
       template: `%s · ${siteConfig.name}`,

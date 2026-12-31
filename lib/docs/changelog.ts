@@ -22,6 +22,20 @@ export const changeKinds: ChangeKind[] = ["new", "changed", "fixed", "removed"]
 
 export const releases: Release[] = [
   {
+    version: "0.2.0",
+    date: "2026-12-31",
+    title: "Easier to find and share",
+    summary: "Search engines now know every page in both languages, and a shared link shows its page in the language it was copied in.",
+    changes: {
+      new: [
+        "A picture in Thai beside links to the Thai pages",
+        "A sitemap of every page in Thai and English, for search engines",
+      ],
+      changed: ["The overview and All components say more about themselves in search results and link previews"],
+    },
+    pages: ["/", "/components"],
+  },
+  {
     version: "0.1.0",
     date: "2026-12-31",
     title: "The first version",
