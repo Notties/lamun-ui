@@ -130,7 +130,7 @@ const FIXES: Record<string, Fix[]> = {
     ["const SoundContext = createContext<SoundSettings & { depth: number }>({\n  enabled: true,", "const SoundContext = createContext<SoundSettings & { depth: number }>({\n  enabled: false,"],
     [/Without a provider, sounds play at\n \* full volume\./, "Without a provider, nothing plays by\n * itself; only a call to `sound.play()` does."],
   ],
-  // Dialogs, menus and tooltips share 50 (README, "Layers"); the last on the page is on top.
+  // Dialogs, menus and tooltips share 50 (docs/guide.md, "Layers"); the last on the page is on top.
   "confetti.tsx": [['zIndex: "250"', 'zIndex: "50"']],
   // The buttons inside follow the corner around them.
   "add-to-cart.tsx": [["inline-flex size-8 shrink-0 items-center justify-center rounded-md", "inline-flex size-8 shrink-0 items-center justify-center rounded-(--radius-row)"]],
