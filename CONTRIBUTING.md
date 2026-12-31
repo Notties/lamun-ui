@@ -30,6 +30,23 @@ bun run build
 and that no layer goes over the dialogs. [docs/guide.md](docs/guide.md) explains
 how the parts fit together.
 
+## Commit messages
+
+Commits follow [Conventional Commits](https://www.conventionalcommits.org): a type,
+a colon, then what the commit does, in lower case and without a full stop.
+
+| Type | For | Example |
+| --- | --- | --- |
+| `feat` | Something new, or a changed look | `feat(date-picker): add week numbers` |
+| `fix` | Something that didn't work | `fix(select): keep focus after picking` |
+| `docs` | README, guides, demos and the docs' words | `docs: add a Thai example to Tabs` |
+| `refactor` | Code that changes and nothing people see | `refactor(theme): move presets to one file` |
+| `test` | Tests only | `test(dates): cover leap years` |
+| `chore` | Dependencies, settings, synced sets | `chore: update UIArc` |
+
+The part in brackets is optional: the component or area it's about. When something
+people rely on stops working the same way, add `!`: `feat(button)!: rename size "xs"`.
+
 ## Adding a component
 
 1. Add it with the CLI: `bunx --bun shadcn@latest add menubar`.
