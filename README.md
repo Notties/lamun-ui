@@ -95,7 +95,14 @@ export function StartDate() {
   const [start, setStart] = React.useState<Date | undefined>(new Date(2026, 9, 14))
 
   // 14 ต.ค. 2569
-  return <DatePicker locale="th-TH" value={start} onValueChange={setStart} aria-label="Start date" />
+  return (
+    <DatePicker
+      locale="th-TH"
+      value={start}
+      onValueChange={setStart}
+      aria-label="Start date"
+    />
+  )
 }
 ```
 
