@@ -104,7 +104,7 @@ describe("every theme reads at WCAG AA", () => {
   test("a custom accent gets a readable text shade", () => {
     expect(
       below(
-        (["#ffd60a", "#22c55e", "#ff6900", "#7c3aed"] as const).flatMap((accent) => {
+        (["#ffd60a", "#22c55e", "#f97316", "#7c3aed"] as const).flatMap((accent) => {
           const vars = resolveTheme({ ...defaultTheme, accent })
           return [
             [`${accent} link`, vars["--link"], vars["--muted"], TEXT],

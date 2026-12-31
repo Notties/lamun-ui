@@ -154,7 +154,7 @@ describe("designDoc", () => {
   test("rules give the contrast of text on the accent, AA for every preset", () => {
     const rulesOf = (accent: ThemeConfig["accent"]) =>
       designDoc({ ...defaultTheme, accent }).parts.find((part) => part.heading === "Rules")?.bullets ?? []
-    expect(rulesOf("#ff6900").some((rule) => rule.includes("`bg-primary`") && rule.includes("6.2:1"))).toBe(true)
+    expect(rulesOf("#f97316").some((rule) => rule.includes("`bg-primary`") && rule.includes("6.4:1"))).toBe(true)
     for (const accent of Object.keys(accents) as (keyof typeof accents)[]) {
       expect(rulesOf(accent).filter((rule) => rule.includes("below WCAG AA")), accent).toEqual([])
     }

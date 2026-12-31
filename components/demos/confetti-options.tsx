@@ -14,7 +14,7 @@ export default function ConfettiOptionsDemo() {
       </Button>
       <Button
         variant="outline"
-        onClick={(event) => confetti({ origin: event.currentTarget, colors: ["#ff6900", "#ffb27a", "#1f2937"] })}
+        onClick={(event) => confetti({ origin: event.currentTarget, colors: ["#0f67e0", "#9cc3f7", "#171717"] })}
       >
         Brand colors
       </Button>
